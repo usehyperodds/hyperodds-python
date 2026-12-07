@@ -446,7 +446,11 @@ class Markets(_Namespace):
         return _validate(MarketList, data, "markets.edges")
 
     def facets(self) -> Facets:
-        """How many markets each category and deployer has, largest first."""
+        """How many live markets each category and deployer has, largest first.
+
+        Fallback outcomes are not counted, so ``total`` is smaller than ``len(markets.list())``
+        by the number of fallbacks listed.
+        """
         return _validate(Facets, self._client.query("markets.facets"), "markets.facets")
 
     def history(

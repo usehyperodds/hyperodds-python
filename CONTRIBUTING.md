@@ -34,7 +34,9 @@ uv run python scripts/record_fixtures.py
 ```
 
 `uv run pytest -m live` runs the smoke tests against production. They read every live market once
-and stay well inside the API's limits.
+and stay well inside the API's limits. A field the API adds passes them and is listed at the end of
+the run, for the next release to name; a field the recorded answers carry that production no longer
+sends fails them.
 
 `uv.lock` only resolves releases that have been public for a week (`exclude-newer` in
 `pyproject.toml`).
