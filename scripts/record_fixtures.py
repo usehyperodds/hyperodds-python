@@ -10,6 +10,7 @@ hand: production's own board and index are recorded beside them, empty until for
 import json
 import sys
 import time
+from collections.abc import Callable
 from pathlib import Path
 from typing import Any
 
@@ -61,7 +62,7 @@ def pick(markets: list[dict[str, Any]]) -> list[dict[str, Any]]:
             m["fair"] and m["fair"]["method"] == "options" and m["edge"] and m["edge"]["best"]
         ),
         lambda m: m["fair"] and m["fair"]["method"] == "consensus" and m["matchGrade"] == "SAME",
-        lambda m: m["matchGrade"] == "CLOSE" and m["fair"] is None,
+        lambda m: m["matchGrade"] == "CLOSE",
         lambda m: m["role"] == "fallback",
         lambda m: m["role"] == "named",
         lambda m: m["deployer"] == "hl",
@@ -78,6 +79,14 @@ def pick(markets: list[dict[str, Any]]) -> list[dict[str, Any]]:
             sys.exit(f"no live market fits {test.__code__.co_firstlineno}; widen the picks")
         chosen[found["outcome"]] = found
     return list(chosen.values())
+
+
+def find(markets: list[dict[str, Any]], test: Callable[[dict[str, Any]], Any]) -> int | None:
+    """The first market whose ``markets.get`` answer passes ``test``, of the first 60 at most."""
+    for m in markets[:60]:
+        if test(data("markets.get", {"outcome": m["outcome"]})):
+            return int(m["outcome"])
+    return None
 
 
 def detail(outcome: int) -> dict[str, Any]:
@@ -115,6 +124,26 @@ def main() -> None:
         print("no live cluster: kept the recorded cluster answers")
     for kind, market in by_kind.items():
         save(f"markets.get.{kind}.json", envelope(detail(market["outcome"])))
+
+    # A game's score and its sportsbook line, and the Chainlink check of a settled price market:
+    # each only on some markets, and kept as recorded while none has one.
+    games = sorted(
+        (m for m in markets if m["category"] == "sports" and m["eventTime"]),
+        key=lambda m: m["eventTime"],
+    )
+    settled = [
+        m
+        for m in data("markets.list", {"includeSettled": True})
+        if m["status"] == "settled" and m["kind"].startswith("price")
+    ]
+    for kind, outcome in (
+        ("game", find(games, lambda d: d["score"] and d["sportsbooks"])),
+        ("checked", find(settled, lambda d: (d["chainlinkCheck"] or {}).get("state") == "checked")),
+    ):
+        if outcome is None:
+            print(f"no live market for markets.get.{kind}.json: kept the recorded answer")
+        else:
+            save(f"markets.get.{kind}.json", envelope(detail(outcome)))
 
     outcomes = [by_kind["matched"]["outcome"], 1, by_kind["options"]["outcome"]]
     batch = get(
@@ -172,14 +201,22 @@ def main() -> None:
     save("markets.venueHistory.json", envelope(venues))
 
     (OUT / "rest").mkdir(exist_ok=True)
-    bars = rest(
+    bars = http.get(
         "/udf/history",
-        symbol=f"HIP4:{matched * 10}",
-        resolution="1D",
-        countback="12",
-        to=str(int(time.time())),
+        params={
+            "symbol": f"HIP4:{matched * 10}",
+            "resolution": "1D",
+            "countback": "12",
+            "to": str(int(time.time())),
+        },
     )
-    save("rest/udf.history.json", bars.json())
+    # The feed answers 503 while its store loads or its database is slow; the answer recorded
+    # before stays rather than one of those.
+    if bars.status_code == 503:
+        print("the chart feed answered 503: kept the recorded chart answer")
+    else:
+        bars.raise_for_status()
+        save("rest/udf.history.json", bars.json())
     sheet = rest("/sheets/markets.csv", limit="3", sort="settling")
     (OUT / "rest" / "sheets.markets.csv").write_text(sheet.text, encoding="utf-8")
     print("wrote rest/sheets.markets.csv")

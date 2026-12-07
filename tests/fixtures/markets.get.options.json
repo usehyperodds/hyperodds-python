@@ -2,15 +2,15 @@
  "result": {
   "data": {
    "summary": {
-    "outcome": 46825,
+    "outcome": 59652,
     "questionId": null,
     "role": "standalone",
-    "deployer": "hl",
-    "deployerName": "Hyperliquid",
-    "template": "recurring",
-    "kind": "price_binary",
-    "title": "BTC above 59,129 at Nov 26 06:00 UTC",
-    "label": "BTC above 59,129 at Nov 26 06:00 UTC",
+    "deployer": "out",
+    "deployerName": "Outcome",
+    "template": "priceTouch",
+    "kind": "price_touch",
+    "title": "BTC touches 40,000 by Jan 1 2027 00:00 UTC",
+    "label": "BTC touches 40,000 by Jan 1 2027 00:00 UTC",
     "questionTitle": null,
     "sideLabels": [
      "Yes",
@@ -18,771 +18,573 @@
     ],
     "category": "crypto",
     "subcategory": "BTC",
-    "eventTime": 1795672800000,
-    "deadline": 1795672800000,
+    "eventTime": null,
+    "deadline": 1798761600000,
     "timing": {
-     "settles": 1795672800000,
+     "settles": null,
      "starts": null,
-     "by": null
+     "by": 1798761600000
     },
-    "listedAt": 1795586417475,
+    "listedAt": 1796466569947,
     "status": "open",
     "settledSide": null,
-    "bid": 0.80231,
-    "ask": 0.81717,
-    "mid": 0.80974,
-    "spread": 0.01486,
+    "bid": 0.48003,
+    "ask": 0.49553,
+    "bookTs": 1796644962276,
+    "mid": 0.48778,
+    "spread": 0.0155,
     "depthUsd": {
-     "bid": 2512.51917,
-     "ask": 1277.87036
+     "bid": 1915.14489,
+     "ask": 2042.5766
     },
-    "volume24h": 140372,
-    "trades24h": 2502,
-    "lastPx": 0.813,
-    "change24h": 0.32075,
+    "volume24h": 33784,
+    "trades24h": 527,
+    "lastPx": 0.48074,
+    "change24h": -0.08138,
     "fair": {
-     "p": 0.866718,
-     "lo": 0.858917,
-     "hi": 0.874721,
+     "p": 0.484174,
+     "lo": 0.44725,
+     "hi": 0.521705,
      "method": "options",
      "singleSource": false,
-     "confidence": 0.6,
+     "confidence": 0.3,
      "flags": [
-      "far-from-listed-expiry"
+      "touch-model"
      ],
-     "ts": 1795638072841
+     "ts": 1796644960253
     },
     "edge": {
      "refUsd": 100,
-     "buy0": 4.894112,
-     "buy1": -7.064728,
-     "sell0": -6.534295,
-     "sell1": 4.661471,
+     "buy0": -1.203343,
+     "buy1": -0.486657,
+     "sell0": -0.461864,
+     "sell1": -1.184416,
      "best": {
-      "side": 0,
+      "side": 1,
       "action": "buy",
-      "pts": 4.894112
+      "pts": -0.486657
      }
     },
     "clusterId": null,
     "clusterSize": 0,
-    "matchGrade": "DIFFERENT",
+    "matchGrade": "CLOSE",
     "settlementRisk": {
-     "settledBy": "protocol",
-     "deployer": "Hyperliquid",
-     "stakeHype": null,
-     "unstakingHype": null,
+     "settledBy": "deployer",
+     "deployer": "Outcome",
+     "stakeHype": 509288.67994523,
+     "unstakingHype": 0,
      "pastDelays": {
-      "count": 216,
-      "medianMs": 17474,
-      "maxMs": 41098
+      "count": 13169,
+      "medianMs": 4181,
+      "maxMs": 596394370
      },
-     "level": "low",
-     "note": "Settled by the protocol."
+     "level": "medium",
+     "note": "Settled by Outcome's key; 509,289 HYPE staked."
+    },
+    "pyth": null,
+    "combo": {
+     "leg": false,
+     "reason": "OUTSIDE_WINDOW",
+     "opensAt": 1798156800000
     }
    },
    "rules": {
-    "kind": "price_binary",
+    "kind": "price_touch",
     "subjects": [
      "asset:BTC"
     ],
     "yes": {
-     "above": 59129
+     "touch": 40000
     },
-    "source": "hl-recurring:BTC",
-    "sourceText": "Hyperliquid recurring market price",
-    "eventTime": 1795672800000,
-    "deadline": 1795672800000,
+    "source": "hl-mark:BTC",
+    "sourceText": "BTC-USDC perp mark",
+    "eventTime": 1798761600000,
+    "deadline": 1798761600000,
     "threshold": {
-     "value": 59129,
+     "value": 40000,
      "direction": "above",
      "inclusive": true
     },
     "range": null,
-    "window": null,
+    "window": {
+     "seconds": 3,
+     "method": "hl-perp-mark-touch"
+    },
     "countedPlay": null,
     "measure": null,
-    "voidRule": "protocol",
-    "ruleset": "hip4:recurring",
-    "extras": {
-     "period": "1d"
-    }
+    "voidRule": "no",
+    "ruleset": "hip4:priceTouch",
+    "extras": {}
    },
    "fields": {
-    "class": "priceBinary",
-    "underlying": "BTC",
-    "expiry": "20261126-0600",
-    "targetPrice": "59129",
-    "period": "1d"
+    "perp": "BTC",
+    "priceDescription": "BTC-USDC perp mark",
+    "seconds": "3",
+    "target": "40000",
+    "time": "20270101-0000"
    },
    "questionFields": null,
    "fair": {
-    "p": 0.866718,
-    "lo": 0.858917,
-    "hi": 0.874721,
+    "p": 0.484174,
+    "lo": 0.44725,
+    "hi": 0.521705,
     "method": "options",
     "sources": [
      {
       "name": "deribit",
-      "p": 0.866718,
+      "p": 0.484174,
       "weight": 1,
-      "ageMs": 10814,
+      "ageMs": 8528,
       "venue": "Deribit",
       "label": "Options surface"
      }
     ],
     "singleSource": false,
-    "confidence": 0.6,
+    "confidence": 0.3,
     "flags": [
-     "far-from-listed-expiry"
+     "touch-model"
     ],
-    "ts": 1795638072841
+    "ts": 1796644960253
    },
    "book": {
     "bids": [
      {
-      "px": 0.80231,
-      "sz": 53,
+      "px": 0.48003,
+      "sz": 800,
       "n": 1
      },
      {
-      "px": 0.802,
-      "sz": 72,
-      "n": 3
-     },
-     {
-      "px": 0.801,
-      "sz": 100,
+      "px": 0.47928,
+      "sz": 800,
       "n": 1
      },
      {
-      "px": 0.7935,
-      "sz": 25,
+      "px": 0.47801,
+      "sz": 800,
+      "n": 1
+     },
+     {
+      "px": 0.47316,
+      "sz": 800,
       "n": 1
      }
     ],
     "asks": [
      {
-      "px": 0.81717,
-      "sz": 230,
+      "px": 0.49553,
+      "sz": 800,
       "n": 1
      },
      {
-      "px": 0.81718,
-      "sz": 100,
+      "px": 0.49618,
+      "sz": 800,
       "n": 1
      },
      {
-      "px": 0.82,
-      "sz": 45,
-      "n": 2
+      "px": 0.49792,
+      "sz": 800,
+      "n": 1
      },
      {
-      "px": 0.821,
-      "sz": 22,
+      "px": 0.50266,
+      "sz": 800,
       "n": 1
      }
     ],
-    "ts": 1795638079593
+    "ts": 1796644962276
    },
    "trades": [
     {
-     "tid": 906928931559083,
-     "px": 0.813,
-     "sz": 7,
-     "notional": 7,
+     "tid": 366334259163405,
+     "px": 0.48074,
+     "sz": 199,
+     "notional": 199,
      "side": 0,
      "takerSide": "A",
-     "at": 1795637911054
+     "at": 1796644957064
     },
     {
-     "tid": 208221444020632,
-     "px": 0.78988,
-     "sz": 50,
-     "notional": 50,
+     "tid": 95074954940123,
+     "px": 0.4793,
+     "sz": 285,
+     "notional": 285,
      "side": 0,
-     "takerSide": "B",
-     "at": 1795636442635
+     "takerSide": "A",
+     "at": 1796644946415
     },
     {
-     "tid": 1047100747442328,
-     "px": 0.79663,
-     "sz": 31,
-     "notional": 31,
+     "tid": 976811821666343,
+     "px": 0.4798,
+     "sz": 602,
+     "notional": 602,
      "side": 0,
      "takerSide": "B",
-     "at": 1795636441680
+     "at": 1796644945989
     }
    ],
    "question": null,
    "cluster": null,
    "matches": [
     {
-     "matchId": 273269,
-     "venue": "kx",
-     "id": "kx:KXBTCD-26NOV2601-T59099.99",
-     "title": "Bitcoin price on Nov 26, 2026? $59,100 or above",
-     "yesLabel": "$59,100 or above",
-     "noLabel": "No",
-     "url": "https://kalshi.com/markets/kxbtcd",
-     "grade": "DIFFERENT",
-     "auto": true,
-     "reviewRequired": false,
-     "flipped": false,
-     "trading": false,
-     "diffs": [
-      {
-       "field": "threshold",
-       "a": "59129",
-       "b": "59100",
-       "severity": "different",
-       "note": "Different threshold."
-      },
-      {
-       "field": "source",
-       "a": "Hyperliquid recurring market price",
-       "b": "CF Benchmarks real-time index",
-       "severity": "close",
-       "note": "Different source for the same fact."
-      },
-      {
-       "field": "window",
-       "a": "not stated",
-       "b": "60s cf-rti-60s-avg",
-       "severity": "close",
-       "note": "Prices are sampled differently."
-      },
-      {
-       "field": "void",
-       "a": "protocol",
-       "b": "not stated",
-       "severity": "close",
-       "note": "Void or postponement handling not stated on both sides."
-      }
-     ],
-     "rules": {
-      "kind": "price_binary",
-      "subjects": [
-       "asset:BTC"
-      ],
-      "yes": {
-       "above": 59100
-      },
-      "source": "cf-benchmarks:BTC-RTI",
-      "sourceText": "CF Benchmarks real-time index",
-      "eventTime": 1795672800000,
-      "deadline": 1795672800000,
-      "threshold": {
-       "value": 59100,
-       "direction": "above",
-       "inclusive": true
-      },
-      "range": null,
-      "window": {
-       "seconds": 60,
-       "method": "cf-rti-60s-avg"
-      },
-      "countedPlay": null,
-      "measure": null,
-      "voidRule": null,
-      "ruleset": null,
-      "extras": {
-       "strike": "above 59099.99"
-      }
-     },
-     "rulesText": "Event: BTC price on Nov 26, 2026 at 1am EST? (On Nov 26, 2026 at 1am EST)\n\nBitcoin price on Nov 26, 2026?\n\nYes: $59,100 or above\n\nIf the simple average of the sixty seconds of CF Benchmarks' Bitcoin Real-Time Index (BRTI) before 1 AM EST is above 59099.99 at 1 AM EST on Nov 26, 2026, then the market resolves to Yes.\n\nNot all cryptocurrency price data is the same. While checking a source like Google or Coinbase may help guide your decision, the price used to determine this market is based on CF Benchmarks' corresponding Real Time Index (RTI). At the last minute before expiration, 60 RTI prices are collected. The official and final value is the average of these prices.\n\nStrike: greater floor=59099.99 cap=- custom={\"round_digits\":\"2\"}\n\nStrike date: 2026-11-26T06:00:00Z\n\nClose: 2026-11-26T06:00:00Z\n\nSettlement sources: CF Benchmarks",
-     "book": {
-      "bids": [],
-      "asks": [],
-      "ts": 1795637844672
-     },
-     "bookTs": 1795637844672,
-     "bid": null,
-     "ask": null
-    },
-    {
-     "matchId": 273270,
-     "venue": "kx",
-     "id": "kx:KXBTCD-26NOV2601-T59199.99",
-     "title": "Bitcoin price on Nov 26, 2026? $59,200 or above",
-     "yesLabel": "$59,200 or above",
-     "noLabel": "No",
-     "url": "https://kalshi.com/markets/kxbtcd",
-     "grade": "DIFFERENT",
-     "auto": true,
-     "reviewRequired": false,
-     "flipped": false,
-     "trading": false,
-     "diffs": [
-      {
-       "field": "threshold",
-       "a": "59129",
-       "b": "59200",
-       "severity": "different",
-       "note": "Different threshold."
-      },
-      {
-       "field": "source",
-       "a": "Hyperliquid recurring market price",
-       "b": "CF Benchmarks real-time index",
-       "severity": "close",
-       "note": "Different source for the same fact."
-      },
-      {
-       "field": "window",
-       "a": "not stated",
-       "b": "60s cf-rti-60s-avg",
-       "severity": "close",
-       "note": "Prices are sampled differently."
-      },
-      {
-       "field": "void",
-       "a": "protocol",
-       "b": "not stated",
-       "severity": "close",
-       "note": "Void or postponement handling not stated on both sides."
-      }
-     ],
-     "rules": {
-      "kind": "price_binary",
-      "subjects": [
-       "asset:BTC"
-      ],
-      "yes": {
-       "above": 59200
-      },
-      "source": "cf-benchmarks:BTC-RTI",
-      "sourceText": "CF Benchmarks real-time index",
-      "eventTime": 1795672800000,
-      "deadline": 1795672800000,
-      "threshold": {
-       "value": 59200,
-       "direction": "above",
-       "inclusive": true
-      },
-      "range": null,
-      "window": {
-       "seconds": 60,
-       "method": "cf-rti-60s-avg"
-      },
-      "countedPlay": null,
-      "measure": null,
-      "voidRule": null,
-      "ruleset": null,
-      "extras": {
-       "strike": "above 59199.99"
-      }
-     },
-     "rulesText": "Event: BTC price on Nov 26, 2026 at 1am EST? (On Nov 26, 2026 at 1am EST)\n\nBitcoin price on Nov 26, 2026?\n\nYes: $59,200 or above\n\nIf the simple average of the sixty seconds of CF Benchmarks' Bitcoin Real-Time Index (BRTI) before 1 AM EST is above 59199.99 at 1 AM EST on Nov 26, 2026, then the market resolves to Yes.\n\nNot all cryptocurrency price data is the same. While checking a source like Google or Coinbase may help guide your decision, the price used to determine this market is based on CF Benchmarks' corresponding Real Time Index (RTI). At the last minute before expiration, 60 RTI prices are collected. The official and final value is the average of these prices.\n\nStrike: greater floor=59199.99 cap=- custom={\"round_digits\":\"2\"}\n\nStrike date: 2026-11-26T06:00:00Z\n\nClose: 2026-11-26T06:00:00Z\n\nSettlement sources: CF Benchmarks",
-     "book": {
-      "bids": [],
-      "asks": [],
-      "ts": 1795637844672
-     },
-     "bookTs": 1795637844672,
-     "bid": null,
-     "ask": null
-    },
-    {
-     "matchId": 273271,
-     "venue": "kx",
-     "id": "kx:KXBTCD-26NOV2601-T58999.99",
-     "title": "Bitcoin price on Nov 26, 2026? $59,000 or above",
-     "yesLabel": "$59,000 or above",
-     "noLabel": "No",
-     "url": "https://kalshi.com/markets/kxbtcd",
-     "grade": "DIFFERENT",
-     "auto": true,
-     "reviewRequired": false,
-     "flipped": false,
-     "trading": false,
-     "diffs": [
-      {
-       "field": "threshold",
-       "a": "59129",
-       "b": "59000",
-       "severity": "different",
-       "note": "Different threshold."
-      },
-      {
-       "field": "source",
-       "a": "Hyperliquid recurring market price",
-       "b": "CF Benchmarks real-time index",
-       "severity": "close",
-       "note": "Different source for the same fact."
-      },
-      {
-       "field": "window",
-       "a": "not stated",
-       "b": "60s cf-rti-60s-avg",
-       "severity": "close",
-       "note": "Prices are sampled differently."
-      },
-      {
-       "field": "void",
-       "a": "protocol",
-       "b": "not stated",
-       "severity": "close",
-       "note": "Void or postponement handling not stated on both sides."
-      }
-     ],
-     "rules": {
-      "kind": "price_binary",
-      "subjects": [
-       "asset:BTC"
-      ],
-      "yes": {
-       "above": 59000
-      },
-      "source": "cf-benchmarks:BTC-RTI",
-      "sourceText": "CF Benchmarks real-time index",
-      "eventTime": 1795672800000,
-      "deadline": 1795672800000,
-      "threshold": {
-       "value": 59000,
-       "direction": "above",
-       "inclusive": true
-      },
-      "range": null,
-      "window": {
-       "seconds": 60,
-       "method": "cf-rti-60s-avg"
-      },
-      "countedPlay": null,
-      "measure": null,
-      "voidRule": null,
-      "ruleset": null,
-      "extras": {
-       "strike": "above 58999.99"
-      }
-     },
-     "rulesText": "Event: BTC price on Nov 26, 2026 at 1am EST? (On Nov 26, 2026 at 1am EST)\n\nBitcoin price on Nov 26, 2026?\n\nYes: $59,000 or above\n\nIf the simple average of the sixty seconds of CF Benchmarks' Bitcoin Real-Time Index (BRTI) before 1 AM EST is above 58999.99 at 1 AM EST on Nov 26, 2026, then the market resolves to Yes.\n\nNot all cryptocurrency price data is the same. While checking a source like Google or Coinbase may help guide your decision, the price used to determine this market is based on CF Benchmarks' corresponding Real Time Index (RTI). At the last minute before expiration, 60 RTI prices are collected. The official and final value is the average of these prices.\n\nStrike: greater floor=58999.99 cap=- custom={\"round_digits\":\"2\"}\n\nStrike date: 2026-11-26T06:00:00Z\n\nClose: 2026-11-26T06:00:00Z\n\nSettlement sources: CF Benchmarks",
-     "book": {
-      "bids": [],
-      "asks": [],
-      "ts": 1795637844672
-     },
-     "bookTs": 1795637844672,
-     "bid": null,
-     "ask": null
-    },
-    {
-     "matchId": 285895,
+     "matchId": 422111,
      "venue": "pm",
-     "id": "pm:0x5e045563b8d1928f91b6a57206c6d0b150df00b69d62d0aa19846925eac40d47",
-     "title": "Bitcoin above 59,200 on November 25, 5PM ET?",
+     "id": "pm:0x01b6d7316273dc8d1b6bdd7fa005f2bc7e000000000000000000000000000000",
+     "title": "Will Bitcoin dip to $40,000 in December?",
      "yesLabel": "Yes",
      "noLabel": "No",
-     "url": "https://polymarket.com/event/bitcoin-above-on-november-25-2026-5pm-et/bitcoin-above-59200-on-november-25-2026-5pm-et",
-     "grade": "DIFFERENT",
+     "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-in-december-2026/will-bitcoin-dip-to-40k-in-december-2026",
+     "grade": "CLOSE",
      "auto": true,
      "reviewRequired": false,
      "flipped": false,
-     "trading": true,
      "diffs": [
       {
-       "field": "threshold",
-       "a": "59129",
-       "b": "59200",
-       "severity": "different",
-       "note": "Different threshold."
-      },
-      {
        "field": "cutoff",
-       "a": "2026-11-26T06:00:00Z",
-       "b": "2026-11-25T22:00:00Z",
-       "severity": "different",
-       "note": "Prices are taken at different times."
+       "a": "2027-01-01T00:00:00Z",
+       "b": "2027-01-01T04:59:00Z",
+       "severity": "close",
+       "note": "Cut-offs differ by more than 5 minutes."
       },
       {
        "field": "source",
-       "a": "Hyperliquid recurring market price",
-       "b": "Binance BTC/USDT 1-hour candle close",
+       "a": "BTC-USDC perp mark",
+       "b": "Binance BTC/USDT 1-minute low",
        "severity": "close",
        "note": "Different source for the same fact."
       },
       {
        "field": "window",
-       "a": "not stated",
-       "b": "3600s binance-1h-close",
+       "a": "3s hl-perp-mark-touch",
+       "b": "60s binance-1m-low",
        "severity": "close",
        "note": "Prices are sampled differently."
       },
       {
-       "field": "void",
-       "a": "protocol",
-       "b": "not stated",
-       "severity": "close",
-       "note": "Void or postponement handling not stated on both sides."
-      },
-      {
-       "field": "deadline",
-       "a": "2026-11-26T06:00:00Z",
-       "b": "2026-11-25T22:00:00Z",
-       "severity": "close",
-       "note": "One fallback deadline may arrive before the event is decided."
+       "field": "touch-direction",
+       "a": "either way",
+       "b": "dip to the level",
+       "severity": "info",
+       "note": "HIP-4 resolves on touching the level from either side; while both are open they ask the same question."
       }
      ],
      "rules": {
-      "kind": "price_binary",
+      "kind": "price_touch",
       "subjects": [
        "asset:BTC"
       ],
       "yes": {
-       "above": 59200
+       "touch": 40000
       },
       "source": "binance:BTC/USDT",
-      "sourceText": "Binance BTC/USDT 1-hour candle close",
-      "eventTime": 1795644000000,
-      "deadline": 1795644000000,
+      "sourceText": "Binance BTC/USDT 1-minute low",
+      "eventTime": null,
+      "deadline": 1798779540000,
       "threshold": {
-       "value": 59200,
-       "direction": "above",
-       "inclusive": false
+       "value": 40000,
+       "direction": "below",
+       "inclusive": true
       },
       "range": null,
       "window": {
-       "seconds": 3600,
-       "method": "binance-1h-close"
+       "seconds": 60,
+       "method": "binance-1m-low"
       },
       "countedPlay": null,
       "measure": null,
-      "voidRule": null,
+      "voidRule": "no",
       "ruleset": null,
       "extras": {
-       "precision": "as many decimals as the source shows"
+       "windowStart": "00:00 ET on the first day of the month"
       }
      },
-     "rulesText": "Bitcoin above 59,200 on November 25, 5PM ET?\n\nOutcomes: Yes / No\n\nOption: 59,200\n\nEnd date: 2026-11-25T22:00:00Z\n\nThis market will resolve to \"Yes\" if the \"Close\" price for the BTC/USDT 1 hour candle that ends on the time and date specified in the title is higher than the price specified in the title. Otherwise, this market will resolve to \"No\".\n\nThe resolution source for this market is Binance, specifically the BTC/USDT \"Close\" prices currently available at https://www.binance.com/en/trade/BTC_USDT with \"1h\" and \"Candles\" selected on the top bar.\n\nPlease note that this market is about the price according to Binance BTC/USDT, not according to other exchanges or trading pairs.\n\nPrice precision is determined by the number of decimal places in the source.\n\nResolution source: https://www.binance.com/en/trade/BTC_USDT",
+     "rulesText": "Will Bitcoin dip to $40,000 in December?\n\nOutcomes: Yes / No\n\nOption: ↓ 40,000\n\nEnd date: 2027-01-01T05:00:00Z\n\nThis market will immediately resolve to \"Yes\" if any Binance 1 minute candle for BTC/USDT during the month specified in the title (from 00:00 AM ET on the first day to 11:59 PM ET on the last), has a final Low price equal to or lower than the price specified in the title. Otherwise, this market will resolve to \"No.\"\n\nThe resolution source for this market is Binance, specifically the BTC/USDT Low prices available at https://www.binance.com/en/trade/BTC_USDT, with the chart settings on \"1m\" for one-minute candles selected on the top bar.\n\nPlease note that the outcome of this market depends solely on the price data from the Binance BTC/USDT trading pair. Prices from other exchanges, different trading pairs, or spot markets will not be considered for the resolution of this market.\n\nResolution source: https://www.binance.com/en/trade/BTC_USDT",
      "book": {
       "bids": [
        {
-        "px": 0.01,
-        "sz": 500
+        "px": 0.422,
+        "sz": 50
+       },
+       {
+        "px": 0.421,
+        "sz": 250
+       },
+       {
+        "px": 0.42,
+        "sz": 341.03
+       },
+       {
+        "px": 0.418,
+        "sz": 173
        }
       ],
       "asks": [
        {
-        "px": 0.99,
-        "sz": 163.89
+        "px": 0.445,
+        "sz": 50
+       },
+       {
+        "px": 0.446,
+        "sz": 250
+       },
+       {
+        "px": 0.447,
+        "sz": 50
+       },
+       {
+        "px": 0.448,
+        "sz": 50
        }
       ],
-      "ts": 1795637739492
+      "ts": 1796644963175
      },
-     "bookTs": 1795638079632,
-     "bid": 0.01,
-     "ask": 0.99
+     "bookTs": 1796644963184,
+     "bid": 0.422,
+     "ask": 0.445
     },
     {
-     "matchId": 285896,
+     "matchId": 422112,
      "venue": "pm",
-     "id": "pm:0x1ab85f039d83c00f24714fe716a0d7dea302d62a2f47304ddaf08f12bfb7cddf",
-     "title": "Bitcoin above 59,000 on November 25, 5PM ET?",
+     "id": "pm:0x013b5a466186f04d655c9e712cde41c01c000000000000000000000000000000",
+     "title": "Will Bitcoin dip to $37,500 in December?",
      "yesLabel": "Yes",
      "noLabel": "No",
-     "url": "https://polymarket.com/event/bitcoin-above-on-november-25-2026-5pm-et/bitcoin-above-59000-on-november-25-2026-5pm-et",
+     "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-in-december-2026/will-bitcoin-dip-to-37pt5k-in-december-2026",
      "grade": "DIFFERENT",
      "auto": true,
      "reviewRequired": false,
      "flipped": false,
-     "trading": true,
      "diffs": [
       {
        "field": "threshold",
-       "a": "59129",
-       "b": "59000",
+       "a": "40000",
+       "b": "37500",
        "severity": "different",
        "note": "Different threshold."
       },
       {
        "field": "cutoff",
-       "a": "2026-11-26T06:00:00Z",
-       "b": "2026-11-25T22:00:00Z",
-       "severity": "different",
-       "note": "Prices are taken at different times."
+       "a": "2027-01-01T00:00:00Z",
+       "b": "2027-01-01T04:59:00Z",
+       "severity": "close",
+       "note": "Cut-offs differ by more than 5 minutes."
       },
       {
        "field": "source",
-       "a": "Hyperliquid recurring market price",
-       "b": "Binance BTC/USDT 1-hour candle close",
+       "a": "BTC-USDC perp mark",
+       "b": "Binance BTC/USDT 1-minute low",
        "severity": "close",
        "note": "Different source for the same fact."
       },
       {
        "field": "window",
-       "a": "not stated",
-       "b": "3600s binance-1h-close",
+       "a": "3s hl-perp-mark-touch",
+       "b": "60s binance-1m-low",
        "severity": "close",
        "note": "Prices are sampled differently."
       },
       {
-       "field": "void",
-       "a": "protocol",
-       "b": "not stated",
-       "severity": "close",
-       "note": "Void or postponement handling not stated on both sides."
-      },
-      {
-       "field": "deadline",
-       "a": "2026-11-26T06:00:00Z",
-       "b": "2026-11-25T22:00:00Z",
-       "severity": "close",
-       "note": "One fallback deadline may arrive before the event is decided."
+       "field": "touch-direction",
+       "a": "either way",
+       "b": "dip to the level",
+       "severity": "info",
+       "note": "HIP-4 resolves on touching the level from either side; while both are open they ask the same question."
       }
      ],
      "rules": {
-      "kind": "price_binary",
+      "kind": "price_touch",
       "subjects": [
        "asset:BTC"
       ],
       "yes": {
-       "above": 59000
+       "touch": 37500
       },
       "source": "binance:BTC/USDT",
-      "sourceText": "Binance BTC/USDT 1-hour candle close",
-      "eventTime": 1795644000000,
-      "deadline": 1795644000000,
+      "sourceText": "Binance BTC/USDT 1-minute low",
+      "eventTime": null,
+      "deadline": 1798779540000,
       "threshold": {
-       "value": 59000,
-       "direction": "above",
-       "inclusive": false
+       "value": 37500,
+       "direction": "below",
+       "inclusive": true
       },
       "range": null,
       "window": {
-       "seconds": 3600,
-       "method": "binance-1h-close"
+       "seconds": 60,
+       "method": "binance-1m-low"
       },
       "countedPlay": null,
       "measure": null,
-      "voidRule": null,
+      "voidRule": "no",
       "ruleset": null,
       "extras": {
-       "precision": "as many decimals as the source shows"
+       "windowStart": "00:00 ET on the first day of the month"
       }
      },
-     "rulesText": "Bitcoin above 59,000 on November 25, 5PM ET?\n\nOutcomes: Yes / No\n\nOption: 59,000\n\nEnd date: 2026-11-25T22:00:00Z\n\nThis market will resolve to \"Yes\" if the \"Close\" price for the BTC/USDT 1 hour candle that ends on the time and date specified in the title is higher than the price specified in the title. Otherwise, this market will resolve to \"No\".\n\nThe resolution source for this market is Binance, specifically the BTC/USDT \"Close\" prices currently available at https://www.binance.com/en/trade/BTC_USDT with \"1h\" and \"Candles\" selected on the top bar.\n\nPlease note that this market is about the price according to Binance BTC/USDT, not according to other exchanges or trading pairs.\n\nPrice precision is determined by the number of decimal places in the source.\n\nResolution source: https://www.binance.com/en/trade/BTC_USDT",
+     "rulesText": "Will Bitcoin dip to $37,500 in December?\n\nOutcomes: Yes / No\n\nOption: ↓ 37,500\n\nEnd date: 2027-01-01T05:00:00Z\n\nThis market will immediately resolve to \"Yes\" if any Binance 1 minute candle for BTC/USDT during the month specified in the title (from 00:00 AM ET on the first day to 11:59 PM ET on the last), has a final Low price equal to or lower than the price specified in the title. Otherwise, this market will resolve to \"No.\"\n\nThe resolution source for this market is Binance, specifically the BTC/USDT Low prices available at https://www.binance.com/en/trade/BTC_USDT, with the chart settings on \"1m\" for one-minute candles selected on the top bar.\n\nPlease note that the outcome of this market depends solely on the price data from the Binance BTC/USDT trading pair. Prices from other exchanges, different trading pairs, or spot markets will not be considered for the resolution of this market.\n\nResolution source: https://www.binance.com/en/trade/BTC_USDT",
      "book": {
       "bids": [
        {
-        "px": 0.01,
-        "sz": 500
+        "px": 0.278,
+        "sz": 818
+       },
+       {
+        "px": 0.277,
+        "sz": 3200
+       },
+       {
+        "px": 0.276,
+        "sz": 113
+       },
+       {
+        "px": 0.275,
+        "sz": 192
        }
       ],
       "asks": [
        {
-        "px": 0.99,
-        "sz": 163.89
+        "px": 0.297,
+        "sz": 5
+       },
+       {
+        "px": 0.304,
+        "sz": 85.01
+       },
+       {
+        "px": 0.305,
+        "sz": 250
+       },
+       {
+        "px": 0.306,
+        "sz": 50
        }
       ],
-      "ts": 1795637727860
+      "ts": 1796644963167
      },
-     "bookTs": 1795638079632,
-     "bid": 0.01,
-     "ask": 0.99
+     "bookTs": 1796644963176,
+     "bid": 0.278,
+     "ask": 0.297
     },
     {
-     "matchId": 281499,
+     "matchId": 422113,
      "venue": "pm",
-     "id": "pm:0xa37b4173ecec5f0f3093e7c367191891ca618f454f3c19a81a6d1ceb6279ace5",
-     "title": "Bitcoin above 59,200 on November 25, 4PM ET?",
+     "id": "pm:0x010a39656d7b7dbf8aed93267348e1e398000000000000000000000000000000",
+     "title": "Will Bitcoin reach $100,000 in December?",
      "yesLabel": "Yes",
      "noLabel": "No",
-     "url": "https://polymarket.com/event/bitcoin-above-on-november-25-2026-4pm-et/bitcoin-above-59200-on-november-25-2026-4pm-et",
+     "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-in-december-2026/will-bitcoin-reach-100k-in-december-2026",
      "grade": "DIFFERENT",
      "auto": true,
      "reviewRequired": false,
      "flipped": false,
-     "trading": true,
      "diffs": [
       {
        "field": "threshold",
-       "a": "59129",
-       "b": "59200",
+       "a": "40000",
+       "b": "100000",
        "severity": "different",
        "note": "Different threshold."
       },
       {
        "field": "cutoff",
-       "a": "2026-11-26T06:00:00Z",
-       "b": "2026-11-25T21:00:00Z",
-       "severity": "different",
-       "note": "Prices are taken at different times."
+       "a": "2027-01-01T00:00:00Z",
+       "b": "2027-01-01T04:59:00Z",
+       "severity": "close",
+       "note": "Cut-offs differ by more than 5 minutes."
       },
       {
        "field": "source",
-       "a": "Hyperliquid recurring market price",
-       "b": "Binance BTC/USDT 1-hour candle close",
+       "a": "BTC-USDC perp mark",
+       "b": "Binance BTC/USDT 1-minute high",
        "severity": "close",
        "note": "Different source for the same fact."
       },
       {
        "field": "window",
-       "a": "not stated",
-       "b": "3600s binance-1h-close",
+       "a": "3s hl-perp-mark-touch",
+       "b": "60s binance-1m-high",
        "severity": "close",
        "note": "Prices are sampled differently."
-      },
-      {
-       "field": "void",
-       "a": "protocol",
-       "b": "not stated",
-       "severity": "close",
-       "note": "Void or postponement handling not stated on both sides."
-      },
-      {
-       "field": "deadline",
-       "a": "2026-11-26T06:00:00Z",
-       "b": "2026-11-25T21:00:00Z",
-       "severity": "close",
-       "note": "One fallback deadline may arrive before the event is decided."
       }
      ],
      "rules": {
-      "kind": "price_binary",
+      "kind": "price_touch",
       "subjects": [
        "asset:BTC"
       ],
       "yes": {
-       "above": 59200
+       "touch": 100000
       },
       "source": "binance:BTC/USDT",
-      "sourceText": "Binance BTC/USDT 1-hour candle close",
-      "eventTime": 1795640400000,
-      "deadline": 1795640400000,
+      "sourceText": "Binance BTC/USDT 1-minute high",
+      "eventTime": null,
+      "deadline": 1798779540000,
       "threshold": {
-       "value": 59200,
+       "value": 100000,
        "direction": "above",
-       "inclusive": false
+       "inclusive": true
       },
       "range": null,
       "window": {
-       "seconds": 3600,
-       "method": "binance-1h-close"
+       "seconds": 60,
+       "method": "binance-1m-high"
       },
       "countedPlay": null,
       "measure": null,
-      "voidRule": null,
+      "voidRule": "no",
       "ruleset": null,
       "extras": {
-       "precision": "as many decimals as the source shows"
+       "windowStart": "00:00 ET on the first day of the month"
       }
      },
-     "rulesText": "Bitcoin above 59,200 on November 25, 4PM ET?\n\nOutcomes: Yes / No\n\nOption: 59,200\n\nEnd date: 2026-11-25T21:00:00Z\n\nThis market will resolve to \"Yes\" if the \"Close\" price for the BTC/USDT 1 hour candle that ends on the time and date specified in the title is higher than the price specified in the title. Otherwise, this market will resolve to \"No\".\n\nThe resolution source for this market is Binance, specifically the BTC/USDT \"Close\" prices currently available at https://www.binance.com/en/trade/BTC_USDT with \"1h\" and \"Candles\" selected on the top bar.\n\nPlease note that this market is about the price according to Binance BTC/USDT, not according to other exchanges or trading pairs.\n\nPrice precision is determined by the number of decimal places in the source.\n\nResolution source: https://www.binance.com/en/trade/BTC_USDT",
+     "rulesText": "Will Bitcoin reach $100,000 in December?\n\nOutcomes: Yes / No\n\nOption: ↑ 100,000\n\nEnd date: 2027-01-01T05:00:00Z\n\nThis market will immediately resolve to \"Yes\" if any Binance 1 minute candle for BTC/USDT during the month specified in the title (from 00:00 AM ET on the first day to 11:59 PM ET on the last), has a final High price equal to or greater than the price specified in the title. Otherwise, this market will resolve to \"No.\"\n\nThe resolution source for this market is Binance, specifically the BTC/USDT High prices available at https://www.binance.com/en/trade/BTC_USDT, with the chart settings on \"1m\" for one-minute candles selected on the top bar.\n\nPlease note that the outcome of this market depends solely on the price data from the Binance BTC/USDT trading pair. Prices from other exchanges, different trading pairs, or spot markets will not be considered for the resolution of this market.\n\nResolution source: https://www.binance.com/en/trade/BTC_USDT",
      "book": {
       "bids": [
        {
-        "px": 0.01,
-        "sz": 499.99
+        "px": 0.007,
+        "sz": 214
+       },
+       {
+        "px": 0.006,
+        "sz": 20
+       },
+       {
+        "px": 0.005,
+        "sz": 234
+       },
+       {
+        "px": 0.004,
+        "sz": 20
        }
       ],
-      "asks": [],
-      "ts": 1795637744480
+      "asks": [
+       {
+        "px": 0.012,
+        "sz": 214
+       },
+       {
+        "px": 0.013,
+        "sz": 214
+       },
+       {
+        "px": 0.014,
+        "sz": 10
+       },
+       {
+        "px": 0.017,
+        "sz": 1784
+       }
+      ],
+      "ts": 1796644949924
      },
-     "bookTs": 1795638079632,
-     "bid": 0.01,
-     "ask": null
+     "bookTs": 1796644959230,
+     "bid": 0.007,
+     "ask": 0.012
     }
-   ]
+   ],
+   "pyth": null,
+   "score": null,
+   "sportsbooks": null,
+   "chainlinkCheck": null
   }
  }
 }

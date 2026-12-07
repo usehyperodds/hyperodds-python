@@ -1,0 +1,172 @@
+{
+ "result": {
+  "data": {
+   "summary": {
+    "outcome": 60722,
+    "questionId": null,
+    "role": "standalone",
+    "deployer": "hl",
+    "deployerName": "Hyperliquid",
+    "template": "recurring",
+    "kind": "price_binary",
+    "title": "BTC above 43,974 at Dec 7 06:00 UTC",
+    "label": "BTC above 43,974 at Dec 7 06:00 UTC",
+    "questionTitle": null,
+    "sideLabels": [
+     "Yes",
+     "No"
+    ],
+    "category": "crypto",
+    "subcategory": "BTC",
+    "eventTime": 1796623200000,
+    "deadline": 1796623200000,
+    "timing": {
+     "settles": 1796623200000,
+     "starts": null,
+     "by": null
+    },
+    "listedAt": 1796536821012,
+    "status": "settled",
+    "settledSide": 0,
+    "bid": null,
+    "ask": null,
+    "bookTs": null,
+    "mid": null,
+    "spread": null,
+    "depthUsd": {
+     "bid": 0,
+     "ask": 0
+    },
+    "volume24h": 51797,
+    "trades24h": 630,
+    "lastPx": 0.99959,
+    "change24h": null,
+    "fair": null,
+    "edge": null,
+    "clusterId": null,
+    "clusterSize": 0,
+    "matchGrade": null,
+    "settlementRisk": {
+     "settledBy": "protocol",
+     "deployer": "Hyperliquid",
+     "stakeHype": null,
+     "unstakingHype": null,
+     "pastDelays": {
+      "count": 312,
+      "medianMs": 17474,
+      "maxMs": 41098
+     },
+     "level": "low",
+     "note": "Settled by the protocol."
+    },
+    "pyth": null,
+    "combo": {
+     "leg": false,
+     "reason": "NOT_LISTED",
+     "opensAt": null
+    }
+   },
+   "rules": {
+    "yes": {
+     "above": 43974
+    },
+    "kind": "price_binary",
+    "range": null,
+    "extras": {
+     "period": "1d"
+    },
+    "source": "hl-recurring:BTC",
+    "window": null,
+    "measure": null,
+    "ruleset": "hip4:recurring",
+    "deadline": 1796623200000,
+    "subjects": [
+     "asset:BTC"
+    ],
+    "voidRule": "protocol",
+    "eventTime": 1796623200000,
+    "threshold": {
+     "value": 43974,
+     "direction": "above",
+     "inclusive": true
+    },
+    "sourceText": "Hyperliquid recurring market price",
+    "countedPlay": null
+   },
+   "fields": {
+    "class": "priceBinary",
+    "expiry": "20261207-0600",
+    "period": "1d",
+    "underlying": "BTC",
+    "targetPrice": "43974"
+   },
+   "questionFields": null,
+   "fair": null,
+   "book": null,
+   "trades": [
+    {
+     "tid": 1078043513671331,
+     "px": 0.99959,
+     "sz": 88,
+     "notional": 88,
+     "side": 0,
+     "takerSide": "B",
+     "at": 1796623114043
+    },
+    {
+     "tid": 129034086175515,
+     "px": 0.9998,
+     "sz": 368,
+     "notional": 368,
+     "side": 0,
+     "takerSide": "B",
+     "at": 1796623114043
+    },
+    {
+     "tid": 508423222166313,
+     "px": 0.9996,
+     "sz": 392,
+     "notional": 392,
+     "side": 0,
+     "takerSide": "B",
+     "at": 1796623114043
+    }
+   ],
+   "question": null,
+   "cluster": null,
+   "matches": [],
+   "pyth": null,
+   "score": null,
+   "sportsbooks": null,
+   "chainlinkCheck": {
+    "state": "checked",
+    "check": {
+     "outcome": 60722,
+     "feed": "BTC/USD",
+     "network": "arbitrum",
+     "proxy": "0x6ce185860a4963106506C203335A2910413708e9",
+     "page": "https://data.chain.link/feeds/arbitrum/mainnet/btc-usd",
+     "explorer": "https://arbiscan.io/address/0x6ce185860a4963106506C203335A2910413708e9",
+     "kind": "above",
+     "strike": 43974,
+     "lo": null,
+     "hi": null,
+     "priceTime": 1796623200000,
+     "settledSide": 0,
+     "verdict": "agrees",
+     "reason": null,
+     "round": {
+      "id": "36893488147419229617",
+      "answer": 47791.87074954,
+      "at": 1796623195000
+     },
+     "chainlinkSide": 0,
+     "deviationPct": 0.05,
+     "bandPct": 0.32,
+     "heartbeatS": 1755,
+     "checkedAt": 1796636118281
+    }
+   }
+  }
+ }
+}

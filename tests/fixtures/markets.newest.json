@@ -2,36 +2,37 @@
  "result": {
   "data": [
    {
-    "outcome": 47504,
+    "outcome": 62457,
     "questionId": null,
     "role": "standalone",
     "deployer": "fox",
     "deployerName": "fox",
-    "template": "binaryPrice",
+    "template": "binaryPriceExternal",
     "kind": "price_binary",
-    "title": "BTC above 60,060 at Nov 25 20:25 UTC",
-    "label": "BTC above 60,060 at Nov 25 20:25 UTC",
+    "title": "ETH above 1,478.47 at Dec 7 12:15 UTC",
+    "label": "ETH above 1,478.47 at Dec 7 12:15 UTC",
     "questionTitle": null,
     "sideLabels": [
      "Yes",
      "No"
     ],
     "category": "crypto",
-    "subcategory": "BTC",
-    "eventTime": 1795638300000,
-    "deadline": 1795638300000,
+    "subcategory": "ETH",
+    "eventTime": 1796645700000,
+    "deadline": 1796645700000,
     "timing": {
-     "settles": 1795638300000,
+     "settles": 1796645700000,
      "starts": null,
      "by": null
     },
-    "listedAt": 1795637955669,
+    "listedAt": 1796644822011,
     "status": "open",
     "settledSide": null,
-    "bid": 0.31886,
-    "ask": 0.42565,
-    "mid": 0.372255,
-    "spread": 0.10679,
+    "bid": 0.05909,
+    "ask": 0.32361,
+    "bookTs": 1796644962276,
+    "mid": 0.19135,
+    "spread": 0.26452,
     "depthUsd": {
      "bid": 0,
      "ask": 0
@@ -41,9 +42,9 @@
     "lastPx": null,
     "change24h": null,
     "fair": {
-     "p": 0.483774,
-     "lo": 0.483185,
-     "hi": 0.484319,
+     "p": 0.147151,
+     "lo": 0.139407,
+     "hi": 0.154675,
      "method": "blend",
      "singleSource": false,
      "confidence": 0.3,
@@ -51,18 +52,18 @@
       "far-from-listed-expiry",
       "mostly-realized-vol"
      ],
-     "ts": 1795638072841
+     "ts": 1796644960253
     },
     "edge": {
      "refUsd": 100,
-     "buy0": 3.316852,
-     "buy1": -17.423364,
+     "buy0": -30.365945,
+     "buy1": -12.450913,
      "sell0": null,
-     "sell1": 3.948652,
+     "sell1": -27.036775,
      "best": {
-      "side": 0,
+      "side": 1,
       "action": "buy",
-      "pts": 3.316852
+      "pts": -12.450913
      }
     },
     "clusterId": null,
@@ -71,27 +72,33 @@
     "settlementRisk": {
      "settledBy": "deployer",
      "deployer": "fox",
-     "stakeHype": 500031.06456931,
-     "unstakingHype": 360,
+     "stakeHype": 500391.6649486,
+     "unstakingHype": 0,
      "pastDelays": {
-      "count": 14496,
-      "medianMs": 6961,
-      "maxMs": 26425865
+      "count": 24106,
+      "medianMs": 8149,
+      "maxMs": 75537269
      },
-     "level": "high",
-     "note": "Settled by fox's key; 500,031 HYPE staked; 360 HYPE being withdrawn."
+     "level": "medium",
+     "note": "Settled by fox's key; 500,392 HYPE staked."
+    },
+    "pyth": null,
+    "combo": {
+     "leg": false,
+     "reason": "UNLISTED_DEPLOYER",
+     "opensAt": null
     }
    },
    {
-    "outcome": 47503,
+    "outcome": 62456,
     "questionId": null,
     "role": "standalone",
     "deployer": "fox",
     "deployerName": "fox",
     "template": "binaryPriceExternal",
     "kind": "price_binary",
-    "title": "BTC above 59,972.55 at Nov 25 20:30 UTC",
-    "label": "BTC above 59,972.55 at Nov 25 20:30 UTC",
+    "title": "BTC above 47,567.36 at Dec 7 12:15 UTC",
+    "label": "BTC above 47,567.36 at Dec 7 12:15 UTC",
     "questionTitle": null,
     "sideLabels": [
      "Yes",
@@ -99,52 +106,52 @@
     ],
     "category": "crypto",
     "subcategory": "BTC",
-    "eventTime": 1795638600000,
-    "deadline": 1795638600000,
+    "eventTime": 1796645700000,
+    "deadline": 1796645700000,
     "timing": {
-     "settles": 1795638600000,
+     "settles": 1796645700000,
      "starts": null,
      "by": null
     },
-    "listedAt": 1795637805270,
+    "listedAt": 1796644814552,
     "status": "open",
     "settledSide": null,
-    "bid": 0.4453,
-    "ask": 0.50612,
-    "mid": 0.47571,
-    "spread": 0.06082,
+    "bid": 0.1719,
+    "ask": 0.28409,
+    "bookTs": 1796644962276,
+    "mid": 0.227995,
+    "spread": 0.11219,
     "depthUsd": {
-     "bid": 35.624,
-     "ask": 40.4896
+     "bid": 0,
+     "ask": 0
     },
-    "volume24h": 994,
-    "trades24h": 19,
-    "lastPx": 0.42158,
-    "change24h": -0.11239,
+    "volume24h": 168,
+    "trades24h": 5,
+    "lastPx": 0.44367,
+    "change24h": null,
     "fair": {
-     "p": 0.54105,
-     "lo": 0.53954,
-     "hi": 0.542674,
+     "p": 0.18073,
+     "lo": 0.173717,
+     "hi": 0.187509,
      "method": "blend",
      "singleSource": false,
      "confidence": 0.3,
      "flags": [
-      "unobserved-level",
       "far-from-listed-expiry",
       "mostly-realized-vol"
      ],
-     "ts": 1795638072841
+     "ts": 1796644960253
     },
     "edge": {
      "refUsd": 100,
-     "buy0": 1.265911,
-     "buy1": -11.581016,
-     "sell0": -12.896847,
-     "sell1": 0.911155,
+     "buy0": -12.629176,
+     "buy1": -1.457497,
+     "sell0": null,
+     "sell1": -11.082568,
      "best": {
-      "side": 0,
+      "side": 1,
       "action": "buy",
-      "pts": 1.265911
+      "pts": -1.457497
      }
     },
     "clusterId": null,
@@ -153,60 +160,67 @@
     "settlementRisk": {
      "settledBy": "deployer",
      "deployer": "fox",
-     "stakeHype": 500031.06456931,
-     "unstakingHype": 360,
+     "stakeHype": 500391.6649486,
+     "unstakingHype": 0,
      "pastDelays": {
-      "count": 14496,
-      "medianMs": 6961,
-      "maxMs": 26425865
+      "count": 24106,
+      "medianMs": 8149,
+      "maxMs": 75537269
      },
-     "level": "high",
-     "note": "Settled by fox's key; 500,031 HYPE staked; 360 HYPE being withdrawn."
+     "level": "medium",
+     "note": "Settled by fox's key; 500,392 HYPE staked."
+    },
+    "pyth": null,
+    "combo": {
+     "leg": false,
+     "reason": "UNLISTED_DEPLOYER",
+     "opensAt": null
     }
    },
    {
-    "outcome": 47502,
+    "outcome": 62455,
     "questionId": null,
     "role": "standalone",
     "deployer": "out",
     "deployerName": "Outcome",
     "template": "binaryPrice",
     "kind": "price_binary",
-    "title": "ETH above 1,685.1 at Nov 25 20:30 UTC",
-    "label": "ETH above 1,685.1 at Nov 25 20:30 UTC",
+    "title": "BTC above 47,569 at Dec 7 12:15 UTC",
+    "label": "BTC above 47,569 at Dec 7 12:15 UTC",
     "questionTitle": null,
     "sideLabels": [
      "Yes",
      "No"
     ],
     "category": "crypto",
-    "subcategory": "ETH",
-    "eventTime": 1795638600000,
-    "deadline": 1795638600000,
+    "subcategory": "BTC",
+    "eventTime": 1796645700000,
+    "deadline": 1796645700000,
     "timing": {
-     "settles": 1795638600000,
+     "settles": 1796645700000,
      "starts": null,
      "by": null
     },
-    "listedAt": 1795637704190,
+    "listedAt": 1796644805679,
     "status": "open",
     "settledSide": null,
-    "bid": 0.32179,
-    "ask": 0.72479,
-    "mid": 0.52329,
-    "spread": 0.403,
+    "bid": 0.159,
+    "ask": 0.21,
+    "bookTs": 1796644962276,
+    "mid": 0.1845,
+    "spread": 0.051,
     "depthUsd": {
-     "bid": 0,
-     "ask": 0
+     "bid": 91.52522,
+     "ask": 60.02938
     },
-    "volume24h": 23,
-    "trades24h": 1,
-    "lastPx": 0.576,
-    "change24h": -0.05271,
+    "volume24h": 135,
+    "trades24h": 4,
+    "lastPx": 0.21,
+    "change24h": null,
     "fair": {
-     "p": 0.517183,
-     "lo": 0.516858,
-     "hi": 0.51752,
+     "p": 0.18384,
+     "lo": 0.176842,
+     "hi": 0.1906,
      "method": "blend",
      "singleSource": false,
      "confidence": 0.3,
@@ -214,18 +228,18 @@
       "far-from-listed-expiry",
       "mostly-realized-vol"
      ],
-     "ts": 1795638072841
+     "ts": 1796644960253
     },
     "edge": {
      "refUsd": 100,
-     "buy0": -31.470741,
-     "buy1": -24.622067,
-     "sell0": -41.409902,
-     "sell1": -41.778731,
+     "buy0": -4.761929,
+     "buy1": -2.598257,
+     "sell0": -3.270323,
+     "sell1": -3.429266,
      "best": {
       "side": 1,
       "action": "buy",
-      "pts": -24.622067
+      "pts": -2.598257
      }
     },
     "clusterId": null,
@@ -234,15 +248,21 @@
     "settlementRisk": {
      "settledBy": "deployer",
      "deployer": "Outcome",
-     "stakeHype": 508924.62384877,
+     "stakeHype": 509288.67994523,
      "unstakingHype": 0,
      "pastDelays": {
-      "count": 9159,
-      "medianMs": 8064,
+      "count": 13169,
+      "medianMs": 4181,
       "maxMs": 596394370
      },
      "level": "medium",
-     "note": "Settled by Outcome's key; 508,925 HYPE staked."
+     "note": "Settled by Outcome's key; 509,289 HYPE staked."
+    },
+    "pyth": null,
+    "combo": {
+     "leg": true,
+     "reason": null,
+     "opensAt": null
     }
    }
   ]

@@ -1,35 +1,108 @@
 {
- "asOf": null,
- "through": null,
- "records": 0,
- "settled": 0,
- "settlementsRoot": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "asOf": "2026-12-07T00:05:30.481Z",
+ "through": "2026-12-06",
+ "records": 5,
+ "settled": 14,
+ "settlementsRoot": "7b1e631514f01b2124caec0974090f1a512a1820dd835b0f96c5f952be5c4747",
  "baselines": [
   {
    "key": "fair",
    "label": "Hyperodds fair line",
-   "n": 0,
-   "brier": null,
-   "nFair": 0,
-   "skillFair": null,
+   "n": 1,
+   "brier": 0.011449,
+   "nFair": 1,
+   "skillFair": 0,
    "skillFairLow": null,
-   "nMarket": 0,
-   "skillMarket": null
+   "nMarket": 1,
+   "skillMarket": -0.006465
   },
   {
    "key": "market",
    "label": "Market price",
-   "n": 0,
-   "brier": null,
+   "n": 17,
+   "brier": 0.092415,
+   "nFair": 1,
+   "skillFair": 0.006465,
+   "skillFairLow": null,
+   "nMarket": 17,
+   "skillMarket": 0
+  }
+ ],
+ "total": 6,
+ "resolved": 17,
+ "established": 0,
+ "rows": [
+  {
+   "rank": 1,
+   "forecaster": "0x03310c2ec208aceeb6387ca59a832bbac3d9cbdc",
+   "n": 1,
+   "brier": 0.25,
+   "nFair": 1,
+   "skillFair": -0.238551,
+   "skillFairLow": null,
+   "nMarket": 1,
+   "skillMarket": -0.245016,
+   "early": true
+  },
+  {
+   "rank": 2,
+   "forecaster": "0x09b978d8a01f2bac8d22780bf8357bfac78696f3",
+   "n": 8,
+   "brier": 0.2455,
    "nFair": 0,
    "skillFair": null,
    "skillFairLow": null,
-   "nMarket": 0,
-   "skillMarket": null
+   "nMarket": 8,
+   "skillMarket": -0.09564,
+   "early": true
+  },
+  {
+   "rank": 3,
+   "forecaster": "0x19e7e376e7c213b7e7e7e46cc70a5dd086daff2a",
+   "n": 4,
+   "brier": 0.271577,
+   "nFair": 0,
+   "skillFair": null,
+   "skillFairLow": null,
+   "nMarket": 4,
+   "skillMarket": -0.195711,
+   "early": true
+  },
+  {
+   "rank": 4,
+   "forecaster": "0x1563915e194d8cfba1943570603f7606a3115508",
+   "n": 2,
+   "brier": 0.138952,
+   "nFair": 0,
+   "skillFair": null,
+   "skillFairLow": null,
+   "nMarket": 2,
+   "skillMarket": -0.120674,
+   "early": true
+  },
+  {
+   "rank": 5,
+   "forecaster": "0x11fc480b24d1c27717d32ee8e0a6525ee9c2fad0",
+   "n": 1,
+   "brier": 0.249201,
+   "nFair": 0,
+   "skillFair": null,
+   "skillFairLow": null,
+   "nMarket": 1,
+   "skillMarket": -0.235628,
+   "early": true
+  },
+  {
+   "rank": 6,
+   "forecaster": "0x3a2ce4de1dff7cf970bd8827d393bc8a16c8c2ff",
+   "n": 1,
+   "brier": 0.1225,
+   "nFair": 0,
+   "skillFair": null,
+   "skillFairLow": null,
+   "nMarket": 1,
+   "skillMarket": -0.108904,
+   "early": true
   }
- ],
- "total": 0,
- "resolved": 0,
- "established": 0,
- "rows": []
+ ]
 }

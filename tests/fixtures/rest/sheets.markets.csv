@@ -1,4 +1,4 @@
 outcome,title,label,side,other_side,bid,ask,mid,last,change_24h,volume_24h,fair,fair_confidence,edge_pts,edge_side,status,result,starts_utc,settles_by_utc,category,deployer,question,url
-47504,"BTC above 60,060 at Nov 25 20:25 UTC","BTC above 60,060 at Nov 25 20:25 UTC",Yes,No,0.31886,0.42565,,,,0,0.4377,0.3,-1.29,Yes,open,,,2026-11-25 20:25:00,crypto,fox,,https://usehyperodds.com/m/47504
-47497,"BTC above 60,050 at Nov 25 20:30 UTC","BTC above 60,050 at Nov 25 20:30 UTC",Yes,No,0.41,0.47,0.44,0.64,-0.2,27,0.4733,0.3,-1.27,Yes,open,,,2026-11-25 20:30:00,crypto,fox,,https://usehyperodds.com/m/47497
-47500,"BTC above 60,038 at Nov 25 20:30 UTC","BTC above 60,038 at Nov 25 20:30 UTC",Yes,No,0.46,0.51193,0.485965,0.47899,-0.174035,70,0.4978,0.3,-2.57,Yes,open,,,2026-11-25 20:30:00,crypto,Outcome,,https://usehyperodds.com/m/47500
+62452,"BTC above 47,560 at Dec 7 12:05 UTC","BTC above 47,560 at Dec 7 12:05 UTC",Yes,No,0.00031,0.27031,,,,0,0.0166,0.3,-1.7,No,open,,,2026-12-07 12:05:00,crypto,fox,,https://usehyperodds.com/m/62452
+62449,"BTC above 47,600 at Dec 7 12:15 UTC","BTC above 47,600 at Dec 7 12:15 UTC",Yes,No,0.11,0.2,0.155,,,0,0.1416,0.3,-3.52,No,open,,,2026-12-07 12:15:00,crypto,fox,,https://usehyperodds.com/m/62449
+62450,ANT above 123.05 at Dec 7 12:15 UTC,ANT above 123.05 at Dec 7 12:15 UTC,Yes,No,0.22052,0.26414,0.24233,,,0,,,,,open,,,2026-12-07 12:15:00,equities,fox,,https://usehyperodds.com/m/62450

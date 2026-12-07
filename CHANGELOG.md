@@ -21,6 +21,10 @@ Notable changes to `hyperodds`, newest first. Versions follow
 - `to_dataframe()` on every list and on books, questions, clusters, comparisons, sheets and the
   forecast board, and `matches_dataframe()` to set HIP-4 beside each matched Polymarket and Kalshi
   market.
+- Each market's book time, the Pyth feed it settles on and whether Totalis takes it as a combo
+  leg. `ho.markets.get()` adds a game's score and its DraftKings, FanDuel and Pinnacle moneyline,
+  Pyth's latest price, and Chainlink's check of a settled price market.
+- The market title and side each forecast in the record was signed with.
 - Pacing below the API's request budget, and retries that wait as long as a 429 asks.
 - `notebooks/hip4-in-colab.ipynb`, every live HIP-4 market in pandas from Google Colab.
 

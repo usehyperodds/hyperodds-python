@@ -1,61 +1,56 @@
 {
  "result": {
   "data": {
-   "total": 301,
+   "total": 283,
    "categories": [
     {
      "key": "sports",
-     "n": 157
+     "n": 125
     },
     {
      "key": "crypto",
-     "n": 79
+     "n": 71
+    },
+    {
+     "key": "other",
+     "n": 25
+    },
+    {
+     "key": "equities",
+     "n": 21
     },
     {
      "key": "indices",
      "n": 20
     },
     {
-     "key": "equities",
+     "key": "commodities",
      "n": 18
     },
     {
-     "key": "commodities",
-     "n": 13
-    },
-    {
-     "key": "ipo",
-     "n": 10
-    },
-    {
      "key": "macro",
-     "n": 4
+     "n": 3
     }
    ],
    "deployers": [
     {
      "key": "out",
-     "n": 194,
+     "n": 164,
      "name": "Outcome"
     },
     {
      "key": "skew",
-     "n": 72,
+     "n": 102,
      "name": "Skew"
     },
     {
      "key": "fox",
-     "n": 17,
+     "n": 10,
      "name": "fox"
     },
     {
-     "key": "txyz",
-     "n": 10,
-     "name": "trade[XYZ]"
-    },
-    {
      "key": "hl",
-     "n": 8,
+     "n": 7,
      "name": "Hyperliquid"
     }
    ]

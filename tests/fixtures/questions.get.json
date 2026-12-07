@@ -1,156 +1,77 @@
 {
  "result": {
   "data": {
-   "question": 200,
-   "title": "NFL 2027 winner",
+   "question": 430,
+   "title": "NBA 2026/2027 winner",
    "template": "sportsTournamentWinner",
    "kind": "tournament_winner",
    "category": "sports",
    "deployer": "out",
    "eventTime": null,
-   "deadline": 1803211200000,
+   "deadline": 1814399940000,
    "outcomes": [
     {
-     "outcome": 1487,
-     "questionId": 200,
+     "outcome": 11492,
+     "questionId": 430,
      "role": "named",
      "deployer": "out",
      "deployerName": "Outcome",
      "template": "sportsTournamentParticipant",
      "kind": "tournament_winner",
-     "title": "NFL 2027 winner: Los Angeles Rams",
-     "label": "Los Angeles Rams",
-     "questionTitle": "NFL 2027 winner",
+     "title": "NBA 2026/2027 winner: Oklahoma City Thunder",
+     "label": "Oklahoma City Thunder",
+     "questionTitle": "NBA 2026/2027 winner",
      "sideLabels": [
       "Yes",
       "No"
      ],
      "category": "sports",
-     "subcategory": "NFL",
+     "subcategory": "NBA",
      "eventTime": null,
-     "deadline": 1803211200000,
+     "deadline": 1814399940000,
      "timing": {
       "settles": null,
       "starts": null,
-      "by": 1803211200000
+      "by": 1814399940000
      },
      "listedAt": null,
      "status": "open",
      "settledSide": null,
-     "bid": 0.04232,
-     "ask": 0.04268,
-     "mid": 0.0425,
-     "spread": 0.00036,
+     "bid": 0.08961,
+     "ask": 0.09177,
+     "bookTs": 1796644962276,
+     "mid": 0.09069,
+     "spread": 0.00216,
      "depthUsd": {
-      "bid": 98.49554,
-      "ask": 163.20457
+      "bid": 2400.53348,
+      "ask": 440.11652
      },
-     "volume24h": 5155,
-     "trades24h": 43,
-     "lastPx": 0.04268,
-     "change24h": 0.00289,
+     "volume24h": 24109,
+     "trades24h": 562,
+     "lastPx": 0.09235,
+     "change24h": 0.00221,
      "fair": {
-      "p": 0.043121,
-      "lo": 0.04104,
-      "hi": 0.045201,
-      "method": "consensus",
-      "singleSource": true,
-      "confidence": 0.597,
-      "flags": [
-       "single-source"
-      ],
-      "ts": 1795638081695
-     },
-     "edge": {
-      "refUsd": 100,
-      "buy0": -0.075305,
-      "buy1": -0.214021,
-      "sell0": null,
-      "sell1": -0.051736,
-      "best": {
-       "side": 0,
-       "action": "buy",
-       "pts": -0.075305
-      }
-     },
-     "clusterId": null,
-     "clusterSize": 0,
-     "matchGrade": "SAME",
-     "settlementRisk": {
-      "settledBy": "deployer",
-      "deployer": "Outcome",
-      "stakeHype": 508924.62384877,
-      "unstakingHype": 0,
-      "pastDelays": {
-       "count": 9159,
-       "medianMs": 8064,
-       "maxMs": 596394370
-      },
-      "level": "medium",
-      "note": "Settled by Outcome's key; 508,925 HYPE staked."
-     }
-    },
-    {
-     "outcome": 1488,
-     "questionId": 200,
-     "role": "named",
-     "deployer": "out",
-     "deployerName": "Outcome",
-     "template": "sportsTournamentParticipant",
-     "kind": "tournament_winner",
-     "title": "NFL 2027 winner: Buffalo Bills",
-     "label": "Buffalo Bills",
-     "questionTitle": "NFL 2027 winner",
-     "sideLabels": [
-      "Yes",
-      "No"
-     ],
-     "category": "sports",
-     "subcategory": "NFL",
-     "eventTime": null,
-     "deadline": 1803211200000,
-     "timing": {
-      "settles": null,
-      "starts": null,
-      "by": 1803211200000
-     },
-     "listedAt": null,
-     "status": "open",
-     "settledSide": null,
-     "bid": 0.15425,
-     "ask": 0.15426,
-     "mid": 0.154255,
-     "spread": 1e-05,
-     "depthUsd": {
-      "bid": 1273.17648,
-      "ask": 665.7316
-     },
-     "volume24h": 1301126,
-     "trades24h": 19867,
-     "lastPx": 0.15426,
-     "change24h": 0.001205,
-     "fair": {
-      "p": 0.157715,
-      "lo": 0.151166,
-      "hi": 0.164264,
+      "p": 0.105626,
+      "lo": 0.100626,
+      "hi": 0.110626,
       "method": "consensus",
       "singleSource": true,
       "confidence": 0.57,
       "flags": [
        "single-source"
       ],
-      "ts": 1795638081695
+      "ts": 1796644963977
      },
      "edge": {
       "refUsd": 100,
-      "buy0": 0.316522,
-      "buy1": -0.464421,
-      "sell0": -0.361441,
-      "sell1": 0.260443,
+      "buy0": 0.872956,
+      "buy1": -1.726799,
+      "sell0": -1.608345,
+      "sell1": 1.281446,
       "best": {
        "side": 0,
        "action": "buy",
-       "pts": 0.316522
+       "pts": 0.872956
       }
      },
      "clusterId": null,
@@ -159,238 +80,172 @@
      "settlementRisk": {
       "settledBy": "deployer",
       "deployer": "Outcome",
-      "stakeHype": 508924.62384877,
+      "stakeHype": 509288.67994523,
       "unstakingHype": 0,
       "pastDelays": {
-       "count": 9159,
-       "medianMs": 8064,
+       "count": 13169,
+       "medianMs": 4181,
        "maxMs": 596394370
       },
       "level": "medium",
-      "note": "Settled by Outcome's key; 508,925 HYPE staked."
+      "note": "Settled by Outcome's key; 509,289 HYPE staked."
+     },
+     "pyth": null,
+     "combo": {
+      "leg": false,
+      "reason": "OUTSIDE_WINDOW",
+      "opensAt": 1813795140000
      }
     },
     {
-     "outcome": 1489,
-     "questionId": 200,
+     "outcome": 11493,
+     "questionId": 430,
      "role": "named",
      "deployer": "out",
      "deployerName": "Outcome",
      "template": "sportsTournamentParticipant",
      "kind": "tournament_winner",
-     "title": "NFL 2027 winner: Baltimore Ravens",
-     "label": "Baltimore Ravens",
-     "questionTitle": "NFL 2027 winner",
+     "title": "NBA 2026/2027 winner: San Antonio Spurs",
+     "label": "San Antonio Spurs",
+     "questionTitle": "NBA 2026/2027 winner",
      "sideLabels": [
       "Yes",
       "No"
      ],
      "category": "sports",
-     "subcategory": "NFL",
+     "subcategory": "NBA",
      "eventTime": null,
-     "deadline": 1803211200000,
+     "deadline": 1814399940000,
      "timing": {
       "settles": null,
       "starts": null,
-      "by": 1803211200000
+      "by": 1814399940000
      },
      "listedAt": null,
      "status": "open",
      "settledSide": null,
-     "bid": 0.0015,
-     "ask": 0.00228,
-     "mid": 0.00189,
-     "spread": 0.00078,
+     "bid": 0.24507,
+     "ask": 0.24513,
+     "bookTs": 1796644962276,
+     "mid": 0.2451,
+     "spread": 6e-05,
      "depthUsd": {
-      "bid": 3.075,
-      "ask": 17.87188
+      "bid": 5167.78907,
+      "ask": 1192.04054
+     },
+     "volume24h": 1443993,
+     "trades24h": 32507,
+     "lastPx": 0.24513,
+     "change24h": 0.00059,
+     "fair": {
+      "p": 0.255502,
+      "lo": 0.246004,
+      "hi": 0.265001,
+      "method": "consensus",
+      "singleSource": true,
+      "confidence": 0.57,
+      "flags": [
+       "single-source"
+      ],
+      "ts": 1796644963977
+     },
+     "edge": {
+      "refUsd": 100,
+      "buy0": 0.897723,
+      "buy1": -1.147456,
+      "sell0": -1.068871,
+      "sell1": 0.939311,
+      "best": {
+       "side": 0,
+       "action": "buy",
+       "pts": 0.897723
+      }
+     },
+     "clusterId": null,
+     "clusterSize": 0,
+     "matchGrade": "SAME",
+     "settlementRisk": {
+      "settledBy": "deployer",
+      "deployer": "Outcome",
+      "stakeHype": 509288.67994523,
+      "unstakingHype": 0,
+      "pastDelays": {
+       "count": 13169,
+       "medianMs": 4181,
+       "maxMs": 596394370
+      },
+      "level": "medium",
+      "note": "Settled by Outcome's key; 509,289 HYPE staked."
+     },
+     "pyth": null,
+     "combo": {
+      "leg": false,
+      "reason": "OUTSIDE_WINDOW",
+      "opensAt": 1813795140000
+     }
+    },
+    {
+     "outcome": 11494,
+     "questionId": 430,
+     "role": "named",
+     "deployer": "out",
+     "deployerName": "Outcome",
+     "template": "sportsTournamentParticipant",
+     "kind": "tournament_winner",
+     "title": "NBA 2026/2027 winner: New York Knicks",
+     "label": "New York Knicks",
+     "questionTitle": "NBA 2026/2027 winner",
+     "sideLabels": [
+      "Yes",
+      "No"
+     ],
+     "category": "sports",
+     "subcategory": "NBA",
+     "eventTime": null,
+     "deadline": 1814399940000,
+     "timing": {
+      "settles": null,
+      "starts": null,
+      "by": 1814399940000
+     },
+     "listedAt": null,
+     "status": "open",
+     "settledSide": null,
+     "bid": 0.05493,
+     "ask": 0.05863,
+     "bookTs": 1796644962276,
+     "mid": 0.05678,
+     "spread": 0.0037,
+     "depthUsd": {
+      "bid": 267.16889,
+      "ask": 203.98234
      },
      "volume24h": 0,
      "trades24h": 0,
      "lastPx": null,
-     "change24h": -0.00144,
+     "change24h": -0.00219,
      "fair": {
-      "p": 0.001952,
-      "lo": 0.001452,
-      "hi": 0.002452,
+      "p": 0.061102,
+      "lo": 0.056102,
+      "hi": 0.066102,
       "method": "consensus",
       "singleSource": true,
-      "confidence": 0.597,
+      "confidence": 0.57,
       "flags": [
        "single-source"
       ],
-      "ts": 1795638081695
+      "ts": 1796644963977
      },
      "edge": {
       "refUsd": 100,
-      "buy0": -9.490323,
-      "buy1": -0.249987,
-      "sell0": null,
-      "sell1": -0.132521,
-      "best": {
-       "side": 1,
-       "action": "buy",
-       "pts": -0.249987
-      }
-     },
-     "clusterId": null,
-     "clusterSize": 0,
-     "matchGrade": "SAME",
-     "settlementRisk": {
-      "settledBy": "deployer",
-      "deployer": "Outcome",
-      "stakeHype": 508924.62384877,
-      "unstakingHype": 0,
-      "pastDelays": {
-       "count": 9159,
-       "medianMs": 8064,
-       "maxMs": 596394370
-      },
-      "level": "medium",
-      "note": "Settled by Outcome's key; 508,925 HYPE staked."
-     }
-    },
-    {
-     "outcome": 1490,
-     "questionId": 200,
-     "role": "named",
-     "deployer": "out",
-     "deployerName": "Outcome",
-     "template": "sportsTournamentParticipant",
-     "kind": "tournament_winner",
-     "title": "NFL 2027 winner: Seattle Seahawks",
-     "label": "Seattle Seahawks",
-     "questionTitle": "NFL 2027 winner",
-     "sideLabels": [
-      "Yes",
-      "No"
-     ],
-     "category": "sports",
-     "subcategory": "NFL",
-     "eventTime": null,
-     "deadline": 1803211200000,
-     "timing": {
-      "settles": null,
-      "starts": null,
-      "by": 1803211200000
-     },
-     "listedAt": null,
-     "status": "open",
-     "settledSide": null,
-     "bid": 0.03556,
-     "ask": 0.03558,
-     "mid": 0.03557,
-     "spread": 2e-05,
-     "depthUsd": {
-      "bid": 145.01272,
-      "ask": 131.86091
-     },
-     "volume24h": 2138,
-     "trades24h": 32,
-     "lastPx": 0.03558,
-     "change24h": -1e-05,
-     "fair": {
-      "p": 0.035003,
-      "lo": 0.033291,
-      "hi": 0.036715,
-      "method": "consensus",
-      "singleSource": true,
-      "confidence": 0.597,
-      "flags": [
-       "single-source"
-      ],
-      "ts": 1795638081695
-     },
-     "edge": {
-      "refUsd": 100,
-      "buy0": -0.437431,
-      "buy1": -0.07941,
-      "sell0": -0.023381,
-      "sell1": -0.154051,
-      "best": {
-       "side": 1,
-       "action": "buy",
-       "pts": -0.07941
-      }
-     },
-     "clusterId": null,
-     "clusterSize": 0,
-     "matchGrade": "SAME",
-     "settlementRisk": {
-      "settledBy": "deployer",
-      "deployer": "Outcome",
-      "stakeHype": 508924.62384877,
-      "unstakingHype": 0,
-      "pastDelays": {
-       "count": 9159,
-       "medianMs": 8064,
-       "maxMs": 596394370
-      },
-      "level": "medium",
-      "note": "Settled by Outcome's key; 508,925 HYPE staked."
-     }
-    },
-    {
-     "outcome": 1491,
-     "questionId": 200,
-     "role": "named",
-     "deployer": "out",
-     "deployerName": "Outcome",
-     "template": "sportsTournamentParticipant",
-     "kind": "tournament_winner",
-     "title": "NFL 2027 winner: Kansas City Chiefs",
-     "label": "Kansas City Chiefs",
-     "questionTitle": "NFL 2027 winner",
-     "sideLabels": [
-      "Yes",
-      "No"
-     ],
-     "category": "sports",
-     "subcategory": "NFL",
-     "eventTime": null,
-     "deadline": 1803211200000,
-     "timing": {
-      "settles": null,
-      "starts": null,
-      "by": 1803211200000
-     },
-     "listedAt": null,
-     "status": "open",
-     "settledSide": null,
-     "bid": 0.09091,
-     "ask": 0.09092,
-     "mid": 0.090915,
-     "spread": 1e-05,
-     "depthUsd": {
-      "bid": 2390.64068,
-      "ask": 611.22513
-     },
-     "volume24h": 1138733,
-     "trades24h": 14291,
-     "lastPx": 0.09092,
-     "change24h": 0.000245,
-     "fair": {
-      "p": 0.090883,
-      "lo": 0.086768,
-      "hi": 0.094999,
-      "method": "consensus",
-      "singleSource": true,
-      "confidence": 0.597,
-      "flags": [
-       "single-source"
-      ],
-      "ts": 1795638081695
-     },
-     "edge": {
-      "refUsd": 100,
-      "buy0": -0.023887,
-      "buy1": -0.124618,
-      "sell0": -0.006437,
-      "sell1": -0.094561,
+      "buy0": 0.047231,
+      "buy1": -0.748625,
+      "sell0": -0.647446,
+      "sell1": 0.152696,
       "best": {
        "side": 0,
        "action": "buy",
-       "pts": -0.023887
+       "pts": 0.047231
       }
      },
      "clusterId": null,
@@ -399,78 +254,346 @@
      "settlementRisk": {
       "settledBy": "deployer",
       "deployer": "Outcome",
-      "stakeHype": 508924.62384877,
+      "stakeHype": 509288.67994523,
       "unstakingHype": 0,
       "pastDelays": {
-       "count": 9159,
-       "medianMs": 8064,
+       "count": 13169,
+       "medianMs": 4181,
        "maxMs": 596394370
       },
       "level": "medium",
-      "note": "Settled by Outcome's key; 508,925 HYPE staked."
+      "note": "Settled by Outcome's key; 509,289 HYPE staked."
+     },
+     "pyth": null,
+     "combo": {
+      "leg": false,
+      "reason": "OUTSIDE_WINDOW",
+      "opensAt": 1813795140000
      }
     },
     {
-     "outcome": 1492,
-     "questionId": 200,
+     "outcome": 11495,
+     "questionId": 430,
      "role": "named",
      "deployer": "out",
      "deployerName": "Outcome",
      "template": "sportsTournamentParticipant",
      "kind": "tournament_winner",
-     "title": "NFL 2027 winner: Dallas Cowboys",
-     "label": "Dallas Cowboys",
-     "questionTitle": "NFL 2027 winner",
+     "title": "NBA 2026/2027 winner: Philadelphia 76ers",
+     "label": "Philadelphia 76ers",
+     "questionTitle": "NBA 2026/2027 winner",
      "sideLabels": [
       "Yes",
       "No"
      ],
      "category": "sports",
-     "subcategory": "NFL",
+     "subcategory": "NBA",
      "eventTime": null,
-     "deadline": 1803211200000,
+     "deadline": 1814399940000,
      "timing": {
       "settles": null,
       "starts": null,
-      "by": 1803211200000
+      "by": 1814399940000
      },
      "listedAt": null,
      "status": "open",
      "settledSide": null,
-     "bid": 0.0048,
-     "ask": 0.01126,
-     "mid": 0.00803,
-     "spread": 0.00646,
+     "bid": 0.10127,
+     "ask": 0.10361,
+     "bookTs": 1796644962276,
+     "mid": 0.10244,
+     "spread": 0.00234,
      "depthUsd": {
-      "bid": 16.29631,
-      "ask": 37.338
+      "bid": 555.05444,
+      "ask": 389.23093
+     },
+     "volume24h": 3551,
+     "trades24h": 73,
+     "lastPx": 0.10134,
+     "change24h": -0.00343,
+     "fair": {
+      "p": 0.100947,
+      "lo": 0.096427,
+      "hi": 0.105467,
+      "method": "consensus",
+      "singleSource": true,
+      "confidence": 0.597,
+      "flags": [
+       "single-source"
+      ],
+      "ts": 1796644963977
+     },
+     "edge": {
+      "refUsd": 100,
+      "buy0": -0.334748,
+      "buy1": -0.093568,
+      "sell0": 0.021692,
+      "sell1": -0.355565,
+      "best": {
+       "side": 1,
+       "action": "buy",
+       "pts": -0.093568
+      }
+     },
+     "clusterId": null,
+     "clusterSize": 0,
+     "matchGrade": "SAME",
+     "settlementRisk": {
+      "settledBy": "deployer",
+      "deployer": "Outcome",
+      "stakeHype": 509288.67994523,
+      "unstakingHype": 0,
+      "pastDelays": {
+       "count": 13169,
+       "medianMs": 4181,
+       "maxMs": 596394370
+      },
+      "level": "medium",
+      "note": "Settled by Outcome's key; 509,289 HYPE staked."
+     },
+     "pyth": null,
+     "combo": {
+      "leg": false,
+      "reason": "OUTSIDE_WINDOW",
+      "opensAt": 1813795140000
+     }
+    },
+    {
+     "outcome": 11496,
+     "questionId": 430,
+     "role": "named",
+     "deployer": "out",
+     "deployerName": "Outcome",
+     "template": "sportsTournamentParticipant",
+     "kind": "tournament_winner",
+     "title": "NBA 2026/2027 winner: Minnesota Timberwolves",
+     "label": "Minnesota Timberwolves",
+     "questionTitle": "NBA 2026/2027 winner",
+     "sideLabels": [
+      "Yes",
+      "No"
+     ],
+     "category": "sports",
+     "subcategory": "NBA",
+     "eventTime": null,
+     "deadline": 1814399940000,
+     "timing": {
+      "settles": null,
+      "starts": null,
+      "by": 1814399940000
+     },
+     "listedAt": null,
+     "status": "open",
+     "settledSide": null,
+     "bid": 0.08246,
+     "ask": 0.08725,
+     "bookTs": 1796644962276,
+     "mid": 0.084855,
+     "spread": 0.00479,
+     "depthUsd": {
+      "bid": 317.90986,
+      "ask": 224.95778
+     },
+     "volume24h": 1604,
+     "trades24h": 16,
+     "lastPx": 0.0842,
+     "change24h": -4.5e-05,
+     "fair": {
+      "p": 0.094844,
+      "lo": 0.090627,
+      "hi": 0.099062,
+      "method": "consensus",
+      "singleSource": true,
+      "confidence": 0.588,
+      "flags": [
+       "single-source"
+      ],
+      "ts": 1796644963977
+     },
+     "edge": {
+      "refUsd": 100,
+      "buy0": 0.746145,
+      "buy1": -1.365158,
+      "sell0": -1.264911,
+      "sell1": 0.667098,
+      "best": {
+       "side": 0,
+       "action": "buy",
+       "pts": 0.746145
+      }
+     },
+     "clusterId": null,
+     "clusterSize": 0,
+     "matchGrade": "SAME",
+     "settlementRisk": {
+      "settledBy": "deployer",
+      "deployer": "Outcome",
+      "stakeHype": 509288.67994523,
+      "unstakingHype": 0,
+      "pastDelays": {
+       "count": 13169,
+       "medianMs": 4181,
+       "maxMs": 596394370
+      },
+      "level": "medium",
+      "note": "Settled by Outcome's key; 509,289 HYPE staked."
+     },
+     "pyth": null,
+     "combo": {
+      "leg": false,
+      "reason": "OUTSIDE_WINDOW",
+      "opensAt": 1813795140000
+     }
+    },
+    {
+     "outcome": 11497,
+     "questionId": 430,
+     "role": "named",
+     "deployer": "out",
+     "deployerName": "Outcome",
+     "template": "sportsTournamentParticipant",
+     "kind": "tournament_winner",
+     "title": "NBA 2026/2027 winner: Boston Celtics",
+     "label": "Boston Celtics",
+     "questionTitle": "NBA 2026/2027 winner",
+     "sideLabels": [
+      "Yes",
+      "No"
+     ],
+     "category": "sports",
+     "subcategory": "NBA",
+     "eventTime": null,
+     "deadline": 1814399940000,
+     "timing": {
+      "settles": null,
+      "starts": null,
+      "by": 1814399940000
+     },
+     "listedAt": null,
+     "status": "open",
+     "settledSide": null,
+     "bid": 0.08,
+     "ask": 0.08329,
+     "bookTs": 1796644962276,
+     "mid": 0.081645,
+     "spread": 0.00329,
+     "depthUsd": {
+      "bid": 1960.19878,
+      "ask": 659.29654
+     },
+     "volume24h": 1700,
+     "trades24h": 41,
+     "lastPx": 0.08207,
+     "change24h": -0.000175,
+     "fair": {
+      "p": 0.076821,
+      "lo": 0.071821,
+      "hi": 0.081821,
+      "method": "consensus",
+      "singleSource": true,
+      "confidence": 0.57,
+      "flags": [
+       "single-source"
+      ],
+      "ts": 1796644963977
+     },
+     "edge": {
+      "refUsd": 100,
+      "buy0": -0.764615,
+      "buy1": 0.18867,
+      "sell0": 0.30947,
+      "sell1": -0.737865,
+      "best": {
+       "side": 1,
+       "action": "buy",
+       "pts": 0.18867
+      }
+     },
+     "clusterId": null,
+     "clusterSize": 0,
+     "matchGrade": "SAME",
+     "settlementRisk": {
+      "settledBy": "deployer",
+      "deployer": "Outcome",
+      "stakeHype": 509288.67994523,
+      "unstakingHype": 0,
+      "pastDelays": {
+       "count": 13169,
+       "medianMs": 4181,
+       "maxMs": 596394370
+      },
+      "level": "medium",
+      "note": "Settled by Outcome's key; 509,289 HYPE staked."
+     },
+     "pyth": null,
+     "combo": {
+      "leg": false,
+      "reason": "OUTSIDE_WINDOW",
+      "opensAt": 1813795140000
+     }
+    },
+    {
+     "outcome": 11498,
+     "questionId": 430,
+     "role": "named",
+     "deployer": "out",
+     "deployerName": "Outcome",
+     "template": "sportsTournamentParticipant",
+     "kind": "tournament_winner",
+     "title": "NBA 2026/2027 winner: Miami Heat",
+     "label": "Miami Heat",
+     "questionTitle": "NBA 2026/2027 winner",
+     "sideLabels": [
+      "Yes",
+      "No"
+     ],
+     "category": "sports",
+     "subcategory": "NBA",
+     "eventTime": null,
+     "deadline": 1814399940000,
+     "timing": {
+      "settles": null,
+      "starts": null,
+      "by": 1814399940000
+     },
+     "listedAt": null,
+     "status": "open",
+     "settledSide": null,
+     "bid": 0.03673,
+     "ask": 0.04074,
+     "bookTs": 1796644962276,
+     "mid": 0.038735,
+     "spread": 0.00401,
+     "depthUsd": {
+      "bid": 151.82337,
+      "ask": 89.5637
      },
      "volume24h": 0,
      "trades24h": 0,
      "lastPx": null,
-     "change24h": -0.01197,
+     "change24h": 0.006355,
      "fair": {
-      "p": 0.008163,
-      "lo": 0.006663,
-      "hi": 0.009663,
+      "p": 0.036794,
+      "lo": 0.035035,
+      "hi": 0.038552,
       "method": "consensus",
       "singleSource": true,
-      "confidence": 0.591,
+      "confidence": 0.597,
       "flags": [
        "single-source"
       ],
-      "ts": 1795638081695
+      "ts": 1796644963977
      },
      "edge": {
       "refUsd": 100,
-      "buy0": -4.005115,
-      "buy1": -0.47511,
-      "sell0": null,
-      "sell1": -0.408188,
+      "buy0": -1.222528,
+      "buy1": -0.148199,
+      "sell0": -0.057572,
+      "sell1": -0.490013,
       "best": {
        "side": 1,
        "action": "buy",
-       "pts": -0.47511
+       "pts": -0.148199
       }
      },
      "clusterId": null,
@@ -479,47 +602,141 @@
      "settlementRisk": {
       "settledBy": "deployer",
       "deployer": "Outcome",
-      "stakeHype": 508924.62384877,
+      "stakeHype": 509288.67994523,
       "unstakingHype": 0,
       "pastDelays": {
-       "count": 9159,
-       "medianMs": 8064,
+       "count": 13169,
+       "medianMs": 4181,
        "maxMs": 596394370
       },
       "level": "medium",
-      "note": "Settled by Outcome's key; 508,925 HYPE staked."
+      "note": "Settled by Outcome's key; 509,289 HYPE staked."
+     },
+     "pyth": null,
+     "combo": {
+      "leg": false,
+      "reason": "OUTSIDE_WINDOW",
+      "opensAt": 1813795140000
+     }
+    },
+    {
+     "outcome": 11499,
+     "questionId": 430,
+     "role": "named",
+     "deployer": "out",
+     "deployerName": "Outcome",
+     "template": "sportsTournamentParticipant",
+     "kind": "tournament_winner",
+     "title": "NBA 2026/2027 winner: Cleveland Cavaliers",
+     "label": "Cleveland Cavaliers",
+     "questionTitle": "NBA 2026/2027 winner",
+     "sideLabels": [
+      "Yes",
+      "No"
+     ],
+     "category": "sports",
+     "subcategory": "NBA",
+     "eventTime": null,
+     "deadline": 1814399940000,
+     "timing": {
+      "settles": null,
+      "starts": null,
+      "by": 1814399940000
+     },
+     "listedAt": null,
+     "status": "open",
+     "settledSide": null,
+     "bid": 0.0167,
+     "ask": 0.01883,
+     "bookTs": 1796644962276,
+     "mid": 0.017765,
+     "spread": 0.00213,
+     "depthUsd": {
+      "bid": 47.56045,
+      "ask": 29.7339
+     },
+     "volume24h": 0,
+     "trades24h": 0,
+     "lastPx": null,
+     "change24h": -0.001245,
+     "fair": {
+      "p": 0.017251,
+      "lo": 0.016391,
+      "hi": 0.018111,
+      "method": "consensus",
+      "singleSource": true,
+      "confidence": 0.597,
+      "flags": [
+       "single-source"
+      ],
+      "ts": 1796644963977
+     },
+     "edge": {
+      "refUsd": 100,
+      "buy0": -4.779571,
+      "buy1": -0.192702,
+      "sell0": null,
+      "sell1": -0.255779,
+      "best": {
+       "side": 1,
+       "action": "buy",
+       "pts": -0.192702
+      }
+     },
+     "clusterId": null,
+     "clusterSize": 0,
+     "matchGrade": "SAME",
+     "settlementRisk": {
+      "settledBy": "deployer",
+      "deployer": "Outcome",
+      "stakeHype": 509288.67994523,
+      "unstakingHype": 0,
+      "pastDelays": {
+       "count": 13169,
+       "medianMs": 4181,
+       "maxMs": 596394370
+      },
+      "level": "medium",
+      "note": "Settled by Outcome's key; 509,289 HYPE staked."
+     },
+     "pyth": null,
+     "combo": {
+      "leg": false,
+      "reason": "OUTSIDE_WINDOW",
+      "opensAt": 1813795140000
      }
     }
    ],
    "fallback": {
-    "outcome": 1486,
-    "questionId": 200,
+    "outcome": 11491,
+    "questionId": 430,
     "role": "fallback",
     "deployer": "out",
     "deployerName": "Outcome",
     "template": "fallback",
     "kind": "tournament_winner",
-    "title": "NFL 2027 winner: Other",
+    "title": "NBA 2026/2027 winner: Other",
     "label": "Other",
-    "questionTitle": "NFL 2027 winner",
+    "questionTitle": "NBA 2026/2027 winner",
     "sideLabels": [
      "Yes",
      "No"
     ],
     "category": "sports",
-    "subcategory": "NFL",
+    "subcategory": "NBA",
     "eventTime": null,
-    "deadline": 1803211200000,
+    "deadline": 1814399940000,
     "timing": {
      "settles": null,
      "starts": null,
-     "by": 1803211200000
+     "by": 1814399940000
     },
     "listedAt": null,
     "status": "open",
     "settledSide": null,
     "bid": null,
     "ask": null,
+    "bookTs": null,
     "mid": null,
     "spread": null,
     "depthUsd": {
@@ -538,24 +755,30 @@
     "settlementRisk": {
      "settledBy": "deployer",
      "deployer": "Outcome",
-     "stakeHype": 508924.62384877,
+     "stakeHype": 509288.67994523,
      "unstakingHype": 0,
      "pastDelays": {
-      "count": 9159,
-      "medianMs": 8064,
+      "count": 13169,
+      "medianMs": 4181,
       "maxMs": 596394370
      },
      "level": "medium",
-     "note": "Settled by Outcome's key; 508,925 HYPE staked."
+     "note": "Settled by Outcome's key; 509,289 HYPE staked."
+    },
+    "pyth": null,
+    "combo": {
+     "leg": false,
+     "reason": "NOT_LISTED",
+     "opensAt": null
     }
    },
    "set": {
     "complete": false,
-    "buyGap": 0.66302,
-    "sellGap": -0.67066,
-    "sumAsks": 0.33698,
-    "sumBids": 0.32934,
-    "sumFair": 0.336837
+    "buyGap": 0.27075,
+    "sellGap": -0.29323,
+    "sumAsks": 0.72925,
+    "sumBids": 0.70677,
+    "sumFair": 0.748887
    }
   }
  }

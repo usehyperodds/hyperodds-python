@@ -2,193 +2,411 @@
  "result": {
   "data": {
    "ready": true,
-   "markets": 302,
+   "markets": 331,
    "clusters": 0,
-   "metaAt": 1795637958538,
+   "metaAt": 1796644824513,
    "sources": {
+    "payout.oracle": {
+     "ok": true,
+     "lastUpdateMs": 1796644962618,
+     "counts": {
+      "assertions": 0,
+      "criticalAlerts": 0
+     }
+    },
+    "payout.oracle.sources": {
+     "ok": false,
+     "lastUpdateMs": 1796644962493,
+     "counts": {
+      "manualReviewRequired": 0
+     }
+    },
+    "research.equities": {
+     "ok": true,
+     "lastUpdateMs": 1796644960633,
+     "counts": {
+      "active": 10,
+      "queued": 0,
+      "dropped": 0,
+      "captureFaults": 0
+     }
+    },
+    "lighter-rh:catalog": {
+     "ok": true,
+     "lastUpdateMs": 1796644212298
+    },
+    "lighter-rh:stats": {
+     "ok": true,
+     "lastUpdateMs": 1796644963136
+    },
+    "lighter-rh:book:AAPL": {
+     "ok": true,
+     "lastUpdateMs": 1796640453792
+    },
+    "lighter-rh:vol:AAPL": {
+     "ok": true,
+     "lastUpdateMs": 1796644814366
+    },
+    "lighter-rh:book:AMZN": {
+     "ok": true,
+     "lastUpdateMs": 1796636110995
+    },
+    "lighter-rh:vol:AMZN": {
+     "ok": true,
+     "lastUpdateMs": 1796644814388
+    },
+    "lighter-rh:book:META": {
+     "ok": true,
+     "lastUpdateMs": 1796636111307
+    },
+    "lighter-rh:vol:META": {
+     "ok": true,
+     "lastUpdateMs": 1796644815382
+    },
+    "lighter-rh:book:MSFT": {
+     "ok": true,
+     "lastUpdateMs": 1796636111560
+    },
+    "lighter-rh:vol:MSFT": {
+     "ok": true,
+     "lastUpdateMs": 1796644815384
+    },
+    "lighter-rh:book:NVDA": {
+     "ok": true,
+     "lastUpdateMs": 1796636111799
+    },
+    "lighter-rh:vol:NVDA": {
+     "ok": true,
+     "lastUpdateMs": 1796644816363
+    },
+    "lighter-rh:book:TSLA": {
+     "ok": true,
+     "lastUpdateMs": 1796636112051
+    },
+    "lighter-rh:vol:TSLA": {
+     "ok": true,
+     "lastUpdateMs": 1796644816360
+    },
+    "lighter-rh:book:SPY": {
+     "ok": true,
+     "lastUpdateMs": 1796636112307
+    },
+    "lighter-rh:vol:SPY": {
+     "ok": true,
+     "lastUpdateMs": 1796644817375
+    },
+    "lighter-rh:book:QQQ": {
+     "ok": true,
+     "lastUpdateMs": 1796636112551
+    },
+    "lighter-rh:vol:QQQ": {
+     "ok": true,
+     "lastUpdateMs": 1796644817382
+    },
+    "lighter-rh:AAPL": {
+     "ok": true,
+     "lastUpdateMs": 1796644964232
+    },
+    "lighter-rh:AMZN": {
+     "ok": true,
+     "lastUpdateMs": 1796644956229
+    },
+    "lighter-rh:META": {
+     "ok": true,
+     "lastUpdateMs": 1796644964230
+    },
+    "lighter-rh:MSFT": {
+     "ok": true,
+     "lastUpdateMs": 1796644961267
+    },
+    "lighter-rh:NVDA": {
+     "ok": true,
+     "lastUpdateMs": 1796644964232
+    },
+    "lighter-rh:TSLA": {
+     "ok": true,
+     "lastUpdateMs": 1796644964232
+    },
+    "lighter-rh:SPY": {
+     "ok": true,
+     "lastUpdateMs": 1796644964233
+    },
+    "lighter-rh:QQQ": {
+     "ok": true,
+     "lastUpdateMs": 1796644963233
+    },
+    "lighter-rh:stream": {
+     "ok": true,
+     "lastUpdateMs": 1796644956229
+    },
+    "fair.equities": {
+     "ok": true,
+     "lastUpdateMs": 1796644960724,
+     "counts": {
+      "listed": 0,
+      "priced": 0
+     }
+    },
+    "scores": {
+     "ok": true,
+     "lastUpdateMs": 1796643340847,
+     "counts": {
+      "boards": 6,
+      "failing": 0,
+      "games": 33,
+      "markets": 117
+     }
+    },
+    "sportsbooks": {
+     "ok": true,
+     "lastUpdateMs": 1796643613772,
+     "counts": {
+      "sports": 4,
+      "failing": 0,
+      "markets": 61,
+      "reads": 20,
+      "credits": 20,
+      "remaining": 18830,
+      "used": 1170,
+      "reserve": 50,
+      "paused": 0
+     }
+    },
+    "totalis.markets": {
+     "ok": true,
+     "lastUpdateMs": 1796644945119
+    },
+    "totalis.deployment": {
+     "ok": true,
+     "lastUpdateMs": 1796644956174
+    },
     "hl.meta": {
      "ok": true,
-     "lastUpdateMs": 1795637958538
+     "lastUpdateMs": 1796644824513
     },
     "hl.ws": {
      "ok": true,
-     "lastUpdateMs": 1795638081945,
+     "lastUpdateMs": 1796644964547,
      "counts": {
       "sockets": 6,
       "open": 6,
-      "subscriptions": 555,
+      "subscriptions": 567,
       "capacity": 950,
-      "reconnects": 0
+      "reconnects": 1
      }
     },
     "hl.books": {
      "ok": true,
-     "lastUpdateMs": 1795638080490,
+     "lastUpdateMs": 1796644963475,
      "counts": {
-      "live": 277,
-      "fresh": 277,
+      "live": 283,
+      "fresh": 283,
       "missing": 0
      }
     },
     "hl.trades": {
      "ok": true,
-     "lastUpdateMs": 1795638081648
+     "lastUpdateMs": 1796644964547
     },
     "hl.ctx": {
      "ok": true,
-     "lastUpdateMs": 1795638078963
+     "lastUpdateMs": 1796644952885
     },
     "deribit:BTC": {
      "ok": true,
-     "lastUpdateMs": 1795638073579
+     "lastUpdateMs": 1796644963937
     },
     "deribit:ETH": {
      "ok": true,
-     "lastUpdateMs": 1795638073569
+     "lastUpdateMs": 1796644954874
     },
     "deribit:USDC": {
      "ok": true,
-     "lastUpdateMs": 1795638073590
+     "lastUpdateMs": 1796644954891
     },
     "bybit:BTC": {
      "ok": true,
-     "lastUpdateMs": 1795638025223
+     "lastUpdateMs": 1796644940228
     },
     "bybit:ETH": {
      "ok": true,
-     "lastUpdateMs": 1795638024786
+     "lastUpdateMs": 1796644940129
     },
     "bybit:SOL": {
      "ok": true,
-     "lastUpdateMs": 1795638024775
+     "lastUpdateMs": 1796644940807
     },
     "bybit:HYPE": {
      "ok": true,
-     "lastUpdateMs": 1795638024768
+     "lastUpdateMs": 1796644940772
     },
     "hl:meta:default": {
      "ok": true,
-     "lastUpdateMs": 1795638073771
+     "lastUpdateMs": 1796644963860
     },
     "hl:meta:xyz": {
      "ok": true,
-     "lastUpdateMs": 1795638073773
-    },
-    "hl:candles:BTC": {
-     "ok": true,
-     "lastUpdateMs": 1795637964764
-    },
-    "hl:candles:ZEC": {
-     "ok": true,
-     "lastUpdateMs": 1795637964796
-    },
-    "hl:candles:xyz:SPCX": {
-     "ok": true,
-     "lastUpdateMs": 1795637964817
-    },
-    "hl:candles:xyz:XYZ100": {
-     "ok": true,
-     "lastUpdateMs": 1795637964763
-    },
-    "hl:candles:xyz:CL": {
-     "ok": true,
-     "lastUpdateMs": 1795637965766
-    },
-    "hl:candles:xyz:GOLD": {
-     "ok": true,
-     "lastUpdateMs": 1795637965792
-    },
-    "hl:candles:xyz:SP500": {
-     "ok": true,
-     "lastUpdateMs": 1795637965766
-    },
-    "hl:candles:ETH": {
-     "ok": true,
-     "lastUpdateMs": 1795637965809
+     "lastUpdateMs": 1796644963339
     },
     "hl:candles:HYPE": {
      "ok": true,
-     "lastUpdateMs": 1795637966759
+     "lastUpdateMs": 1796644884350
     },
-    "hl:candles:xyz:MU": {
+    "hl:candles:xyz:XYZ100": {
      "ok": true,
-     "lastUpdateMs": 1795637966773
+     "lastUpdateMs": 1796644884357
     },
-    "hl:candles:xyz:SNDK": {
+    "hl:candles:BTC": {
      "ok": true,
-     "lastUpdateMs": 1795637966777
+     "lastUpdateMs": 1796644884314
     },
-    "hl:candles:xyz:SILVER": {
+    "hl:candles:xyz:SP500": {
      "ok": true,
-     "lastUpdateMs": 1795637966774
+     "lastUpdateMs": 1796644884367
+    },
+    "hl:candles:xyz:CL": {
+     "ok": true,
+     "lastUpdateMs": 1796644885310
+    },
+    "hl:candles:ETH": {
+     "ok": true,
+     "lastUpdateMs": 1796644885309
     },
     "hl:candles:xyz:ANT": {
      "ok": true,
-     "lastUpdateMs": 1795637967760
+     "lastUpdateMs": 1796644885320
     },
     "hl:candles:xyz:DRAM": {
      "ok": true,
-     "lastUpdateMs": 1795637967760
+     "lastUpdateMs": 1796644885322
     },
-    "hl:candles:xyz:SKHX": {
+    "hl:candles:xyz:SILVER": {
      "ok": true,
-     "lastUpdateMs": 1795637967809
+     "lastUpdateMs": 1796644886312
+    },
+    "hl:candles:xyz:GOLD": {
+     "ok": true,
+     "lastUpdateMs": 1796644886313
+    },
+    "hl:candles:xyz:SNDK": {
+     "ok": true,
+     "lastUpdateMs": 1796644886372
     },
     "hl:candles:xyz:NVDA": {
      "ok": true,
-     "lastUpdateMs": 1795637967760
+     "lastUpdateMs": 1796644886567
     },
     "hl:candles:SOL": {
      "ok": true,
-     "lastUpdateMs": 1795637968817
+     "lastUpdateMs": 1796644887329
+    },
+    "hl:candles:xyz:SPCX": {
+     "ok": true,
+     "lastUpdateMs": 1796644887322
+    },
+    "hl:candles:xyz:MU": {
+     "ok": true,
+     "lastUpdateMs": 1796644887442
+    },
+    "hl:candles:ZEC": {
+     "ok": true,
+     "lastUpdateMs": 1796644887473
+    },
+    "hl:candles:xyz:SKHX": {
+     "ok": true,
+     "lastUpdateMs": 1796644888318
     },
     "fair.crypto": {
      "ok": true,
-     "lastUpdateMs": 1795638072841
+     "lastUpdateMs": 1796644960253
     },
     "chainlink:BTC/USD": {
      "ok": true,
-     "lastUpdateMs": 1795638073650
+     "lastUpdateMs": 1796644963199
     },
     "chainlink:ETH/USD": {
      "ok": true,
-     "lastUpdateMs": 1795638073650
+     "lastUpdateMs": 1796644963199
     },
     "chainlink:SOL/USD": {
      "ok": true,
-     "lastUpdateMs": 1795638073650
+     "lastUpdateMs": 1796644963199
     },
     "chainlink:HYPE/USD": {
      "ok": true,
-     "lastUpdateMs": 1795638073650
+     "lastUpdateMs": 1796644963199
     },
     "chainlink:ZEC/USD": {
      "ok": true,
-     "lastUpdateMs": 1795638073650
+     "lastUpdateMs": 1796644963199
+    },
+    "chainlink:XAU/USD": {
+     "ok": true,
+     "lastUpdateMs": 1796644963199
+    },
+    "chainlink:XAG/USD": {
+     "ok": true,
+     "lastUpdateMs": 1796644963199
+    },
+    "chainlink:SPCX/USD": {
+     "ok": true,
+     "lastUpdateMs": 1796644959208
+    },
+    "chainlink:NVDA/USD": {
+     "ok": true,
+     "lastUpdateMs": 1796644959208
+    },
+    "chainlink:MU/USD": {
+     "ok": true,
+     "lastUpdateMs": 1796644959208
+    },
+    "chainlink:TSLA/USD 24/7": {
+     "ok": true,
+     "lastUpdateMs": 1796644959208
+    },
+    "chainlink:AAPL/USD": {
+     "ok": true,
+     "lastUpdateMs": 1796644959208
+    },
+    "chainlink:AMZN/USD": {
+     "ok": true,
+     "lastUpdateMs": 1796644959208
+    },
+    "chainlink:META/USD": {
+     "ok": true,
+     "lastUpdateMs": 1796644959208
+    },
+    "chainlink:MSFT/USD": {
+     "ok": true,
+     "lastUpdateMs": 1796644959208
+    },
+    "chainlink:SPY/USD": {
+     "ok": true,
+     "lastUpdateMs": 1796644959208
+    },
+    "chainlink:QQQ/USD": {
+     "ok": true,
+     "lastUpdateMs": 1796644959208
+    },
+    "chainlink-checks": {
+     "ok": true,
+     "lastUpdateMs": 1796644960566
     },
     "matcher": {
      "ok": true,
-     "lastUpdateMs": 1795638009324
+     "lastUpdateMs": 1796644957611
     },
     "fair.events": {
      "ok": true,
-     "lastUpdateMs": 1795638081695
+     "lastUpdateMs": 1796644964482
     },
     "pm.gamma": {
      "ok": true,
-     "lastUpdateMs": 1795638079627
+     "lastUpdateMs": 1796644878959
     },
     "pm.books": {
      "ok": true,
-     "lastUpdateMs": 1795638079632
-    },
-    "kx.discovery": {
-     "ok": true,
-     "lastUpdateMs": 1795637839627
-    },
-    "kx.books": {
-     "ok": true,
-     "lastUpdateMs": 1795638069679
+     "lastUpdateMs": 1796644964227
     }
    }
   }

@@ -1,3 +1,49 @@
 {
- "days": []
+ "days": [
+  {
+   "day": "2026-12-06",
+   "count": 1,
+   "root": "fe3f6d0e1195615a8dbb262f8ce2ac35914a595918d194b52cdecfac3b6883d2",
+   "sha256": "3f3e909d471825f014dbce6deb2d25bb79e8cacfec84b8a5b6147fdbe9547a6e",
+   "bytes": 588,
+   "closedAt": "2026-12-07T00:05:30.481Z",
+   "url": "https://api.usehyperodds.com/forecasts/records/2026-12-06.jsonl"
+  },
+  {
+   "day": "2026-12-02",
+   "count": 1,
+   "root": "5b5d24533d038b1c38e9f1fc67670465682943b51998a0bb520df4c767875cdc",
+   "sha256": "cbd63083051714714d49bc7ab296ea3744fdd6675a45b3e57995b2a43bc5be02",
+   "bytes": 597,
+   "closedAt": "2026-12-03T00:05:15.529Z",
+   "url": "https://api.usehyperodds.com/forecasts/records/2026-12-02.jsonl"
+  },
+  {
+   "day": "2026-12-01",
+   "count": 8,
+   "root": "d59a8f81d0ec9bf03c1c242c11dcf4828ed61b0902f4b29f9bcc530bfd7410a0",
+   "sha256": "c20fcf537d379e077d0379868c42051f9382904f0337db47593866bd41e0f59e",
+   "bytes": 4808,
+   "closedAt": "2026-12-02T00:05:14.579Z",
+   "url": "https://api.usehyperodds.com/forecasts/records/2026-12-01.jsonl"
+  },
+  {
+   "day": "2026-11-30",
+   "count": 1,
+   "root": "40a085ddc0ccbf89d74646b227503c8ada5f591c22db36d8b4ae3a8faf733497",
+   "sha256": "7ca9029a8a75b8728a605f195b97a10b713acb64198a983291b039b1b660fd41",
+   "bytes": 587,
+   "closedAt": "2026-12-01T00:05:07.186Z",
+   "url": "https://api.usehyperodds.com/forecasts/records/2026-11-30.jsonl"
+  },
+  {
+   "day": "2026-11-29",
+   "count": 24,
+   "root": "043710d6b46d2d91a2d9c134a079f924eae1dd1e071a832282bc0693388ec863",
+   "sha256": "b2515eff4b2020d21fb99f5b7d0aad838356398e8dca8938577a71126f2025c2",
+   "bytes": 14095,
+   "closedAt": "2026-11-30T00:05:28.407Z",
+   "url": "https://api.usehyperodds.com/forecasts/records/2026-11-29.jsonl"
+  }
+ ]
 }

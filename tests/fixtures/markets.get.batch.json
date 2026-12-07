@@ -1,75 +1,76 @@
 {
  "status": 207,
  "outcomes": [
-  1488,
+  11493,
   1,
-  46825
+  59652
  ],
  "body": [
   {
    "result": {
     "data": {
      "summary": {
-      "outcome": 1488,
-      "questionId": 200,
+      "outcome": 11493,
+      "questionId": 430,
       "role": "named",
       "deployer": "out",
       "deployerName": "Outcome",
       "template": "sportsTournamentParticipant",
       "kind": "tournament_winner",
-      "title": "NFL 2027 winner: Buffalo Bills",
-      "label": "Buffalo Bills",
-      "questionTitle": "NFL 2027 winner",
+      "title": "NBA 2026/2027 winner: San Antonio Spurs",
+      "label": "San Antonio Spurs",
+      "questionTitle": "NBA 2026/2027 winner",
       "sideLabels": [
        "Yes",
        "No"
       ],
       "category": "sports",
-      "subcategory": "NFL",
+      "subcategory": "NBA",
       "eventTime": null,
-      "deadline": 1803211200000,
+      "deadline": 1814399940000,
       "timing": {
        "settles": null,
        "starts": null,
-       "by": 1803211200000
+       "by": 1814399940000
       },
       "listedAt": null,
       "status": "open",
       "settledSide": null,
-      "bid": 0.15425,
-      "ask": 0.15426,
-      "mid": 0.154255,
-      "spread": 1e-05,
+      "bid": 0.24507,
+      "ask": 0.24513,
+      "bookTs": 1796644962276,
+      "mid": 0.2451,
+      "spread": 6e-05,
       "depthUsd": {
-       "bid": 1273.17648,
-       "ask": 665.7316
+       "bid": 5167.78907,
+       "ask": 1192.04054
       },
-      "volume24h": 1301126,
-      "trades24h": 19867,
-      "lastPx": 0.15426,
-      "change24h": 0.001205,
+      "volume24h": 1443993,
+      "trades24h": 32507,
+      "lastPx": 0.24513,
+      "change24h": 0.00059,
       "fair": {
-       "p": 0.157715,
-       "lo": 0.151166,
-       "hi": 0.164264,
+       "p": 0.255502,
+       "lo": 0.246004,
+       "hi": 0.265001,
        "method": "consensus",
        "singleSource": true,
        "confidence": 0.57,
        "flags": [
         "single-source"
        ],
-       "ts": 1795638081189
+       "ts": 1796644963475
       },
       "edge": {
        "refUsd": 100,
-       "buy0": 0.316522,
-       "buy1": -0.464421,
-       "sell0": -0.361441,
-       "sell1": 0.260443,
+       "buy0": 0.897723,
+       "buy1": -1.147456,
+       "sell0": -1.068871,
+       "sell1": 0.939311,
        "best": {
         "side": 0,
         "action": "buy",
-        "pts": 0.316522
+        "pts": 0.897723
        }
       },
       "clusterId": null,
@@ -78,30 +79,36 @@
       "settlementRisk": {
        "settledBy": "deployer",
        "deployer": "Outcome",
-       "stakeHype": 508924.62384877,
+       "stakeHype": 509288.67994523,
        "unstakingHype": 0,
        "pastDelays": {
-        "count": 9159,
-        "medianMs": 8064,
+        "count": 13169,
+        "medianMs": 4181,
         "maxMs": 596394370
        },
        "level": "medium",
-       "note": "Settled by Outcome's key; 508,925 HYPE staked."
+       "note": "Settled by Outcome's key; 509,289 HYPE staked."
+      },
+      "pyth": null,
+      "combo": {
+       "leg": false,
+       "reason": "OUTSIDE_WINDOW",
+       "opensAt": 1813795140000
       }
      },
      "rules": {
       "kind": "tournament_winner",
       "subjects": [
-       "competition:nfl",
-       "season:2027"
+       "competition:nba",
+       "season:2026/2027"
       ],
       "yes": {
-       "winner": "team:buffalo bills"
+       "winner": "team:san antonio spurs"
       },
-      "source": "nfl",
-      "sourceText": "USA National Football League (NFL)",
+      "source": "nba",
+      "sourceText": "National Basketball Association",
       "eventTime": null,
-      "deadline": 1803211200000,
+      "deadline": 1814399940000,
       "threshold": null,
       "range": null,
       "window": null,
@@ -112,28 +119,28 @@
       "extras": {}
      },
      "fields": {
-      "participant": "Buffalo Bills"
+      "participant": "San Antonio Spurs"
      },
      "questionFields": {
-      "competition": "USA National Football League (NFL)",
-      "officialSource": "USA National Football League (NFL)",
-      "resolutionDeadline": "20270221-1200",
-      "season": "2027",
-      "sport": "football"
+      "competition": "NBA",
+      "officialSource": "National Basketball Association",
+      "resolutionDeadline": "20270630-2359",
+      "season": "2026/2027",
+      "sport": "Basketball"
      },
      "fair": {
-      "p": 0.157715,
-      "lo": 0.151166,
-      "hi": 0.164264,
+      "p": 0.255502,
+      "lo": 0.246004,
+      "hi": 0.265001,
       "method": "consensus",
       "sources": [
        {
-        "name": "pm:0xb02f2ebd5ba67ed1018b634f7ccf88fd46e348f4a53c55cf89a55d02d9ea8611",
-        "p": 0.157715,
+        "name": "pm:0x9b9c693020bd625462107ea7963bacfefe73e678dd0e001c2d11388395a3cc2e",
+        "p": 0.255502,
         "weight": 1,
-        "ageMs": 1557,
+        "ageMs": 3125,
         "venue": "Polymarket",
-        "label": "Will the Buffalo Bills win the 2027 NFL league championship?"
+        "label": "Will San Antonio Spurs win the 2027 NBA Finals?"
        }
       ],
       "singleSource": true,
@@ -141,235 +148,156 @@
       "flags": [
        "single-source"
       ],
-      "ts": 1795638081189
+      "ts": 1796644963475
      },
      "book": {
       "bids": [
        {
-        "px": 0.15425,
-        "sz": 1251,
-        "n": 5
+        "px": 0.24507,
+        "sz": 260,
+        "n": 2
        },
        {
-        "px": 0.15424,
-        "sz": 35,
+        "px": 0.24504,
+        "sz": 45,
         "n": 1
        },
        {
-        "px": 0.15418,
-        "sz": 19,
+        "px": 0.24498,
+        "sz": 140,
         "n": 1
        },
        {
-        "px": 0.15408,
-        "sz": 500,
+        "px": 0.24477,
+        "sz": 3268,
         "n": 1
        }
       ],
       "asks": [
        {
-        "px": 0.15426,
-        "sz": 385,
-        "n": 5
-       },
-       {
-        "px": 0.15443,
-        "sz": 499,
+        "px": 0.24513,
+        "sz": 14,
         "n": 1
        },
        {
-        "px": 0.15446,
-        "sz": 35,
+        "px": 0.24536,
+        "sz": 58,
         "n": 1
        },
        {
-        "px": 0.15464,
-        "sz": 165,
-        "n": 2
+        "px": 0.24537,
+        "sz": 61,
+        "n": 1
+       },
+       {
+        "px": 0.24567,
+        "sz": 46,
+        "n": 1
        }
       ],
-      "ts": 1795638079593
+      "ts": 1796644962276
      },
      "trades": [
       {
-       "tid": 132581554201111,
-       "px": 0.15426,
-       "sz": 106,
-       "notional": 106,
+       "tid": 29378973332137,
+       "px": 0.24513,
+       "sz": 5,
+       "notional": 5,
        "side": 0,
        "takerSide": "B",
-       "at": 1795638078291
+       "at": 1796644950025
       },
       {
-       "tid": 272183088688382,
-       "px": 0.15425,
-       "sz": 58,
-       "notional": 58,
+       "tid": 592756035692140,
+       "px": 0.24507,
+       "sz": 5,
+       "notional": 5,
        "side": 0,
        "takerSide": "A",
-       "at": 1795638078291
+       "at": 1796644950025
       },
       {
-       "tid": 167465484902465,
-       "px": 0.15425,
-       "sz": 48,
-       "notional": 48,
+       "tid": 253178876063610,
+       "px": 0.24513,
+       "sz": 8,
+       "notional": 8,
        "side": 0,
-       "takerSide": "A",
-       "at": 1795638078291
+       "takerSide": "B",
+       "at": 1796644948201
       }
      ],
      "question": {
-      "question": 200,
-      "title": "NFL 2027 winner",
+      "question": 430,
+      "title": "NBA 2026/2027 winner",
       "template": "sportsTournamentWinner",
       "kind": "tournament_winner",
       "category": "sports",
       "deployer": "out",
       "eventTime": null,
-      "deadline": 1803211200000,
+      "deadline": 1814399940000,
       "outcomes": [
        {
-        "outcome": 1487,
-        "questionId": 200,
+        "outcome": 11492,
+        "questionId": 430,
         "role": "named",
         "deployer": "out",
         "deployerName": "Outcome",
         "template": "sportsTournamentParticipant",
         "kind": "tournament_winner",
-        "title": "NFL 2027 winner: Los Angeles Rams",
-        "label": "Los Angeles Rams",
-        "questionTitle": "NFL 2027 winner",
+        "title": "NBA 2026/2027 winner: Oklahoma City Thunder",
+        "label": "Oklahoma City Thunder",
+        "questionTitle": "NBA 2026/2027 winner",
         "sideLabels": [
          "Yes",
          "No"
         ],
         "category": "sports",
-        "subcategory": "NFL",
+        "subcategory": "NBA",
         "eventTime": null,
-        "deadline": 1803211200000,
+        "deadline": 1814399940000,
         "timing": {
          "settles": null,
          "starts": null,
-         "by": 1803211200000
+         "by": 1814399940000
         },
         "listedAt": null,
         "status": "open",
         "settledSide": null,
-        "bid": 0.04232,
-        "ask": 0.04268,
-        "mid": 0.0425,
-        "spread": 0.00036,
+        "bid": 0.08961,
+        "ask": 0.09177,
+        "bookTs": 1796644962276,
+        "mid": 0.09069,
+        "spread": 0.00216,
         "depthUsd": {
-         "bid": 98.49554,
-         "ask": 163.20457
+         "bid": 2400.53348,
+         "ask": 440.11652
         },
-        "volume24h": 5155,
-        "trades24h": 43,
-        "lastPx": 0.04268,
-        "change24h": 0.00289,
+        "volume24h": 24109,
+        "trades24h": 562,
+        "lastPx": 0.09235,
+        "change24h": 0.00221,
         "fair": {
-         "p": 0.043121,
-         "lo": 0.04104,
-         "hi": 0.045201,
-         "method": "consensus",
-         "singleSource": true,
-         "confidence": 0.597,
-         "flags": [
-          "single-source"
-         ],
-         "ts": 1795638081189
-        },
-        "edge": {
-         "refUsd": 100,
-         "buy0": -0.075305,
-         "buy1": -0.214021,
-         "sell0": null,
-         "sell1": -0.051736,
-         "best": {
-          "side": 0,
-          "action": "buy",
-          "pts": -0.075305
-         }
-        },
-        "clusterId": null,
-        "clusterSize": 0,
-        "matchGrade": "SAME",
-        "settlementRisk": {
-         "settledBy": "deployer",
-         "deployer": "Outcome",
-         "stakeHype": 508924.62384877,
-         "unstakingHype": 0,
-         "pastDelays": {
-          "count": 9159,
-          "medianMs": 8064,
-          "maxMs": 596394370
-         },
-         "level": "medium",
-         "note": "Settled by Outcome's key; 508,925 HYPE staked."
-        }
-       },
-       {
-        "outcome": 1488,
-        "questionId": 200,
-        "role": "named",
-        "deployer": "out",
-        "deployerName": "Outcome",
-        "template": "sportsTournamentParticipant",
-        "kind": "tournament_winner",
-        "title": "NFL 2027 winner: Buffalo Bills",
-        "label": "Buffalo Bills",
-        "questionTitle": "NFL 2027 winner",
-        "sideLabels": [
-         "Yes",
-         "No"
-        ],
-        "category": "sports",
-        "subcategory": "NFL",
-        "eventTime": null,
-        "deadline": 1803211200000,
-        "timing": {
-         "settles": null,
-         "starts": null,
-         "by": 1803211200000
-        },
-        "listedAt": null,
-        "status": "open",
-        "settledSide": null,
-        "bid": 0.15425,
-        "ask": 0.15426,
-        "mid": 0.154255,
-        "spread": 1e-05,
-        "depthUsd": {
-         "bid": 1273.17648,
-         "ask": 665.7316
-        },
-        "volume24h": 1301126,
-        "trades24h": 19867,
-        "lastPx": 0.15426,
-        "change24h": 0.001205,
-        "fair": {
-         "p": 0.157715,
-         "lo": 0.151166,
-         "hi": 0.164264,
+         "p": 0.105626,
+         "lo": 0.100626,
+         "hi": 0.110626,
          "method": "consensus",
          "singleSource": true,
          "confidence": 0.57,
          "flags": [
           "single-source"
          ],
-         "ts": 1795638081189
+         "ts": 1796644963475
         },
         "edge": {
          "refUsd": 100,
-         "buy0": 0.316522,
-         "buy1": -0.464421,
-         "sell0": -0.361441,
-         "sell1": 0.260443,
+         "buy0": 0.872956,
+         "buy1": -1.726799,
+         "sell0": -1.608345,
+         "sell1": 1.281446,
          "best": {
           "side": 0,
           "action": "buy",
-          "pts": 0.316522
+          "pts": 0.872956
          }
         },
         "clusterId": null,
@@ -378,78 +306,85 @@
         "settlementRisk": {
          "settledBy": "deployer",
          "deployer": "Outcome",
-         "stakeHype": 508924.62384877,
+         "stakeHype": 509288.67994523,
          "unstakingHype": 0,
          "pastDelays": {
-          "count": 9159,
-          "medianMs": 8064,
+          "count": 13169,
+          "medianMs": 4181,
           "maxMs": 596394370
          },
          "level": "medium",
-         "note": "Settled by Outcome's key; 508,925 HYPE staked."
+         "note": "Settled by Outcome's key; 509,289 HYPE staked."
+        },
+        "pyth": null,
+        "combo": {
+         "leg": false,
+         "reason": "OUTSIDE_WINDOW",
+         "opensAt": 1813795140000
         }
        },
        {
-        "outcome": 1489,
-        "questionId": 200,
+        "outcome": 11493,
+        "questionId": 430,
         "role": "named",
         "deployer": "out",
         "deployerName": "Outcome",
         "template": "sportsTournamentParticipant",
         "kind": "tournament_winner",
-        "title": "NFL 2027 winner: Baltimore Ravens",
-        "label": "Baltimore Ravens",
-        "questionTitle": "NFL 2027 winner",
+        "title": "NBA 2026/2027 winner: San Antonio Spurs",
+        "label": "San Antonio Spurs",
+        "questionTitle": "NBA 2026/2027 winner",
         "sideLabels": [
          "Yes",
          "No"
         ],
         "category": "sports",
-        "subcategory": "NFL",
+        "subcategory": "NBA",
         "eventTime": null,
-        "deadline": 1803211200000,
+        "deadline": 1814399940000,
         "timing": {
          "settles": null,
          "starts": null,
-         "by": 1803211200000
+         "by": 1814399940000
         },
         "listedAt": null,
         "status": "open",
         "settledSide": null,
-        "bid": 0.0015,
-        "ask": 0.00228,
-        "mid": 0.00189,
-        "spread": 0.00078,
+        "bid": 0.24507,
+        "ask": 0.24513,
+        "bookTs": 1796644962276,
+        "mid": 0.2451,
+        "spread": 6e-05,
         "depthUsd": {
-         "bid": 3.075,
-         "ask": 17.87188
+         "bid": 5167.78907,
+         "ask": 1192.04054
         },
-        "volume24h": 0,
-        "trades24h": 0,
-        "lastPx": null,
-        "change24h": -0.00144,
+        "volume24h": 1443993,
+        "trades24h": 32507,
+        "lastPx": 0.24513,
+        "change24h": 0.00059,
         "fair": {
-         "p": 0.001952,
-         "lo": 0.001452,
-         "hi": 0.002452,
+         "p": 0.255502,
+         "lo": 0.246004,
+         "hi": 0.265001,
          "method": "consensus",
          "singleSource": true,
-         "confidence": 0.597,
+         "confidence": 0.57,
          "flags": [
           "single-source"
          ],
-         "ts": 1795638081189
+         "ts": 1796644963475
         },
         "edge": {
          "refUsd": 100,
-         "buy0": -9.490323,
-         "buy1": -0.249987,
-         "sell0": null,
-         "sell1": -0.132521,
+         "buy0": 0.897723,
+         "buy1": -1.147456,
+         "sell0": -1.068871,
+         "sell1": 0.939311,
          "best": {
-          "side": 1,
+          "side": 0,
           "action": "buy",
-          "pts": -0.249987
+          "pts": 0.897723
          }
         },
         "clusterId": null,
@@ -458,47 +393,141 @@
         "settlementRisk": {
          "settledBy": "deployer",
          "deployer": "Outcome",
-         "stakeHype": 508924.62384877,
+         "stakeHype": 509288.67994523,
          "unstakingHype": 0,
          "pastDelays": {
-          "count": 9159,
-          "medianMs": 8064,
+          "count": 13169,
+          "medianMs": 4181,
           "maxMs": 596394370
          },
          "level": "medium",
-         "note": "Settled by Outcome's key; 508,925 HYPE staked."
+         "note": "Settled by Outcome's key; 509,289 HYPE staked."
+        },
+        "pyth": null,
+        "combo": {
+         "leg": false,
+         "reason": "OUTSIDE_WINDOW",
+         "opensAt": 1813795140000
+        }
+       },
+       {
+        "outcome": 11494,
+        "questionId": 430,
+        "role": "named",
+        "deployer": "out",
+        "deployerName": "Outcome",
+        "template": "sportsTournamentParticipant",
+        "kind": "tournament_winner",
+        "title": "NBA 2026/2027 winner: New York Knicks",
+        "label": "New York Knicks",
+        "questionTitle": "NBA 2026/2027 winner",
+        "sideLabels": [
+         "Yes",
+         "No"
+        ],
+        "category": "sports",
+        "subcategory": "NBA",
+        "eventTime": null,
+        "deadline": 1814399940000,
+        "timing": {
+         "settles": null,
+         "starts": null,
+         "by": 1814399940000
+        },
+        "listedAt": null,
+        "status": "open",
+        "settledSide": null,
+        "bid": 0.05493,
+        "ask": 0.05863,
+        "bookTs": 1796644962276,
+        "mid": 0.05678,
+        "spread": 0.0037,
+        "depthUsd": {
+         "bid": 267.16889,
+         "ask": 203.98234
+        },
+        "volume24h": 0,
+        "trades24h": 0,
+        "lastPx": null,
+        "change24h": -0.00219,
+        "fair": {
+         "p": 0.061102,
+         "lo": 0.056102,
+         "hi": 0.066102,
+         "method": "consensus",
+         "singleSource": true,
+         "confidence": 0.57,
+         "flags": [
+          "single-source"
+         ],
+         "ts": 1796644963475
+        },
+        "edge": {
+         "refUsd": 100,
+         "buy0": 0.047231,
+         "buy1": -0.748625,
+         "sell0": -0.647446,
+         "sell1": 0.152696,
+         "best": {
+          "side": 0,
+          "action": "buy",
+          "pts": 0.047231
+         }
+        },
+        "clusterId": null,
+        "clusterSize": 0,
+        "matchGrade": "SAME",
+        "settlementRisk": {
+         "settledBy": "deployer",
+         "deployer": "Outcome",
+         "stakeHype": 509288.67994523,
+         "unstakingHype": 0,
+         "pastDelays": {
+          "count": 13169,
+          "medianMs": 4181,
+          "maxMs": 596394370
+         },
+         "level": "medium",
+         "note": "Settled by Outcome's key; 509,289 HYPE staked."
+        },
+        "pyth": null,
+        "combo": {
+         "leg": false,
+         "reason": "OUTSIDE_WINDOW",
+         "opensAt": 1813795140000
         }
        }
       ],
       "fallback": {
-       "outcome": 1486,
-       "questionId": 200,
+       "outcome": 11491,
+       "questionId": 430,
        "role": "fallback",
        "deployer": "out",
        "deployerName": "Outcome",
        "template": "fallback",
        "kind": "tournament_winner",
-       "title": "NFL 2027 winner: Other",
+       "title": "NBA 2026/2027 winner: Other",
        "label": "Other",
-       "questionTitle": "NFL 2027 winner",
+       "questionTitle": "NBA 2026/2027 winner",
        "sideLabels": [
         "Yes",
         "No"
        ],
        "category": "sports",
-       "subcategory": "NFL",
+       "subcategory": "NBA",
        "eventTime": null,
-       "deadline": 1803211200000,
+       "deadline": 1814399940000,
        "timing": {
         "settles": null,
         "starts": null,
-        "by": 1803211200000
+        "by": 1814399940000
        },
        "listedAt": null,
        "status": "open",
        "settledSide": null,
        "bid": null,
        "ask": null,
+       "bookTs": null,
        "mid": null,
        "spread": null,
        "depthUsd": {
@@ -517,63 +546,68 @@
        "settlementRisk": {
         "settledBy": "deployer",
         "deployer": "Outcome",
-        "stakeHype": 508924.62384877,
+        "stakeHype": 509288.67994523,
         "unstakingHype": 0,
         "pastDelays": {
-         "count": 9159,
-         "medianMs": 8064,
+         "count": 13169,
+         "medianMs": 4181,
          "maxMs": 596394370
         },
         "level": "medium",
-        "note": "Settled by Outcome's key; 508,925 HYPE staked."
+        "note": "Settled by Outcome's key; 509,289 HYPE staked."
+       },
+       "pyth": null,
+       "combo": {
+        "leg": false,
+        "reason": "NOT_LISTED",
+        "opensAt": null
        }
       },
       "set": {
        "complete": false,
-       "buyGap": 0.66302,
-       "sellGap": -0.67066,
-       "sumAsks": 0.33698,
-       "sumBids": 0.32934,
-       "sumFair": 0.336837
+       "buyGap": 0.27075,
+       "sellGap": -0.29323,
+       "sumAsks": 0.72925,
+       "sumBids": 0.70677,
+       "sumFair": 0.748887
       }
      },
      "cluster": null,
      "matches": [
       {
-       "matchId": 2,
+       "matchId": 359014,
        "venue": "pm",
-       "id": "pm:0xb02f2ebd5ba67ed1018b634f7ccf88fd46e348f4a53c55cf89a55d02d9ea8611",
-       "title": "Will the Buffalo Bills win the 2027 NFL league championship?",
+       "id": "pm:0x9b9c693020bd625462107ea7963bacfefe73e678dd0e001c2d11388395a3cc2e",
+       "title": "Will San Antonio Spurs win the 2027 NBA Finals?",
        "yesLabel": "Yes",
        "noLabel": "No",
-       "url": "https://polymarket.com/event/pro-football-2027-champion-20260729185915366/will-the-buffalo-bills-win-the-2027-nfl-league-championship",
+       "url": "https://polymarket.com/event/nba-2027-champion/will-san-antonio-spurs-win-the-2027-nba-finals",
        "grade": "SAME",
        "auto": true,
        "reviewRequired": true,
        "flipped": false,
-       "trading": true,
        "diffs": [
         {
          "field": "deadline",
-         "a": "2027-02-21T12:00:00Z",
-         "b": "2027-04-01T03:59:00Z",
+         "a": "2027-06-30T23:59:00Z",
+         "b": "2027-07-01T03:59:00Z",
          "severity": "info",
-         "note": "Fallback deadlines differ; both settle the same unless the event slips past 2027-02-21T12:00:00Z."
+         "note": "Fallback deadlines differ; both settle the same unless the event slips past 2027-06-30T23:59:00Z."
         }
        ],
        "rules": {
         "kind": "tournament_winner",
         "subjects": [
-         "competition:nfl",
+         "competition:nba",
          "season:2027"
         ],
         "yes": {
-         "winner": "team:buffalo bills"
+         "winner": "team:san antonio spurs"
         },
-        "source": "nfl",
-        "sourceText": "NFL (https://www.nfl.com/)",
+        "source": "nba",
+        "sourceText": "the NBA",
         "eventTime": null,
-        "deadline": 1806551940000,
+        "deadline": 1814414340000,
         "threshold": null,
         "range": null,
         "window": null,
@@ -585,153 +619,55 @@
          "fallbackSource": "consensus of credible reporting"
         }
        },
-       "rulesText": "Will the Buffalo Bills win the 2027 NFL league championship?\n\nOutcomes: Yes / No\n\nOption: Buffalo Bills\n\nEnd date: 2027-04-01T03:59:00Z\n\nThis market will resolve according to the team that wins the 2027 NFL league championship. \n\nIf at any point it becomes impossible for a listed team to win the 2027 NFL league championship per the rules of the NFL (e.g., they are eliminated in the playoffs), the corresponding market will resolve to “No”.\n\nIf the 2027 NFL league championship game is cancelled, postponed after March 31, 2027 ET, or there is otherwise no winner declared within that timeframe, this market will resolve to “Other”.\n\nThe primary resolution source will be official information from NFL (https://www.nfl.com/); however, a consensus of credible reporting may also be used.\n\nResolution source: https://www.nfl.com/",
+       "rulesText": "Will San Antonio Spurs win the 2027 NBA Finals?\n\nOutcomes: Yes / No\n\nOption: San Antonio Spurs\n\nEnd date: 2027-07-01T03:59:00Z\n\nThis market will resolve to \"Yes\" if the listed team is determined as the champion of the NBA for the 2026-27 season. Otherwise, it will resolve to \"No\".\n\nIf at any point it becomes impossible for a listed team to be named as the champion of NBA for the 2026-27 season per the rules of NBA (e.g., participant is eliminated), the corresponding market will resolve to \"No\".\n\nIf multiple teams are declared winners, this market will resolve in favor of the team whose listed name comes first alphabetically.\n\nIf this event is cancelled, postponed after June 30, 2027, 11:59 PM ET, or a champion has not been declared within this timeframe, this market will resolve to \"Other\".\n\nThe resolution source will be official information from the NBA: however a consensus of credible reporting may also be used.",
        "book": {
         "bids": [
          {
-          "px": 0.15,
-          "sz": 74602
+          "px": 0.25,
+          "sz": 24721.22
          },
          {
-          "px": 0.14,
-          "sz": 166087.09
+          "px": 0.24,
+          "sz": 15702.09
          },
          {
-          "px": 0.13,
-          "sz": 12697.83
+          "px": 0.23,
+          "sz": 11219.69
          },
          {
-          "px": 0.12,
-          "sz": 7710
+          "px": 0.22,
+          "sz": 6569
          }
         ],
         "asks": [
          {
-          "px": 0.16,
-          "sz": 22095.21
+          "px": 0.26,
+          "sz": 20207.99
          },
          {
-          "px": 0.17,
-          "sz": 5471.29
+          "px": 0.27,
+          "sz": 7051.91
          },
          {
-          "px": 0.18,
-          "sz": 1735.73
+          "px": 0.28,
+          "sz": 9492.22
          },
          {
-          "px": 0.19,
-          "sz": 12868.55
+          "px": 0.29,
+          "sz": 4496.2
          }
         ],
-        "ts": 1795638076098
+        "ts": 1796644960341
        },
-       "bookTs": 1795638079632,
-       "bid": 0.15,
-       "ask": 0.16
-      },
-      {
-       "matchId": 3,
-       "venue": "kx",
-       "id": "kx:KXSB-27-BUF",
-       "title": "Will Buffalo win the 2027 Pro Football Championship?",
-       "yesLabel": "Buffalo",
-       "noLabel": "No",
-       "url": "https://kalshi.com/markets/kxsb",
-       "grade": "CLOSE",
-       "auto": true,
-       "reviewRequired": false,
-       "flipped": false,
-       "trading": true,
-       "diffs": [
-        {
-         "field": "source",
-         "a": "USA National Football League (NFL)",
-         "b": "AP, ESPN, Fox Sports",
-         "severity": "info",
-         "note": "Both sources publish the same official result."
-        },
-        {
-         "field": "void",
-         "a": "fallback",
-         "b": "not stated",
-         "severity": "close",
-         "note": "Void or postponement handling not stated on both sides."
-        },
-        {
-         "field": "deadline",
-         "a": "2027-02-21T12:00:00Z",
-         "b": "not stated",
-         "severity": "info",
-         "note": "Only the first market has a fallback deadline; both settle the same unless the event slips past 2027-02-21T12:00:00Z."
-        }
-       ],
-       "rules": {
-        "kind": "tournament_winner",
-        "subjects": [
-         "competition:nfl",
-         "season:2027"
-        ],
-        "yes": {
-         "winner": "team:buffalo bills"
-        },
-        "source": "espn",
-        "sourceText": "AP, ESPN, Fox Sports",
-        "eventTime": null,
-        "deadline": null,
-        "threshold": null,
-        "range": null,
-        "window": null,
-        "countedPlay": null,
-        "measure": null,
-        "voidRule": null,
-        "ruleset": null,
-        "extras": {}
-       },
-       "rulesText": "Event: 2027 Pro Football Champion (2026-27)\n\nWill Buffalo win the 2027 Pro Football Championship?\n\nYes: Buffalo\n\nIf Buffalo wins the 2027 Pro Football Championship, then the market resolves to Yes.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.\n\nEarly close: This market will close and expire after a title holder is declared.\n\nStrike: structured floor=- cap=- custom={\"football_team\":\"f9acd396-ba35-4cae-a431-a44b2af707b0\"}\n\nClose: 2029-02-13T23:30:00Z\n\nSettlement sources: AP, ESPN, Fox Sports",
-       "book": {
-        "bids": [
-         {
-          "px": 0.15,
-          "sz": 126109.64
-         },
-         {
-          "px": 0.14,
-          "sz": 775718.93
-         },
-         {
-          "px": 0.13,
-          "sz": 346535.22
-         },
-         {
-          "px": 0.12,
-          "sz": 3681.91
-         }
-        ],
-        "asks": [
-         {
-          "px": 0.16,
-          "sz": 1362686.94
-         },
-         {
-          "px": 0.17,
-          "sz": 927704.29
-         },
-         {
-          "px": 0.18,
-          "sz": 300153.86
-         },
-         {
-          "px": 0.19,
-          "sz": 367.79
-         }
-        ],
-        "ts": 1795637844672
-       },
-       "bookTs": 1795637844672,
-       "bid": 0.15,
-       "ask": 0.16
+       "bookTs": 1796644960350,
+       "bid": 0.25,
+       "ask": 0.26
       }
-     ]
+     ],
+     "pyth": null,
+     "score": null,
+     "sportsbooks": null,
+     "chainlinkCheck": null
     }
    }
   },
@@ -750,15 +686,15 @@
    "result": {
     "data": {
      "summary": {
-      "outcome": 46825,
+      "outcome": 59652,
       "questionId": null,
       "role": "standalone",
-      "deployer": "hl",
-      "deployerName": "Hyperliquid",
-      "template": "recurring",
-      "kind": "price_binary",
-      "title": "BTC above 59,129 at Nov 26 06:00 UTC",
-      "label": "BTC above 59,129 at Nov 26 06:00 UTC",
+      "deployer": "out",
+      "deployerName": "Outcome",
+      "template": "priceTouch",
+      "kind": "price_touch",
+      "title": "BTC touches 40,000 by Jan 1 2027 00:00 UTC",
+      "label": "BTC touches 40,000 by Jan 1 2027 00:00 UTC",
       "questionTitle": null,
       "sideLabels": [
        "Yes",
@@ -766,771 +702,573 @@
       ],
       "category": "crypto",
       "subcategory": "BTC",
-      "eventTime": 1795672800000,
-      "deadline": 1795672800000,
+      "eventTime": null,
+      "deadline": 1798761600000,
       "timing": {
-       "settles": 1795672800000,
+       "settles": null,
        "starts": null,
-       "by": null
+       "by": 1798761600000
       },
-      "listedAt": 1795586417475,
+      "listedAt": 1796466569947,
       "status": "open",
       "settledSide": null,
-      "bid": 0.80231,
-      "ask": 0.81717,
-      "mid": 0.80974,
-      "spread": 0.01486,
+      "bid": 0.48003,
+      "ask": 0.49553,
+      "bookTs": 1796644962276,
+      "mid": 0.48778,
+      "spread": 0.0155,
       "depthUsd": {
-       "bid": 2512.51917,
-       "ask": 1277.87036
+       "bid": 1915.14489,
+       "ask": 2042.5766
       },
-      "volume24h": 140372,
-      "trades24h": 2502,
-      "lastPx": 0.813,
-      "change24h": 0.32075,
+      "volume24h": 33784,
+      "trades24h": 527,
+      "lastPx": 0.48074,
+      "change24h": -0.08138,
       "fair": {
-       "p": 0.866718,
-       "lo": 0.858917,
-       "hi": 0.874721,
+       "p": 0.484174,
+       "lo": 0.44725,
+       "hi": 0.521705,
        "method": "options",
        "singleSource": false,
-       "confidence": 0.6,
+       "confidence": 0.3,
        "flags": [
-        "far-from-listed-expiry"
+        "touch-model"
        ],
-       "ts": 1795638072841
+       "ts": 1796644960253
       },
       "edge": {
        "refUsd": 100,
-       "buy0": 4.894112,
-       "buy1": -7.064728,
-       "sell0": -6.534295,
-       "sell1": 4.661471,
+       "buy0": -1.203343,
+       "buy1": -0.486657,
+       "sell0": -0.461864,
+       "sell1": -1.184416,
        "best": {
-        "side": 0,
+        "side": 1,
         "action": "buy",
-        "pts": 4.894112
+        "pts": -0.486657
        }
       },
       "clusterId": null,
       "clusterSize": 0,
-      "matchGrade": "DIFFERENT",
+      "matchGrade": "CLOSE",
       "settlementRisk": {
-       "settledBy": "protocol",
-       "deployer": "Hyperliquid",
-       "stakeHype": null,
-       "unstakingHype": null,
+       "settledBy": "deployer",
+       "deployer": "Outcome",
+       "stakeHype": 509288.67994523,
+       "unstakingHype": 0,
        "pastDelays": {
-        "count": 216,
-        "medianMs": 17474,
-        "maxMs": 41098
+        "count": 13169,
+        "medianMs": 4181,
+        "maxMs": 596394370
        },
-       "level": "low",
-       "note": "Settled by the protocol."
+       "level": "medium",
+       "note": "Settled by Outcome's key; 509,289 HYPE staked."
+      },
+      "pyth": null,
+      "combo": {
+       "leg": false,
+       "reason": "OUTSIDE_WINDOW",
+       "opensAt": 1798156800000
       }
      },
      "rules": {
-      "kind": "price_binary",
+      "kind": "price_touch",
       "subjects": [
        "asset:BTC"
       ],
       "yes": {
-       "above": 59129
+       "touch": 40000
       },
-      "source": "hl-recurring:BTC",
-      "sourceText": "Hyperliquid recurring market price",
-      "eventTime": 1795672800000,
-      "deadline": 1795672800000,
+      "source": "hl-mark:BTC",
+      "sourceText": "BTC-USDC perp mark",
+      "eventTime": 1798761600000,
+      "deadline": 1798761600000,
       "threshold": {
-       "value": 59129,
+       "value": 40000,
        "direction": "above",
        "inclusive": true
       },
       "range": null,
-      "window": null,
+      "window": {
+       "seconds": 3,
+       "method": "hl-perp-mark-touch"
+      },
       "countedPlay": null,
       "measure": null,
-      "voidRule": "protocol",
-      "ruleset": "hip4:recurring",
-      "extras": {
-       "period": "1d"
-      }
+      "voidRule": "no",
+      "ruleset": "hip4:priceTouch",
+      "extras": {}
      },
      "fields": {
-      "class": "priceBinary",
-      "underlying": "BTC",
-      "expiry": "20261126-0600",
-      "targetPrice": "59129",
-      "period": "1d"
+      "perp": "BTC",
+      "priceDescription": "BTC-USDC perp mark",
+      "seconds": "3",
+      "target": "40000",
+      "time": "20270101-0000"
      },
      "questionFields": null,
      "fair": {
-      "p": 0.866718,
-      "lo": 0.858917,
-      "hi": 0.874721,
+      "p": 0.484174,
+      "lo": 0.44725,
+      "hi": 0.521705,
       "method": "options",
       "sources": [
        {
         "name": "deribit",
-        "p": 0.866718,
+        "p": 0.484174,
         "weight": 1,
-        "ageMs": 10814,
+        "ageMs": 8528,
         "venue": "Deribit",
         "label": "Options surface"
        }
       ],
       "singleSource": false,
-      "confidence": 0.6,
+      "confidence": 0.3,
       "flags": [
-       "far-from-listed-expiry"
+       "touch-model"
       ],
-      "ts": 1795638072841
+      "ts": 1796644960253
      },
      "book": {
       "bids": [
        {
-        "px": 0.80231,
-        "sz": 53,
+        "px": 0.48003,
+        "sz": 800,
         "n": 1
        },
        {
-        "px": 0.802,
-        "sz": 72,
-        "n": 3
-       },
-       {
-        "px": 0.801,
-        "sz": 100,
+        "px": 0.47928,
+        "sz": 800,
         "n": 1
        },
        {
-        "px": 0.7935,
-        "sz": 25,
+        "px": 0.47801,
+        "sz": 800,
+        "n": 1
+       },
+       {
+        "px": 0.47316,
+        "sz": 800,
         "n": 1
        }
       ],
       "asks": [
        {
-        "px": 0.81717,
-        "sz": 230,
+        "px": 0.49553,
+        "sz": 800,
         "n": 1
        },
        {
-        "px": 0.81718,
-        "sz": 100,
+        "px": 0.49618,
+        "sz": 800,
         "n": 1
        },
        {
-        "px": 0.82,
-        "sz": 45,
-        "n": 2
+        "px": 0.49792,
+        "sz": 800,
+        "n": 1
        },
        {
-        "px": 0.821,
-        "sz": 22,
+        "px": 0.50266,
+        "sz": 800,
         "n": 1
        }
       ],
-      "ts": 1795638079593
+      "ts": 1796644962276
      },
      "trades": [
       {
-       "tid": 906928931559083,
-       "px": 0.813,
-       "sz": 7,
-       "notional": 7,
+       "tid": 366334259163405,
+       "px": 0.48074,
+       "sz": 199,
+       "notional": 199,
        "side": 0,
        "takerSide": "A",
-       "at": 1795637911054
+       "at": 1796644957064
       },
       {
-       "tid": 208221444020632,
-       "px": 0.78988,
-       "sz": 50,
-       "notional": 50,
+       "tid": 95074954940123,
+       "px": 0.4793,
+       "sz": 285,
+       "notional": 285,
        "side": 0,
-       "takerSide": "B",
-       "at": 1795636442635
+       "takerSide": "A",
+       "at": 1796644946415
       },
       {
-       "tid": 1047100747442328,
-       "px": 0.79663,
-       "sz": 31,
-       "notional": 31,
+       "tid": 976811821666343,
+       "px": 0.4798,
+       "sz": 602,
+       "notional": 602,
        "side": 0,
        "takerSide": "B",
-       "at": 1795636441680
+       "at": 1796644945989
       }
      ],
      "question": null,
      "cluster": null,
      "matches": [
       {
-       "matchId": 273269,
-       "venue": "kx",
-       "id": "kx:KXBTCD-26NOV2601-T59099.99",
-       "title": "Bitcoin price on Nov 26, 2026? $59,100 or above",
-       "yesLabel": "$59,100 or above",
-       "noLabel": "No",
-       "url": "https://kalshi.com/markets/kxbtcd",
-       "grade": "DIFFERENT",
-       "auto": true,
-       "reviewRequired": false,
-       "flipped": false,
-       "trading": false,
-       "diffs": [
-        {
-         "field": "threshold",
-         "a": "59129",
-         "b": "59100",
-         "severity": "different",
-         "note": "Different threshold."
-        },
-        {
-         "field": "source",
-         "a": "Hyperliquid recurring market price",
-         "b": "CF Benchmarks real-time index",
-         "severity": "close",
-         "note": "Different source for the same fact."
-        },
-        {
-         "field": "window",
-         "a": "not stated",
-         "b": "60s cf-rti-60s-avg",
-         "severity": "close",
-         "note": "Prices are sampled differently."
-        },
-        {
-         "field": "void",
-         "a": "protocol",
-         "b": "not stated",
-         "severity": "close",
-         "note": "Void or postponement handling not stated on both sides."
-        }
-       ],
-       "rules": {
-        "kind": "price_binary",
-        "subjects": [
-         "asset:BTC"
-        ],
-        "yes": {
-         "above": 59100
-        },
-        "source": "cf-benchmarks:BTC-RTI",
-        "sourceText": "CF Benchmarks real-time index",
-        "eventTime": 1795672800000,
-        "deadline": 1795672800000,
-        "threshold": {
-         "value": 59100,
-         "direction": "above",
-         "inclusive": true
-        },
-        "range": null,
-        "window": {
-         "seconds": 60,
-         "method": "cf-rti-60s-avg"
-        },
-        "countedPlay": null,
-        "measure": null,
-        "voidRule": null,
-        "ruleset": null,
-        "extras": {
-         "strike": "above 59099.99"
-        }
-       },
-       "rulesText": "Event: BTC price on Nov 26, 2026 at 1am EST? (On Nov 26, 2026 at 1am EST)\n\nBitcoin price on Nov 26, 2026?\n\nYes: $59,100 or above\n\nIf the simple average of the sixty seconds of CF Benchmarks' Bitcoin Real-Time Index (BRTI) before 1 AM EST is above 59099.99 at 1 AM EST on Nov 26, 2026, then the market resolves to Yes.\n\nNot all cryptocurrency price data is the same. While checking a source like Google or Coinbase may help guide your decision, the price used to determine this market is based on CF Benchmarks' corresponding Real Time Index (RTI). At the last minute before expiration, 60 RTI prices are collected. The official and final value is the average of these prices.\n\nStrike: greater floor=59099.99 cap=- custom={\"round_digits\":\"2\"}\n\nStrike date: 2026-11-26T06:00:00Z\n\nClose: 2026-11-26T06:00:00Z\n\nSettlement sources: CF Benchmarks",
-       "book": {
-        "bids": [],
-        "asks": [],
-        "ts": 1795637844672
-       },
-       "bookTs": 1795637844672,
-       "bid": null,
-       "ask": null
-      },
-      {
-       "matchId": 273270,
-       "venue": "kx",
-       "id": "kx:KXBTCD-26NOV2601-T59199.99",
-       "title": "Bitcoin price on Nov 26, 2026? $59,200 or above",
-       "yesLabel": "$59,200 or above",
-       "noLabel": "No",
-       "url": "https://kalshi.com/markets/kxbtcd",
-       "grade": "DIFFERENT",
-       "auto": true,
-       "reviewRequired": false,
-       "flipped": false,
-       "trading": false,
-       "diffs": [
-        {
-         "field": "threshold",
-         "a": "59129",
-         "b": "59200",
-         "severity": "different",
-         "note": "Different threshold."
-        },
-        {
-         "field": "source",
-         "a": "Hyperliquid recurring market price",
-         "b": "CF Benchmarks real-time index",
-         "severity": "close",
-         "note": "Different source for the same fact."
-        },
-        {
-         "field": "window",
-         "a": "not stated",
-         "b": "60s cf-rti-60s-avg",
-         "severity": "close",
-         "note": "Prices are sampled differently."
-        },
-        {
-         "field": "void",
-         "a": "protocol",
-         "b": "not stated",
-         "severity": "close",
-         "note": "Void or postponement handling not stated on both sides."
-        }
-       ],
-       "rules": {
-        "kind": "price_binary",
-        "subjects": [
-         "asset:BTC"
-        ],
-        "yes": {
-         "above": 59200
-        },
-        "source": "cf-benchmarks:BTC-RTI",
-        "sourceText": "CF Benchmarks real-time index",
-        "eventTime": 1795672800000,
-        "deadline": 1795672800000,
-        "threshold": {
-         "value": 59200,
-         "direction": "above",
-         "inclusive": true
-        },
-        "range": null,
-        "window": {
-         "seconds": 60,
-         "method": "cf-rti-60s-avg"
-        },
-        "countedPlay": null,
-        "measure": null,
-        "voidRule": null,
-        "ruleset": null,
-        "extras": {
-         "strike": "above 59199.99"
-        }
-       },
-       "rulesText": "Event: BTC price on Nov 26, 2026 at 1am EST? (On Nov 26, 2026 at 1am EST)\n\nBitcoin price on Nov 26, 2026?\n\nYes: $59,200 or above\n\nIf the simple average of the sixty seconds of CF Benchmarks' Bitcoin Real-Time Index (BRTI) before 1 AM EST is above 59199.99 at 1 AM EST on Nov 26, 2026, then the market resolves to Yes.\n\nNot all cryptocurrency price data is the same. While checking a source like Google or Coinbase may help guide your decision, the price used to determine this market is based on CF Benchmarks' corresponding Real Time Index (RTI). At the last minute before expiration, 60 RTI prices are collected. The official and final value is the average of these prices.\n\nStrike: greater floor=59199.99 cap=- custom={\"round_digits\":\"2\"}\n\nStrike date: 2026-11-26T06:00:00Z\n\nClose: 2026-11-26T06:00:00Z\n\nSettlement sources: CF Benchmarks",
-       "book": {
-        "bids": [],
-        "asks": [],
-        "ts": 1795637844672
-       },
-       "bookTs": 1795637844672,
-       "bid": null,
-       "ask": null
-      },
-      {
-       "matchId": 273271,
-       "venue": "kx",
-       "id": "kx:KXBTCD-26NOV2601-T58999.99",
-       "title": "Bitcoin price on Nov 26, 2026? $59,000 or above",
-       "yesLabel": "$59,000 or above",
-       "noLabel": "No",
-       "url": "https://kalshi.com/markets/kxbtcd",
-       "grade": "DIFFERENT",
-       "auto": true,
-       "reviewRequired": false,
-       "flipped": false,
-       "trading": false,
-       "diffs": [
-        {
-         "field": "threshold",
-         "a": "59129",
-         "b": "59000",
-         "severity": "different",
-         "note": "Different threshold."
-        },
-        {
-         "field": "source",
-         "a": "Hyperliquid recurring market price",
-         "b": "CF Benchmarks real-time index",
-         "severity": "close",
-         "note": "Different source for the same fact."
-        },
-        {
-         "field": "window",
-         "a": "not stated",
-         "b": "60s cf-rti-60s-avg",
-         "severity": "close",
-         "note": "Prices are sampled differently."
-        },
-        {
-         "field": "void",
-         "a": "protocol",
-         "b": "not stated",
-         "severity": "close",
-         "note": "Void or postponement handling not stated on both sides."
-        }
-       ],
-       "rules": {
-        "kind": "price_binary",
-        "subjects": [
-         "asset:BTC"
-        ],
-        "yes": {
-         "above": 59000
-        },
-        "source": "cf-benchmarks:BTC-RTI",
-        "sourceText": "CF Benchmarks real-time index",
-        "eventTime": 1795672800000,
-        "deadline": 1795672800000,
-        "threshold": {
-         "value": 59000,
-         "direction": "above",
-         "inclusive": true
-        },
-        "range": null,
-        "window": {
-         "seconds": 60,
-         "method": "cf-rti-60s-avg"
-        },
-        "countedPlay": null,
-        "measure": null,
-        "voidRule": null,
-        "ruleset": null,
-        "extras": {
-         "strike": "above 58999.99"
-        }
-       },
-       "rulesText": "Event: BTC price on Nov 26, 2026 at 1am EST? (On Nov 26, 2026 at 1am EST)\n\nBitcoin price on Nov 26, 2026?\n\nYes: $59,000 or above\n\nIf the simple average of the sixty seconds of CF Benchmarks' Bitcoin Real-Time Index (BRTI) before 1 AM EST is above 58999.99 at 1 AM EST on Nov 26, 2026, then the market resolves to Yes.\n\nNot all cryptocurrency price data is the same. While checking a source like Google or Coinbase may help guide your decision, the price used to determine this market is based on CF Benchmarks' corresponding Real Time Index (RTI). At the last minute before expiration, 60 RTI prices are collected. The official and final value is the average of these prices.\n\nStrike: greater floor=58999.99 cap=- custom={\"round_digits\":\"2\"}\n\nStrike date: 2026-11-26T06:00:00Z\n\nClose: 2026-11-26T06:00:00Z\n\nSettlement sources: CF Benchmarks",
-       "book": {
-        "bids": [],
-        "asks": [],
-        "ts": 1795637844672
-       },
-       "bookTs": 1795637844672,
-       "bid": null,
-       "ask": null
-      },
-      {
-       "matchId": 285895,
+       "matchId": 422111,
        "venue": "pm",
-       "id": "pm:0x5e045563b8d1928f91b6a57206c6d0b150df00b69d62d0aa19846925eac40d47",
-       "title": "Bitcoin above 59,200 on November 25, 5PM ET?",
+       "id": "pm:0x01b6d7316273dc8d1b6bdd7fa005f2bc7e000000000000000000000000000000",
+       "title": "Will Bitcoin dip to $40,000 in December?",
        "yesLabel": "Yes",
        "noLabel": "No",
-       "url": "https://polymarket.com/event/bitcoin-above-on-november-25-2026-5pm-et/bitcoin-above-59200-on-november-25-2026-5pm-et",
-       "grade": "DIFFERENT",
+       "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-in-december-2026/will-bitcoin-dip-to-40k-in-december-2026",
+       "grade": "CLOSE",
        "auto": true,
        "reviewRequired": false,
        "flipped": false,
-       "trading": true,
        "diffs": [
         {
-         "field": "threshold",
-         "a": "59129",
-         "b": "59200",
-         "severity": "different",
-         "note": "Different threshold."
-        },
-        {
          "field": "cutoff",
-         "a": "2026-11-26T06:00:00Z",
-         "b": "2026-11-25T22:00:00Z",
-         "severity": "different",
-         "note": "Prices are taken at different times."
+         "a": "2027-01-01T00:00:00Z",
+         "b": "2027-01-01T04:59:00Z",
+         "severity": "close",
+         "note": "Cut-offs differ by more than 5 minutes."
         },
         {
          "field": "source",
-         "a": "Hyperliquid recurring market price",
-         "b": "Binance BTC/USDT 1-hour candle close",
+         "a": "BTC-USDC perp mark",
+         "b": "Binance BTC/USDT 1-minute low",
          "severity": "close",
          "note": "Different source for the same fact."
         },
         {
          "field": "window",
-         "a": "not stated",
-         "b": "3600s binance-1h-close",
+         "a": "3s hl-perp-mark-touch",
+         "b": "60s binance-1m-low",
          "severity": "close",
          "note": "Prices are sampled differently."
         },
         {
-         "field": "void",
-         "a": "protocol",
-         "b": "not stated",
-         "severity": "close",
-         "note": "Void or postponement handling not stated on both sides."
-        },
-        {
-         "field": "deadline",
-         "a": "2026-11-26T06:00:00Z",
-         "b": "2026-11-25T22:00:00Z",
-         "severity": "close",
-         "note": "One fallback deadline may arrive before the event is decided."
+         "field": "touch-direction",
+         "a": "either way",
+         "b": "dip to the level",
+         "severity": "info",
+         "note": "HIP-4 resolves on touching the level from either side; while both are open they ask the same question."
         }
        ],
        "rules": {
-        "kind": "price_binary",
+        "kind": "price_touch",
         "subjects": [
          "asset:BTC"
         ],
         "yes": {
-         "above": 59200
+         "touch": 40000
         },
         "source": "binance:BTC/USDT",
-        "sourceText": "Binance BTC/USDT 1-hour candle close",
-        "eventTime": 1795644000000,
-        "deadline": 1795644000000,
+        "sourceText": "Binance BTC/USDT 1-minute low",
+        "eventTime": null,
+        "deadline": 1798779540000,
         "threshold": {
-         "value": 59200,
-         "direction": "above",
-         "inclusive": false
+         "value": 40000,
+         "direction": "below",
+         "inclusive": true
         },
         "range": null,
         "window": {
-         "seconds": 3600,
-         "method": "binance-1h-close"
+         "seconds": 60,
+         "method": "binance-1m-low"
         },
         "countedPlay": null,
         "measure": null,
-        "voidRule": null,
+        "voidRule": "no",
         "ruleset": null,
         "extras": {
-         "precision": "as many decimals as the source shows"
+         "windowStart": "00:00 ET on the first day of the month"
         }
        },
-       "rulesText": "Bitcoin above 59,200 on November 25, 5PM ET?\n\nOutcomes: Yes / No\n\nOption: 59,200\n\nEnd date: 2026-11-25T22:00:00Z\n\nThis market will resolve to \"Yes\" if the \"Close\" price for the BTC/USDT 1 hour candle that ends on the time and date specified in the title is higher than the price specified in the title. Otherwise, this market will resolve to \"No\".\n\nThe resolution source for this market is Binance, specifically the BTC/USDT \"Close\" prices currently available at https://www.binance.com/en/trade/BTC_USDT with \"1h\" and \"Candles\" selected on the top bar.\n\nPlease note that this market is about the price according to Binance BTC/USDT, not according to other exchanges or trading pairs.\n\nPrice precision is determined by the number of decimal places in the source.\n\nResolution source: https://www.binance.com/en/trade/BTC_USDT",
+       "rulesText": "Will Bitcoin dip to $40,000 in December?\n\nOutcomes: Yes / No\n\nOption: ↓ 40,000\n\nEnd date: 2027-01-01T05:00:00Z\n\nThis market will immediately resolve to \"Yes\" if any Binance 1 minute candle for BTC/USDT during the month specified in the title (from 00:00 AM ET on the first day to 11:59 PM ET on the last), has a final Low price equal to or lower than the price specified in the title. Otherwise, this market will resolve to \"No.\"\n\nThe resolution source for this market is Binance, specifically the BTC/USDT Low prices available at https://www.binance.com/en/trade/BTC_USDT, with the chart settings on \"1m\" for one-minute candles selected on the top bar.\n\nPlease note that the outcome of this market depends solely on the price data from the Binance BTC/USDT trading pair. Prices from other exchanges, different trading pairs, or spot markets will not be considered for the resolution of this market.\n\nResolution source: https://www.binance.com/en/trade/BTC_USDT",
        "book": {
         "bids": [
          {
-          "px": 0.01,
-          "sz": 500
+          "px": 0.422,
+          "sz": 50
+         },
+         {
+          "px": 0.421,
+          "sz": 250
+         },
+         {
+          "px": 0.42,
+          "sz": 341.03
+         },
+         {
+          "px": 0.418,
+          "sz": 173
          }
         ],
         "asks": [
          {
-          "px": 0.99,
-          "sz": 163.89
+          "px": 0.445,
+          "sz": 50
+         },
+         {
+          "px": 0.446,
+          "sz": 250
+         },
+         {
+          "px": 0.447,
+          "sz": 50
+         },
+         {
+          "px": 0.448,
+          "sz": 50
          }
         ],
-        "ts": 1795637739492
+        "ts": 1796644963175
        },
-       "bookTs": 1795638079632,
-       "bid": 0.01,
-       "ask": 0.99
+       "bookTs": 1796644963184,
+       "bid": 0.422,
+       "ask": 0.445
       },
       {
-       "matchId": 285896,
+       "matchId": 422112,
        "venue": "pm",
-       "id": "pm:0x1ab85f039d83c00f24714fe716a0d7dea302d62a2f47304ddaf08f12bfb7cddf",
-       "title": "Bitcoin above 59,000 on November 25, 5PM ET?",
+       "id": "pm:0x013b5a466186f04d655c9e712cde41c01c000000000000000000000000000000",
+       "title": "Will Bitcoin dip to $37,500 in December?",
        "yesLabel": "Yes",
        "noLabel": "No",
-       "url": "https://polymarket.com/event/bitcoin-above-on-november-25-2026-5pm-et/bitcoin-above-59000-on-november-25-2026-5pm-et",
+       "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-in-december-2026/will-bitcoin-dip-to-37pt5k-in-december-2026",
        "grade": "DIFFERENT",
        "auto": true,
        "reviewRequired": false,
        "flipped": false,
-       "trading": true,
        "diffs": [
         {
          "field": "threshold",
-         "a": "59129",
-         "b": "59000",
+         "a": "40000",
+         "b": "37500",
          "severity": "different",
          "note": "Different threshold."
         },
         {
          "field": "cutoff",
-         "a": "2026-11-26T06:00:00Z",
-         "b": "2026-11-25T22:00:00Z",
-         "severity": "different",
-         "note": "Prices are taken at different times."
+         "a": "2027-01-01T00:00:00Z",
+         "b": "2027-01-01T04:59:00Z",
+         "severity": "close",
+         "note": "Cut-offs differ by more than 5 minutes."
         },
         {
          "field": "source",
-         "a": "Hyperliquid recurring market price",
-         "b": "Binance BTC/USDT 1-hour candle close",
+         "a": "BTC-USDC perp mark",
+         "b": "Binance BTC/USDT 1-minute low",
          "severity": "close",
          "note": "Different source for the same fact."
         },
         {
          "field": "window",
-         "a": "not stated",
-         "b": "3600s binance-1h-close",
+         "a": "3s hl-perp-mark-touch",
+         "b": "60s binance-1m-low",
          "severity": "close",
          "note": "Prices are sampled differently."
         },
         {
-         "field": "void",
-         "a": "protocol",
-         "b": "not stated",
-         "severity": "close",
-         "note": "Void or postponement handling not stated on both sides."
-        },
-        {
-         "field": "deadline",
-         "a": "2026-11-26T06:00:00Z",
-         "b": "2026-11-25T22:00:00Z",
-         "severity": "close",
-         "note": "One fallback deadline may arrive before the event is decided."
+         "field": "touch-direction",
+         "a": "either way",
+         "b": "dip to the level",
+         "severity": "info",
+         "note": "HIP-4 resolves on touching the level from either side; while both are open they ask the same question."
         }
        ],
        "rules": {
-        "kind": "price_binary",
+        "kind": "price_touch",
         "subjects": [
          "asset:BTC"
         ],
         "yes": {
-         "above": 59000
+         "touch": 37500
         },
         "source": "binance:BTC/USDT",
-        "sourceText": "Binance BTC/USDT 1-hour candle close",
-        "eventTime": 1795644000000,
-        "deadline": 1795644000000,
+        "sourceText": "Binance BTC/USDT 1-minute low",
+        "eventTime": null,
+        "deadline": 1798779540000,
         "threshold": {
-         "value": 59000,
-         "direction": "above",
-         "inclusive": false
+         "value": 37500,
+         "direction": "below",
+         "inclusive": true
         },
         "range": null,
         "window": {
-         "seconds": 3600,
-         "method": "binance-1h-close"
+         "seconds": 60,
+         "method": "binance-1m-low"
         },
         "countedPlay": null,
         "measure": null,
-        "voidRule": null,
+        "voidRule": "no",
         "ruleset": null,
         "extras": {
-         "precision": "as many decimals as the source shows"
+         "windowStart": "00:00 ET on the first day of the month"
         }
        },
-       "rulesText": "Bitcoin above 59,000 on November 25, 5PM ET?\n\nOutcomes: Yes / No\n\nOption: 59,000\n\nEnd date: 2026-11-25T22:00:00Z\n\nThis market will resolve to \"Yes\" if the \"Close\" price for the BTC/USDT 1 hour candle that ends on the time and date specified in the title is higher than the price specified in the title. Otherwise, this market will resolve to \"No\".\n\nThe resolution source for this market is Binance, specifically the BTC/USDT \"Close\" prices currently available at https://www.binance.com/en/trade/BTC_USDT with \"1h\" and \"Candles\" selected on the top bar.\n\nPlease note that this market is about the price according to Binance BTC/USDT, not according to other exchanges or trading pairs.\n\nPrice precision is determined by the number of decimal places in the source.\n\nResolution source: https://www.binance.com/en/trade/BTC_USDT",
+       "rulesText": "Will Bitcoin dip to $37,500 in December?\n\nOutcomes: Yes / No\n\nOption: ↓ 37,500\n\nEnd date: 2027-01-01T05:00:00Z\n\nThis market will immediately resolve to \"Yes\" if any Binance 1 minute candle for BTC/USDT during the month specified in the title (from 00:00 AM ET on the first day to 11:59 PM ET on the last), has a final Low price equal to or lower than the price specified in the title. Otherwise, this market will resolve to \"No.\"\n\nThe resolution source for this market is Binance, specifically the BTC/USDT Low prices available at https://www.binance.com/en/trade/BTC_USDT, with the chart settings on \"1m\" for one-minute candles selected on the top bar.\n\nPlease note that the outcome of this market depends solely on the price data from the Binance BTC/USDT trading pair. Prices from other exchanges, different trading pairs, or spot markets will not be considered for the resolution of this market.\n\nResolution source: https://www.binance.com/en/trade/BTC_USDT",
        "book": {
         "bids": [
          {
-          "px": 0.01,
-          "sz": 500
+          "px": 0.278,
+          "sz": 818
+         },
+         {
+          "px": 0.277,
+          "sz": 3200
+         },
+         {
+          "px": 0.276,
+          "sz": 113
+         },
+         {
+          "px": 0.275,
+          "sz": 192
          }
         ],
         "asks": [
          {
-          "px": 0.99,
-          "sz": 163.89
+          "px": 0.297,
+          "sz": 5
+         },
+         {
+          "px": 0.304,
+          "sz": 85.01
+         },
+         {
+          "px": 0.305,
+          "sz": 250
+         },
+         {
+          "px": 0.307,
+          "sz": 50
          }
         ],
-        "ts": 1795637727860
+        "ts": 1796644963582
        },
-       "bookTs": 1795638079632,
-       "bid": 0.01,
-       "ask": 0.99
+       "bookTs": 1796644963591,
+       "bid": 0.278,
+       "ask": 0.297
       },
       {
-       "matchId": 281499,
+       "matchId": 422113,
        "venue": "pm",
-       "id": "pm:0xa37b4173ecec5f0f3093e7c367191891ca618f454f3c19a81a6d1ceb6279ace5",
-       "title": "Bitcoin above 59,200 on November 25, 4PM ET?",
+       "id": "pm:0x010a39656d7b7dbf8aed93267348e1e398000000000000000000000000000000",
+       "title": "Will Bitcoin reach $100,000 in December?",
        "yesLabel": "Yes",
        "noLabel": "No",
-       "url": "https://polymarket.com/event/bitcoin-above-on-november-25-2026-4pm-et/bitcoin-above-59200-on-november-25-2026-4pm-et",
+       "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-in-december-2026/will-bitcoin-reach-100k-in-december-2026",
        "grade": "DIFFERENT",
        "auto": true,
        "reviewRequired": false,
        "flipped": false,
-       "trading": true,
        "diffs": [
         {
          "field": "threshold",
-         "a": "59129",
-         "b": "59200",
+         "a": "40000",
+         "b": "100000",
          "severity": "different",
          "note": "Different threshold."
         },
         {
          "field": "cutoff",
-         "a": "2026-11-26T06:00:00Z",
-         "b": "2026-11-25T21:00:00Z",
-         "severity": "different",
-         "note": "Prices are taken at different times."
+         "a": "2027-01-01T00:00:00Z",
+         "b": "2027-01-01T04:59:00Z",
+         "severity": "close",
+         "note": "Cut-offs differ by more than 5 minutes."
         },
         {
          "field": "source",
-         "a": "Hyperliquid recurring market price",
-         "b": "Binance BTC/USDT 1-hour candle close",
+         "a": "BTC-USDC perp mark",
+         "b": "Binance BTC/USDT 1-minute high",
          "severity": "close",
          "note": "Different source for the same fact."
         },
         {
          "field": "window",
-         "a": "not stated",
-         "b": "3600s binance-1h-close",
+         "a": "3s hl-perp-mark-touch",
+         "b": "60s binance-1m-high",
          "severity": "close",
          "note": "Prices are sampled differently."
-        },
-        {
-         "field": "void",
-         "a": "protocol",
-         "b": "not stated",
-         "severity": "close",
-         "note": "Void or postponement handling not stated on both sides."
-        },
-        {
-         "field": "deadline",
-         "a": "2026-11-26T06:00:00Z",
-         "b": "2026-11-25T21:00:00Z",
-         "severity": "close",
-         "note": "One fallback deadline may arrive before the event is decided."
         }
        ],
        "rules": {
-        "kind": "price_binary",
+        "kind": "price_touch",
         "subjects": [
          "asset:BTC"
         ],
         "yes": {
-         "above": 59200
+         "touch": 100000
         },
         "source": "binance:BTC/USDT",
-        "sourceText": "Binance BTC/USDT 1-hour candle close",
-        "eventTime": 1795640400000,
-        "deadline": 1795640400000,
+        "sourceText": "Binance BTC/USDT 1-minute high",
+        "eventTime": null,
+        "deadline": 1798779540000,
         "threshold": {
-         "value": 59200,
+         "value": 100000,
          "direction": "above",
-         "inclusive": false
+         "inclusive": true
         },
         "range": null,
         "window": {
-         "seconds": 3600,
-         "method": "binance-1h-close"
+         "seconds": 60,
+         "method": "binance-1m-high"
         },
         "countedPlay": null,
         "measure": null,
-        "voidRule": null,
+        "voidRule": "no",
         "ruleset": null,
         "extras": {
-         "precision": "as many decimals as the source shows"
+         "windowStart": "00:00 ET on the first day of the month"
         }
        },
-       "rulesText": "Bitcoin above 59,200 on November 25, 4PM ET?\n\nOutcomes: Yes / No\n\nOption: 59,200\n\nEnd date: 2026-11-25T21:00:00Z\n\nThis market will resolve to \"Yes\" if the \"Close\" price for the BTC/USDT 1 hour candle that ends on the time and date specified in the title is higher than the price specified in the title. Otherwise, this market will resolve to \"No\".\n\nThe resolution source for this market is Binance, specifically the BTC/USDT \"Close\" prices currently available at https://www.binance.com/en/trade/BTC_USDT with \"1h\" and \"Candles\" selected on the top bar.\n\nPlease note that this market is about the price according to Binance BTC/USDT, not according to other exchanges or trading pairs.\n\nPrice precision is determined by the number of decimal places in the source.\n\nResolution source: https://www.binance.com/en/trade/BTC_USDT",
+       "rulesText": "Will Bitcoin reach $100,000 in December?\n\nOutcomes: Yes / No\n\nOption: ↑ 100,000\n\nEnd date: 2027-01-01T05:00:00Z\n\nThis market will immediately resolve to \"Yes\" if any Binance 1 minute candle for BTC/USDT during the month specified in the title (from 00:00 AM ET on the first day to 11:59 PM ET on the last), has a final High price equal to or greater than the price specified in the title. Otherwise, this market will resolve to \"No.\"\n\nThe resolution source for this market is Binance, specifically the BTC/USDT High prices available at https://www.binance.com/en/trade/BTC_USDT, with the chart settings on \"1m\" for one-minute candles selected on the top bar.\n\nPlease note that the outcome of this market depends solely on the price data from the Binance BTC/USDT trading pair. Prices from other exchanges, different trading pairs, or spot markets will not be considered for the resolution of this market.\n\nResolution source: https://www.binance.com/en/trade/BTC_USDT",
        "book": {
         "bids": [
          {
-          "px": 0.01,
-          "sz": 499.99
+          "px": 0.007,
+          "sz": 214
+         },
+         {
+          "px": 0.006,
+          "sz": 20
+         },
+         {
+          "px": 0.005,
+          "sz": 234
+         },
+         {
+          "px": 0.004,
+          "sz": 20
          }
         ],
-        "asks": [],
-        "ts": 1795637744480
+        "asks": [
+         {
+          "px": 0.012,
+          "sz": 214
+         },
+         {
+          "px": 0.013,
+          "sz": 214
+         },
+         {
+          "px": 0.014,
+          "sz": 10
+         },
+         {
+          "px": 0.017,
+          "sz": 1784
+         }
+        ],
+        "ts": 1796644949924
        },
-       "bookTs": 1795638079632,
-       "bid": 0.01,
-       "ask": null
+       "bookTs": 1796644959230,
+       "bid": 0.007,
+       "ask": 0.012
       }
-     ]
+     ],
+     "pyth": null,
+     "score": null,
+     "sportsbooks": null,
+     "chainlinkCheck": null
     }
    }
   }

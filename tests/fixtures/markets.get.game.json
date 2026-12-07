@@ -1,0 +1,776 @@
+{
+ "result": {
+  "data": {
+   "summary": {
+    "outcome": 56949,
+    "questionId": 772,
+    "role": "named",
+    "deployer": "out",
+    "deployerName": "Outcome",
+    "template": "sportsContestDraw2",
+    "kind": "contest_result",
+    "title": "Sevilla FC vs Malaga: Draw",
+    "label": "Draw",
+    "questionTitle": "Sevilla FC vs Malaga",
+    "sideLabels": [
+     "Yes",
+     "No"
+    ],
+    "category": "sports",
+    "subcategory": "Spanish La Liga",
+    "eventTime": 1796673600000,
+    "deadline": 1804449600000,
+    "timing": {
+     "settles": null,
+     "starts": 1796673600000,
+     "by": 1804449600000
+    },
+    "listedAt": 1796292467608,
+    "status": "open",
+    "settledSide": null,
+    "bid": 0.20552,
+    "ask": 0.20789,
+    "bookTs": 1796644962276,
+    "mid": 0.206705,
+    "spread": 0.00237,
+    "depthUsd": {
+     "bid": 3563.93824,
+     "ask": 1268.57953
+    },
+    "volume24h": 388688,
+    "trades24h": 6921,
+    "lastPx": 0.20735,
+    "change24h": 0.001405,
+    "fair": {
+     "p": 0.207165,
+     "lo": 0.199011,
+     "hi": 0.215318,
+     "method": "consensus",
+     "singleSource": true,
+     "confidence": 0.57,
+     "flags": [
+      "single-source",
+      "normalized"
+     ],
+     "ts": 1796644963475
+    },
+    "edge": {
+     "refUsd": 100,
+     "buy0": -0.115788,
+     "buy1": -0.275454,
+     "sell0": -0.211234,
+     "sell1": -0.151653,
+     "best": {
+      "side": 0,
+      "action": "buy",
+      "pts": -0.115788
+     }
+    },
+    "clusterId": null,
+    "clusterSize": 0,
+    "matchGrade": "SAME",
+    "settlementRisk": {
+     "settledBy": "deployer",
+     "deployer": "Outcome",
+     "stakeHype": 509288.67994523,
+     "unstakingHype": 0,
+     "pastDelays": {
+      "count": 13169,
+      "medianMs": 4181,
+      "maxMs": 596394370
+     },
+     "level": "medium",
+     "note": "Settled by Outcome's key; 509,289 HYPE staked."
+    },
+    "pyth": null,
+    "combo": {
+     "leg": true,
+     "reason": null,
+     "opensAt": null
+    }
+   },
+   "rules": {
+    "kind": "contest_result",
+    "subjects": [
+     "team:sevilla",
+     "team:malaga"
+    ],
+    "yes": {
+     "result": "draw"
+    },
+    "source": "laliga",
+    "sourceText": "laliga.com",
+    "eventTime": 1796673600000,
+    "deadline": 1804449600000,
+    "threshold": null,
+    "range": null,
+    "window": null,
+    "countedPlay": "regulation",
+    "measure": null,
+    "voidRule": "residual-draw",
+    "ruleset": "hip4:sportsContestResult",
+    "extras": {
+     "competition": "Spanish La Liga",
+     "stage": "Matchday 15",
+     "countedPlay": "regulation time, 90 minutes plus stoppage time"
+    }
+   },
+   "fields": {},
+   "questionFields": {
+    "competition": "Spanish La Liga",
+    "contestType": "Match",
+    "countedPlay": "regulation time, 90 minutes plus stoppage time",
+    "officialSource": "laliga.com",
+    "participantA": "Sevilla FC",
+    "participantB": "Malaga",
+    "resolutionDeadline": "20270307-2000",
+    "scheduledStart": "20261207-2000",
+    "season": "2026/27",
+    "sport": "Soccer",
+    "stage": "Matchday 15"
+   },
+   "fair": {
+    "p": 0.207165,
+    "lo": 0.199011,
+    "hi": 0.215318,
+    "method": "consensus",
+    "sources": [
+     {
+      "name": "pm:0x149df2560f9a11f25172a68342749109f091240805b8b5bc4ec9c1d38c03b64c",
+      "p": 0.207165,
+      "weight": 1,
+      "ageMs": 4245,
+      "venue": "Polymarket",
+      "label": "Will Sevilla FC vs. Málaga CF end in a draw?"
+     }
+    ],
+    "singleSource": true,
+    "confidence": 0.57,
+    "flags": [
+     "single-source",
+     "normalized"
+    ],
+    "ts": 1796644963475
+   },
+   "book": {
+    "bids": [
+     {
+      "px": 0.20552,
+      "sz": 358,
+      "n": 2
+     },
+     {
+      "px": 0.20452,
+      "sz": 343,
+      "n": 1
+     },
+     {
+      "px": 0.20428,
+      "sz": 5874,
+      "n": 1
+     },
+     {
+      "px": 0.20427,
+      "sz": 5252,
+      "n": 1
+     }
+    ],
+    "asks": [
+     {
+      "px": 0.20789,
+      "sz": 301,
+      "n": 2
+     },
+     {
+      "px": 0.2079,
+      "sz": 67,
+      "n": 1
+     },
+     {
+      "px": 0.20848,
+      "sz": 91,
+      "n": 1
+     },
+     {
+      "px": 0.20854,
+      "sz": 1516,
+      "n": 1
+     }
+    ],
+    "ts": 1796644962276
+   },
+   "trades": [
+    {
+     "tid": 977813967664090,
+     "px": 0.20735,
+     "sz": 31,
+     "notional": 31,
+     "side": 0,
+     "takerSide": "B",
+     "at": 1796644836315
+    },
+    {
+     "tid": 552331012103379,
+     "px": 0.20547,
+     "sz": 31,
+     "notional": 31,
+     "side": 0,
+     "takerSide": "B",
+     "at": 1796644835352
+    },
+    {
+     "tid": 213986124530080,
+     "px": 0.20788,
+     "sz": 13,
+     "notional": 13,
+     "side": 0,
+     "takerSide": "B",
+     "at": 1796642866855
+    }
+   ],
+   "question": {
+    "question": 772,
+    "title": "Sevilla FC vs Malaga",
+    "template": "sportsContestResult",
+    "kind": "contest_result",
+    "category": "sports",
+    "deployer": "out",
+    "eventTime": 1796673600000,
+    "deadline": 1804449600000,
+    "outcomes": [
+     {
+      "outcome": 56948,
+      "questionId": 772,
+      "role": "named",
+      "deployer": "out",
+      "deployerName": "Outcome",
+      "template": "sportsContestParticipant2",
+      "kind": "contest_result",
+      "title": "Sevilla FC vs Malaga: Sevilla FC",
+      "label": "Sevilla FC",
+      "questionTitle": "Sevilla FC vs Malaga",
+      "sideLabels": [
+       "Yes",
+       "No"
+      ],
+      "category": "sports",
+      "subcategory": "Spanish La Liga",
+      "eventTime": 1796673600000,
+      "deadline": 1804449600000,
+      "timing": {
+       "settles": null,
+       "starts": 1796673600000,
+       "by": 1804449600000
+      },
+      "listedAt": 1796292467608,
+      "status": "open",
+      "settledSide": null,
+      "bid": 0.67048,
+      "ask": 0.67066,
+      "bookTs": 1796644962276,
+      "mid": 0.67057,
+      "spread": 0.00018,
+      "depthUsd": {
+       "bid": 5137.27496,
+       "ask": 10097.04053
+      },
+      "volume24h": 208529,
+      "trades24h": 5328,
+      "lastPx": 0.67068,
+      "change24h": -0.00342,
+      "fair": {
+       "p": 0.672309,
+       "lo": 0.661334,
+       "hi": 0.683284,
+       "method": "consensus",
+       "singleSource": true,
+       "confidence": 0.57,
+       "flags": [
+        "single-source",
+        "normalized"
+       ],
+       "ts": 1796644963475
+      },
+      "edge": {
+       "refUsd": 100,
+       "buy0": 0.070408,
+       "buy1": -0.235179,
+       "sell0": -0.252373,
+       "sell1": 0.130375,
+       "best": {
+        "side": 0,
+        "action": "buy",
+        "pts": 0.070408
+       }
+      },
+      "clusterId": null,
+      "clusterSize": 0,
+      "matchGrade": "SAME",
+      "settlementRisk": {
+       "settledBy": "deployer",
+       "deployer": "Outcome",
+       "stakeHype": 509288.67994523,
+       "unstakingHype": 0,
+       "pastDelays": {
+        "count": 13169,
+        "medianMs": 4181,
+        "maxMs": 596394370
+       },
+       "level": "medium",
+       "note": "Settled by Outcome's key; 509,289 HYPE staked."
+      },
+      "pyth": null,
+      "combo": {
+       "leg": true,
+       "reason": null,
+       "opensAt": null
+      }
+     },
+     {
+      "outcome": 56949,
+      "questionId": 772,
+      "role": "named",
+      "deployer": "out",
+      "deployerName": "Outcome",
+      "template": "sportsContestDraw2",
+      "kind": "contest_result",
+      "title": "Sevilla FC vs Malaga: Draw",
+      "label": "Draw",
+      "questionTitle": "Sevilla FC vs Malaga",
+      "sideLabels": [
+       "Yes",
+       "No"
+      ],
+      "category": "sports",
+      "subcategory": "Spanish La Liga",
+      "eventTime": 1796673600000,
+      "deadline": 1804449600000,
+      "timing": {
+       "settles": null,
+       "starts": 1796673600000,
+       "by": 1804449600000
+      },
+      "listedAt": 1796292467608,
+      "status": "open",
+      "settledSide": null,
+      "bid": 0.20552,
+      "ask": 0.20789,
+      "bookTs": 1796644962276,
+      "mid": 0.206705,
+      "spread": 0.00237,
+      "depthUsd": {
+       "bid": 3563.93824,
+       "ask": 1268.57953
+      },
+      "volume24h": 388688,
+      "trades24h": 6921,
+      "lastPx": 0.20735,
+      "change24h": 0.001405,
+      "fair": {
+       "p": 0.207165,
+       "lo": 0.199011,
+       "hi": 0.215318,
+       "method": "consensus",
+       "singleSource": true,
+       "confidence": 0.57,
+       "flags": [
+        "single-source",
+        "normalized"
+       ],
+       "ts": 1796644963475
+      },
+      "edge": {
+       "refUsd": 100,
+       "buy0": -0.115788,
+       "buy1": -0.275454,
+       "sell0": -0.211234,
+       "sell1": -0.151653,
+       "best": {
+        "side": 0,
+        "action": "buy",
+        "pts": -0.115788
+       }
+      },
+      "clusterId": null,
+      "clusterSize": 0,
+      "matchGrade": "SAME",
+      "settlementRisk": {
+       "settledBy": "deployer",
+       "deployer": "Outcome",
+       "stakeHype": 509288.67994523,
+       "unstakingHype": 0,
+       "pastDelays": {
+        "count": 13169,
+        "medianMs": 4181,
+        "maxMs": 596394370
+       },
+       "level": "medium",
+       "note": "Settled by Outcome's key; 509,289 HYPE staked."
+      },
+      "pyth": null,
+      "combo": {
+       "leg": true,
+       "reason": null,
+       "opensAt": null
+      }
+     },
+     {
+      "outcome": 56950,
+      "questionId": 772,
+      "role": "named",
+      "deployer": "out",
+      "deployerName": "Outcome",
+      "template": "sportsContestParticipant2",
+      "kind": "contest_result",
+      "title": "Sevilla FC vs Malaga: Malaga",
+      "label": "Malaga",
+      "questionTitle": "Sevilla FC vs Malaga",
+      "sideLabels": [
+       "Yes",
+       "No"
+      ],
+      "category": "sports",
+      "subcategory": "Spanish La Liga",
+      "eventTime": 1796673600000,
+      "deadline": 1804449600000,
+      "timing": {
+       "settles": null,
+       "starts": 1796673600000,
+       "by": 1804449600000
+      },
+      "listedAt": 1796292467608,
+      "status": "open",
+      "settledSide": null,
+      "bid": 0.11972,
+      "ask": 0.12221,
+      "bookTs": 1796644962276,
+      "mid": 0.120965,
+      "spread": 0.00249,
+      "depthUsd": {
+       "bid": 925.49422,
+       "ask": 538.57364
+      },
+      "volume24h": 283852,
+      "trades24h": 6533,
+      "lastPx": 0.12221,
+      "change24h": 0.000925,
+      "fair": {
+       "p": 0.120526,
+       "lo": 0.115055,
+       "hi": 0.125998,
+       "method": "consensus",
+       "singleSource": true,
+       "confidence": 0.57,
+       "flags": [
+        "single-source",
+        "normalized"
+       ],
+       "ts": 1796644963475
+      },
+      "edge": {
+       "refUsd": 100,
+       "buy0": -0.186382,
+       "buy1": -0.203774,
+       "sell0": -0.169498,
+       "sell1": -0.255895,
+       "best": {
+        "side": 0,
+        "action": "buy",
+        "pts": -0.186382
+       }
+      },
+      "clusterId": null,
+      "clusterSize": 0,
+      "matchGrade": "SAME",
+      "settlementRisk": {
+       "settledBy": "deployer",
+       "deployer": "Outcome",
+       "stakeHype": 509288.67994523,
+       "unstakingHype": 0,
+       "pastDelays": {
+        "count": 13169,
+        "medianMs": 4181,
+        "maxMs": 596394370
+       },
+       "level": "medium",
+       "note": "Settled by Outcome's key; 509,289 HYPE staked."
+      },
+      "pyth": null,
+      "combo": {
+       "leg": true,
+       "reason": null,
+       "opensAt": null
+      }
+     }
+    ],
+    "fallback": {
+     "outcome": 56947,
+     "questionId": 772,
+     "role": "fallback",
+     "deployer": "out",
+     "deployerName": "Outcome",
+     "template": "fallback",
+     "kind": "contest_result",
+     "title": "Sevilla FC vs Malaga: Other",
+     "label": "Other",
+     "questionTitle": "Sevilla FC vs Malaga",
+     "sideLabels": [
+      "Yes",
+      "No"
+     ],
+     "category": "sports",
+     "subcategory": "Spanish La Liga",
+     "eventTime": 1796673600000,
+     "deadline": 1804449600000,
+     "timing": {
+      "settles": null,
+      "starts": 1796673600000,
+      "by": 1804449600000
+     },
+     "listedAt": 1796292467608,
+     "status": "open",
+     "settledSide": null,
+     "bid": null,
+     "ask": null,
+     "bookTs": null,
+     "mid": null,
+     "spread": null,
+     "depthUsd": {
+      "bid": 0,
+      "ask": 0
+     },
+     "volume24h": 0,
+     "trades24h": 0,
+     "lastPx": null,
+     "change24h": null,
+     "fair": null,
+     "edge": null,
+     "clusterId": null,
+     "clusterSize": 0,
+     "matchGrade": null,
+     "settlementRisk": {
+      "settledBy": "deployer",
+      "deployer": "Outcome",
+      "stakeHype": 509288.67994523,
+      "unstakingHype": 0,
+      "pastDelays": {
+       "count": 13169,
+       "medianMs": 4181,
+       "maxMs": 596394370
+      },
+      "level": "medium",
+      "note": "Settled by Outcome's key; 509,289 HYPE staked."
+     },
+     "pyth": null,
+     "combo": {
+      "leg": false,
+      "reason": "NOT_LISTED",
+      "opensAt": null
+     }
+    },
+    "set": {
+     "complete": true,
+     "buyGap": -0.00076,
+     "sellGap": -0.00428,
+     "sumAsks": 1.00076,
+     "sumBids": 0.99572,
+     "sumFair": 1
+    }
+   },
+   "cluster": null,
+   "matches": [
+    {
+     "matchId": 407469,
+     "venue": "pm",
+     "id": "pm:0x149df2560f9a11f25172a68342749109f091240805b8b5bc4ec9c1d38c03b64c",
+     "title": "Will Sevilla FC vs. Málaga CF end in a draw?",
+     "yesLabel": "Draw (Sevilla FC vs. Málaga CF)",
+     "noLabel": "No",
+     "url": "https://polymarket.com/event/lal-sev-mala-2026-12-07/lal-sev-mala-2026-12-07-draw",
+     "grade": "SAME",
+     "auto": true,
+     "reviewRequired": true,
+     "flipped": false,
+     "diffs": [
+      {
+       "field": "deadline",
+       "a": "2027-03-07T20:00:00Z",
+       "b": "2026-12-10T04:59:00Z",
+       "severity": "info",
+       "note": "Fallback deadlines differ; both settle the same unless the event slips past 2026-12-10T04:59:00Z."
+      }
+     ],
+     "rules": {
+      "kind": "contest_result",
+      "subjects": [
+       "team:sevilla",
+       "team:malaga"
+      ],
+      "yes": {
+       "result": "draw"
+      },
+      "source": "laliga",
+      "sourceText": "https://www.laliga.com/",
+      "eventTime": 1796673600000,
+      "deadline": 1796878740000,
+      "threshold": null,
+      "range": null,
+      "window": null,
+      "countedPlay": "regulation",
+      "measure": null,
+      "voidRule": "residual-draw",
+      "ruleset": null,
+      "extras": {
+       "competition": "la liga"
+      }
+     },
+     "rulesText": "Will Sevilla FC vs. Málaga CF end in a draw?\n\nOutcomes: Yes / No\n\nOption: Draw (Sevilla FC vs. Málaga CF)\n\nGame start: 2026-12-07 20:00:00+00\n\nEnd date: 2026-12-07T20:00:00Z\n\nIn the upcoming La Liga game between Sevilla FC and Málaga CF, originally scheduled for Monday, December 7, 2026 at 3:00 PM ET (as of creation of the first market related to the event):\nIf the game ends in a draw, this market will resolve to \"Yes\".\nOtherwise, this market will resolve to \"No\".\nIf this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply. If the game is canceled, does not start by Wednesday, December 9, 2026, 11:59 PM ET, or is abandoned with no official result by that time, this market will resolve to \"Yes\".\nThe following abandonment rules apply only when this market's outcome was not already definitively determined under its rules before abandonment. If the game is abandoned, this market will resolve according to the official ruling of the governing body or event organizers on the abandoned game. If a result is awarded by Wednesday, December 9, 2026, 11:59 PM ET that determines this market's outcome, this market will resolve based on the awarded result, regardless of the score as played. If no such result is awarded and the result as played at the time of abandonment is declared to stand by Wednesday, December 9, 2026, 11:59 PM ET, this market will resolve based on the game as played. If the game is replayed or resumed from the point of abandonment and has an official result by Wednesday, December 9, 2026, 11:59 PM ET, this market will resolve based on the completed result. In any other case, this market will resolve to \"Yes\".\nThis market refers only to the outcome within the first 90 minutes of regular play plus stoppage time.\n\nRecognizable abbreviations, alternate or erroneous spellings, sponsor names, regional identifiers, and minor formatting differences in a team's or player's name will not affect resolution, provided the intended team or player can be clearly and uniquely identified as a participant in the listed fixture or competition. If a listed name has no reasonable connection to any participant, or could reasonably refer to more than one participant such that the intended team or player cannot be determined, this market will resolve as it would if the listed fixture had been canceled entirely; a listed participant who cannot be identified does not count as inactive or absent. The primary resolution source for this market will be official match information from La Liga (https://www.laliga.com/). If the governing body or event organizers have not published final statistics within 2 hours of the event's conclusion, data from Flashscore may be used; if Flashscore data is unavailable, data from Sofascore may be used; if neither is available, a consensus of credible reporting may be used. Revisions to officially declared final scores made after market resolution will not be accounted for in determining the outcome. If no acceptable data is available within 24 hours of the event's conclusion, this market will resolve to \"Yes\".\n\nResolution source: https://www.laliga.com/",
+     "book": {
+      "bids": [
+       {
+        "px": 0.2,
+        "sz": 35227.08
+       },
+       {
+        "px": 0.19,
+        "sz": 21034.27
+       },
+       {
+        "px": 0.18,
+        "sz": 37821.91
+       },
+       {
+        "px": 0.17,
+        "sz": 3028.21
+       }
+      ],
+      "asks": [
+       {
+        "px": 0.21,
+        "sz": 14706.32
+       },
+       {
+        "px": 0.22,
+        "sz": 30884.8
+       },
+       {
+        "px": 0.23,
+        "sz": 39329.75
+       },
+       {
+        "px": 0.24,
+        "sz": 11834.26
+       }
+      ],
+      "ts": 1796644940048
+     },
+     "bookTs": 1796644959230,
+     "bid": 0.2,
+     "ask": 0.21
+    }
+   ],
+   "pyth": null,
+   "score": {
+    "league": "esp.1",
+    "leagueLabel": "La Liga",
+    "source": "ESPN",
+    "sport": "soccer",
+    "state": "scheduled",
+    "start": 1796673600000,
+    "period": null,
+    "paused": false,
+    "clock": null,
+    "firstIsHome": true,
+    "teams": [
+     {
+      "name": "Sevilla FC",
+      "abbr": "Sevilla",
+      "score": null
+     },
+     {
+      "name": "Malaga",
+      "abbr": "Málaga",
+      "score": null
+     }
+    ],
+    "asOf": 1796643335708
+   },
+   "sportsbooks": {
+    "sport": "soccer_spain_la_liga",
+    "books": [
+     {
+      "key": "draftkings",
+      "name": "DraftKings",
+      "updated": 1796643549000
+     },
+     {
+      "key": "fanduel",
+      "name": "FanDuel",
+      "updated": 1796643581000
+     },
+     {
+      "key": "pinnacle",
+      "name": "Pinnacle",
+      "updated": 1796643582000
+     }
+    ],
+    "rows": [
+     {
+      "label": "Sevilla FC",
+      "outcome": 56948,
+      "side": 0,
+      "books": [
+       0.6598,
+       0.66,
+       0.6583
+      ],
+      "avg": 0.6594,
+      "price": 0.67057,
+      "gap": 1.1
+     },
+     {
+      "label": "Draw",
+      "outcome": 56949,
+      "side": 0,
+      "books": [
+       0.2126,
+       0.2052,
+       0.2122
+      ],
+      "avg": 0.21,
+      "price": 0.206705,
+      "gap": -0.3
+     },
+     {
+      "label": "Malaga",
+      "outcome": 56950,
+      "side": 0,
+      "books": [
+       0.1276,
+       0.1348,
+       0.1295
+      ],
+      "avg": 0.1306,
+      "price": 0.120965,
+      "gap": -1
+     }
+    ],
+    "row": 1,
+    "margin": {
+     "books": [
+      0.0452,
+      0.0595,
+      0.0334
+     ],
+     "avg": 0.0461,
+     "hip4": 0.0022,
+     "fee": 0.0014
+    },
+    "lineAt": 1796643582000,
+    "readAt": 1796643610284,
+    "inPlay": false
+   },
+   "chainlinkCheck": null
+  }
+ }
+}

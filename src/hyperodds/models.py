@@ -170,6 +170,30 @@ class SettlementRisk(Model):
     note: str | None = None
 
 
+class PythSource(Model):
+    """The Pyth feed a market settles on (``BTC/USD``, ``US500``) and its strike.
+
+    ``strike`` is None for a range. :attr:`MarketDetail.pyth` has the feed's latest price.
+    """
+
+    feed: str
+    strike: float | None
+
+
+class ComboMark(Model):
+    """Whether Totalis takes the outcome as a combo leg now.
+
+    ``reason`` says why not while ``leg`` is False: Totalis' own ``OUTSIDE_WINDOW``,
+    ``UNLISTED_DEPLOYER``, ``EXCLUDED`` or ``EVENT_PASSED``, or ``NOT_ACCEPTING``, ``NO_PRICE``,
+    ``NOT_LISTED`` or ``CLOSED``. ``opens_at`` is when an ``OUTSIDE_WINDOW`` market enters
+    Totalis' seven-day window, when Totalis gives it.
+    """
+
+    leg: bool
+    reason: str | None
+    opens_at: Timestamp | None
+
+
 class Market(Model, _Timed):
     """One HIP-4 market: a scanner row.
 
@@ -180,7 +204,9 @@ class Market(Model, _Timed):
 
     ``starts``, ``settles_at`` and ``settles_by`` time the market as the console does, from the
     API's ``timing``; ``event_time`` and ``deadline`` are the raw times behind them.
-    ``volume_24h`` counts contracts.
+    ``volume_24h`` counts contracts. ``book_ts`` is the exchange time of the book ``bid`` and
+    ``ask`` come from. ``pyth`` is set on open markets that settle on a Pyth feed, until their
+    settle time; ``combo`` is None while the API has no fresh read of Totalis' list.
     """
 
     outcome: int
@@ -204,6 +230,7 @@ class Market(Model, _Timed):
     settled_side: int | None
     bid: float | None
     ask: float | None
+    book_ts: Timestamp | None = None
     mid: float | None
     spread: float | None
     depth_usd: DepthUsd
@@ -217,6 +244,8 @@ class Market(Model, _Timed):
     cluster_size: int
     match_grade: str | None
     settlement_risk: SettlementRisk
+    pyth: PythSource | None = None
+    combo: ComboMark | None = None
 
     @property
     def url(self) -> str:
@@ -451,10 +480,184 @@ class ClusterList(_Records, list[Cluster]):
         return frames.clusters(self)
 
 
+class PythLevel(Model):
+    """Where the fair line's level sits on Pyth.
+
+    ``basis_bp`` is Pyth over ``ref`` (``deribit-index``, ``hl-mark`` or ``hl-oracle``) in basis
+    points, measured at ``at``.
+    """
+
+    ref: str
+    basis_bp: float
+    at: Timestamp
+
+
+class PythPrice(Model):
+    """Pyth's latest price for the feed a market settles on, in the feed's unit.
+
+    ``source`` is ``hermes`` or ``solana``; ``status`` is ``live`` (at most 10 seconds old),
+    ``delayed`` (at most 2 minutes), ``stale`` or ``missing``. ``market_open`` and ``next_open``
+    are set for feeds with trading hours, such as the index feeds. ``level`` is None while the
+    fair line does not rest on Pyth.
+    """
+
+    feed: str
+    symbol: str
+    id: str
+    price: float | None
+    conf: float | None
+    ema_price: float | None
+    publish_time: Timestamp | None
+    source: str | None
+    status: str
+    market_open: bool | None
+    next_open: Timestamp | None
+    level: PythLevel | None = None
+
+
+class ScoreTeam(Model):
+    """A team as the market names it, its short name, and its score (None before the start)."""
+
+    name: str
+    abbr: str
+    score: int | None
+
+
+class Score(Model):
+    """The game a market is about, as its league's scoreboard lists it.
+
+    ``state`` is ``scheduled``, ``live``, ``final``, ``postponed``, ``cancelled`` or
+    ``suspended``. ``period`` is where a game on stands (``Q3``, ``H2``, ``OT``) or how a final
+    one ended past regulation; ``clock`` the time left, or the minute in soccer. ``teams`` are in
+    the market's order, and ``first_is_home`` says whether the first plays at home.
+    """
+
+    league: str
+    league_label: str
+    source: str
+    sport: str
+    state: str
+    start: Timestamp
+    period: str | None
+    paused: bool
+    clock: str | None
+    first_is_home: bool
+    teams: tuple[ScoreTeam, ScoreTeam]
+    as_of: Timestamp
+
+
+class Sportsbook(Model):
+    """A bookmaker in the line: ``updated`` is when its line last changed, None without one."""
+
+    key: str
+    name: str
+    updated: Timestamp | None
+
+
+class SportsbookRow(Model):
+    """One way the game can end, at each book with its margin taken out, beside HIP-4.
+
+    ``books`` runs in :attr:`Sportsbooks.books` order, None where a book has no line, and ``avg``
+    is their average. ``outcome`` and ``side`` are the HIP-4 market and side that pay on it;
+    ``price`` is HIP-4's midpoint for it, and ``gap`` that price less ``avg`` in points, None
+    once the game is under way.
+    """
+
+    label: str
+    outcome: int | None
+    side: int
+    books: list[float | None]
+    avg: float
+    price: float | None
+    gap: float | None
+
+
+class SportsbookMargin(Model):
+    """What backing every way of the game costs over the $1 it pays, as a fraction.
+
+    ``hip4`` is one share of every way at HIP-4's best asks plus ``fee``, Hyperliquid's
+    settlement fee on the market; None while a way has no ask.
+    """
+
+    books: list[float | None]
+    avg: float
+    hip4: float | None
+    fee: float
+
+
+class Sportsbooks(Model):
+    """A game's moneyline at DraftKings, FanDuel and Pinnacle, read from The Odds API.
+
+    ``rows`` are the first team, the draw (three-way soccer results only) and the second team;
+    ``row`` is the one this market's side 0 pays on. ``line_at`` is the newest book update in
+    the line, ``read_at`` when the API read it, and ``in_play`` says the game has started.
+    """
+
+    sport: str
+    books: list[Sportsbook]
+    rows: list[SportsbookRow]
+    row: int
+    margin: SportsbookMargin
+    line_at: Timestamp
+    read_at: Timestamp
+    in_play: bool
+
+
+class ChainlinkRound(Model):
+    """A Chainlink round: its id as a decimal string, the price in the feed's unit, and when."""
+
+    id: str
+    answer: float
+    at: Timestamp
+
+
+class ChainlinkReading(Model):
+    """Chainlink's reading of a settled price market against Hyperliquid's result.
+
+    ``round`` is the round in effect at ``price_time`` (for a touch market, the round that
+    crossed the target). ``verdict`` is ``agrees``, ``disagrees``, ``too-close`` or
+    ``not-checkable``, with ``reason`` saying why where there is one; ``chainlink_side`` is the
+    side the round gives, None where it can't tell. ``band_pct`` is the band the check allowed.
+    """
+
+    outcome: int
+    feed: str
+    network: str
+    proxy: str
+    page: str
+    explorer: str
+    kind: str
+    strike: float | None
+    lo: float | None
+    hi: float | None
+    price_time: Timestamp
+    settled_side: int | None
+    verdict: str
+    reason: str | None
+    round: ChainlinkRound | None
+    chainlink_side: int | None
+    deviation_pct: float
+    band_pct: float
+    heartbeat_s: int
+    checked_at: Timestamp
+
+
+class ChainlinkCheck(Model):
+    """``checked`` with its ``check``, or ``pending`` until the API has read the feed."""
+
+    state: str
+    check: ChainlinkReading | None = None
+
+
 class MarketDetail(Model):
     """One market in full: ``markets.get``.
 
     ``starts``, ``settles_at``, ``settles_by`` and ``url`` are the summary's, as on :class:`Market`.
+
+    The rest is None where it does not apply: ``pyth`` on markets that settle on a Pyth feed
+    until their settle time, ``score`` on markets about one game a scoreboard lists,
+    ``sportsbooks`` on game winners and three-way soccer results the books price, and
+    ``chainlink_check`` on settled price markets a Chainlink feed covers.
     """
 
     summary: Market
@@ -467,6 +670,10 @@ class MarketDetail(Model):
     question: Question | None = None
     cluster: Cluster | None = None
     matches: MatchList = Field(default_factory=MatchList)
+    pyth: PythPrice | None = None
+    score: Score | None = None
+    sportsbooks: Sportsbooks | None = None
+    chainlink_check: ChainlinkCheck | None = None
 
     @property
     def outcome(self) -> int:
@@ -776,9 +983,10 @@ class RecordLine(Model):
     """One signed forecast as the daily record holds it.
 
     Probabilities are basis points: 6,250 is 62.5%. ``fair_bps`` and ``mid_bps`` are the fair
-    line and the book's mid when the forecast was accepted. ``batch``, ``index``, ``size``,
-    ``type``, ``time`` and ``nonce`` rebuild the signed message, so anyone can check
-    ``signature``.
+    line and the book's mid when the forecast was accepted. ``market`` and ``side`` are the
+    market's title and side-0 label as the forecaster signed them, under message ``version`` 2.
+    With ``batch``, ``index``, ``size``, ``type``, ``time`` and ``nonce`` they rebuild the signed
+    message, so anyone can check ``signature``.
     """
 
     id: int
@@ -798,6 +1006,9 @@ class RecordLine(Model):
     time: int
     nonce: str
     signature: str
+    version: int
+    market: str
+    side: str
 
 
 class RecordLineList(_Records, list[RecordLine]):
